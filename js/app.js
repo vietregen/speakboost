@@ -187,26 +187,40 @@ function avatar() {
 async function switchStudent() { await Cloud.signOut(); needLogin = true; location.hash = '#/'; render(); }
 
 // ---------------- Khung chung của các trang điều hướng ----------------
+// Mỗi trang có ẢNH NỀN vẽ nguyên cảnh (khổ dọc cho điện thoại, khổ ngang cho máy tính nếu có),
+// khung và biểu tượng là ảnh nền trong suốt thật; chữ, số, tiến độ là HTML để luôn đúng dữ liệu.
+// Đường dẫn đầy đủ cho ảnh truyền qua biến CSS (nếu để tương đối, trình duyệt tính theo thư mục css/ nên sai).
+const abs = (p) => new URL(p, document.baseURI).href;
+const gradeCfg = (gr) => (GR.GRADES[gr] && !GR.GRADES[gr].soon ? GR.GRADES[gr] : GR.GRADES[6]);
 function previewBanner() {
   return preview ? h('div', { class: 'preview-banner' }, 'CHẾ ĐỘ XEM TRƯỚC CỦA GIÁO VIÊN · có cả nội dung chưa duyệt · không khóa phần nào',
     fromExcel ? ' · nội dung nhập từ Excel trên máy này, chưa đưa lên web' : '') : null;
 }
-// Lớp hạt sáng trôi nhẹ phía sau (chỉ trang trí; tắt khi máy đặt "giảm chuyển động").
+function backdrop(bg) {
+  const [p, l] = bg || [];
+  if (!p) return null;
+  // Ảnh dọc trên màn hình ngang (khi khối chưa có ảnh ngang): ảnh nét ở giữa, hai bên là chính ảnh đó làm mờ.
+  return h('div', { class: `nv-bg ${l ? 'has-l' : 'only-p'}`, 'aria-hidden': 'true', style: `--bg-p:url("${abs(p)}");--bg-l:url("${abs(l || p)}")` },
+    h('i', { class: 'nv-bg-blur' }), h('i', { class: 'nv-bg-img' }));
+}
 function ambient() {
-  const dots = Array.from({ length: 14 }, (_, i) => h('i', { style: `--x:${(i * 37) % 100}%;--y:${(i * 53) % 100}%;--d:${(i % 7) * 0.9}s;--s:${0.6 + (i % 4) * 0.25}` }));
+  const dots = Array.from({ length: 12 }, (_, i) => h('i', { style: `--x:${(i * 37) % 100}%;--y:${(i * 53) % 100}%;--d:${(i % 7) * 0.9}s;--s:${0.6 + (i % 4) * 0.25}` }));
   return h('div', { class: 'nv-ambient', 'aria-hidden': 'true' }, ...dots);
 }
-function navTop(backHref, backLabel, cfg) {
+function navTop(backHref, backLabel) {
   return h('header', { class: 'nv-top' },
-    backHref ? h('a', { class: 'nv-back', href: backHref, 'aria-label': backLabel, title: backLabel },
-      cfg && cfg.back ? h('img', { src: cfg.back, alt: '' }) : '‹') : h('span', { class: 'nv-back nv-back-space', 'aria-hidden': 'true' }),
+    backHref ? h('a', { class: 'nv-back', href: backHref, 'aria-label': backLabel, title: backLabel }, h('span', { 'aria-hidden': 'true' }, '←'))
+      : h('span', { class: 'nv-back nv-back-space', 'aria-hidden': 'true' }),
     logo(),
     h('div', { class: 'nv-right' }, soundToggle(), avatar()));
 }
-// Mỗi trang điều hướng: đặt màu theo khối (body[data-theme]) + hiệu ứng chuyển trang.
-function page(theme, ...content) {
+// Dải tiêu đề: ảnh khung trống + chữ HTML đặt lên trên.
+function titleBanner(cfg, text, cls = '') {
+  return h('div', { class: `nv-banner ${cls}`, style: `--img:url("${abs(cfg.banner)}")` }, h('h1', { class: 'nv-banner-text' }, text));
+}
+function page(theme, bg, ...content) {
   document.body.dataset.theme = theme || 'g6';
-  return h('div', { class: `nv nv-enter theme-${theme || 'g6'}` }, ambient(), ...content);
+  return h('div', { class: `nv nv-enter theme-${theme || 'g6'}` }, backdrop(bg), ambient(), ...content);
 }
 function footLinks() {
   const st = Cloud.student();
@@ -243,14 +257,10 @@ function renderHomeGrades() {
     if (cfg.soon) return h('div', { class: 'nv-book soon', 'aria-label': `Grade ${gr} · sắp có` }, img, h('span', { class: 'nv-soon' }, 'Sắp có'));
     return h('a', { class: `nv-book g${gr}`, href: `#/grade/${gr}`, 'aria-label': `Grade ${gr}: ${cfg.world}` }, img);
   });
-  root.replaceChildren(page('g6',
+  root.replaceChildren(page('g6', GR.GRADES[6].bg.home,
     previewBanner(),
     navTop(null),
     h('section', { class: 'nv-hero' }, spellBox()),
-    h('div', { class: 'nv-decor', 'aria-hidden': 'true' },
-      h('img', { class: 'nv-hat', src: 'assets/grades/home/wizard-hat.png', alt: '' }),
-      h('img', { class: 'nv-magicbook', src: 'assets/grades/home/magic-book.png', alt: '' }),
-      h('img', { class: 'nv-ball', src: 'assets/grades/home/crystal-ball.png', alt: '' })),
     h('h2', { class: 'nv-script nv-peek' }, 'Peekaboo!'),
     h('nav', { class: 'nv-books', 'aria-label': 'Chọn khối lớp' }, ...books),
     assignedShortcut(),
@@ -259,12 +269,11 @@ function renderHomeGrades() {
       h('span', { class: 'mh-pill' }, '🔥 ', h('b', {}, P.daysPractised()), ' ngày'),
       h('span', { class: 'mh-pill' }, '⭐ ', h('b', {}, P.totalStars()))),
     h('p', { class: 'nv-script nv-alo' }, 'Alohomora!'),
-    h('img', { class: 'nv-footer-art', src: GR.GRADES[6].footer, alt: '', loading: 'lazy' }),
     footLinks()));
 }
 
 // ---------------- Tầng 2: Bản đồ Unit của một khối ----------------
-// Unit có học liệu: tiến độ thật (3 chấm = 3 cấp độ đã hoàn thành). Unit chưa có: thẻ "Sắp có" dùng chung.
+// Unit có học liệu: tiến độ thật (3 chấm = 3 cấp độ đã hoàn thành). Unit chưa có: biểu tượng "Coming Soon" của khối.
 const asGateUnit = (u) => (preview ? { ...u, ...Object.fromEntries(C.SECTIONS.map((s) => [s, (u[s] || []).map((x) => ({ ...x, review: 'approved' }))])) } : u);
 async function gateFor(code, entry) {
   const u = code === U() ? unit : C.applyOverlay(await C.loadUnit(entry.file));
@@ -278,16 +287,17 @@ function renderMap(gr) {
   const cards = cfg.units.map(({ n, topic }) => {
     const code = GR.unitCode(gr, n);
     const entry = indexEntry(code);
-    const head = [h('span', { class: 'nv-unit-no' }, `Unit ${n}`), h('span', { class: 'nv-unit-topic' }, topic)];
+    const text = [h('span', { class: 'nv-unit-no' }, `Unit ${n}`), h('span', { class: 'nv-unit-topic' }, topic)];
+    const frame = { style: `--card:url("${abs(cfg.card)}")` };
     if (!entry) {
-      return h('div', { class: 'nv-unit soon', 'aria-label': `Unit ${n}: ${topic} · sắp có` },
+      return h('div', { class: 'nv-unit soon', 'aria-label': `Unit ${n}: ${topic} · sắp có`, ...frame },
         h('img', { class: 'nv-unit-icon', src: cfg.comingSoon, alt: '', loading: 'lazy', decoding: 'async' }),
-        h('span', { class: 'nv-unit-card' }, ...head, h('span', { class: 'nv-unit-state' }, 'Sắp có')));
+        h('span', { class: 'nv-unit-card' }, ...text, h('span', { class: 'nv-unit-state' }, 'Sắp có')));
     }
     const locked = guest && code !== 1;
     const dots = h('span', { class: 'nv-dots', 'aria-hidden': 'true' }, h('i'), h('i'), h('i'));
     const state = h('span', { class: 'nv-unit-state' }, locked ? '🔒 Đăng nhập lớp' : '…');
-    const card = h('button', { class: `nv-unit ${code === U() ? 'cur' : ''} ${locked ? 'locked' : ''}`, type: 'button',
+    const card = h('button', { class: `nv-unit ${code === U() ? 'cur' : ''} ${locked ? 'locked' : ''}`, type: 'button', ...frame,
       'aria-label': `Unit ${n}: ${topic}${locked ? ' · cần đăng nhập lớp' : ''}`,
       onclick: () => {
         if (locked) { say.textContent = '🔒 Bạn đang học thử, chỉ mở được Lớp 6 · Unit 1. Đăng nhập lớp để học Unit này nhé!'; say.hidden = false; return; }
@@ -295,7 +305,7 @@ function renderMap(gr) {
         setTimeout(() => goUnit(code), 180);
       } },
       h('img', { class: 'nv-unit-icon', src: cfg.unitIcon(n), alt: '', loading: 'lazy', decoding: 'async' }),
-      h('span', { class: 'nv-unit-card' }, ...head, dots, state));
+      h('span', { class: 'nv-unit-card' }, ...text, dots, state));
     if (!locked) {
       gateFor(code, entry).then((g) => {
         const done = [1, 2, 3].map((L) => g.levelDone(L));
@@ -307,21 +317,19 @@ function renderMap(gr) {
     }
     return card;
   });
-  root.replaceChildren(page(cfg.theme,
+  root.replaceChildren(page(cfg.theme, cfg.bg.map,
     previewBanner(),
-    navTop('#/', 'Về trang chủ', cfg),
-    h('header', { class: 'nv-title' },
-      cfg.banner ? h('img', { class: 'nv-banner', src: cfg.banner, alt: `Grade ${gr}` }) : h('h1', { class: 'mh-ribbon nv-ribbon' }, `Grade ${gr}`)),
+    navTop('#/', 'Về trang chủ'),
+    titleBanner(cfg, `Grade ${gr}`),
     h('nav', { class: 'nv-map', 'aria-label': `Bản đồ Unit · Grade ${gr}` }, ...cards),
     say,
-    h('img', { class: 'nv-footer-art', src: cfg.footer, alt: '', loading: 'lazy' }),
     footLinks()));
 }
 
 // ---------------- Tầng 3: Trang 3 cấp độ của Unit ----------------
 function renderLevels() {
   const gr = GR.gradeOf(U());
-  const cfg = GR.GRADES[gr] && !GR.GRADES[gr].soon ? GR.GRADES[gr] : GR.GRADES[6];
+  const cfg = gradeCfg(gr);
   ensureLevelUnlocked();
   const g = gating();
   const say = h('p', { class: 'nv-msg', 'aria-live': 'polite', hidden: true });
@@ -330,6 +338,7 @@ function renderLevels() {
     const locked = g ? !g.levelUnlocked(L) : false;
     const info = GR.LEVELS[L];
     const btn = h('button', { class: `nv-level l${L} ${locked ? 'locked' : ''} ${pg.trophy ? 'done' : ''} ${L === level() ? 'cur' : ''}`, type: 'button',
+      style: `--card:url("${abs(cfg.card2)}")`,
       'aria-label': `${info.name}: ${info.desc}. ${locked ? 'Đang khóa.' : `Đã đạt ${pg.done}/${pg.total} bài.`}`,
       onclick: () => {
         if (locked) { say.textContent = `🔒 ${info.name} đang khóa. Hoàn thành hết ${GR.levelName(L - 1)} để mở nhé!`; say.hidden = false; return; }
@@ -348,26 +357,24 @@ function renderLevels() {
     return btn;
   });
   const unitStars = P.summary(U(), ACTIVITIES.flatMap((a) => items(a.key).map((x) => x.id))).stars;
-  root.replaceChildren(page(cfg.theme,
+  root.replaceChildren(page(cfg.theme, cfg.bg.levels,
     previewBanner(),
-    navTop(`#/grade/${gr}`, 'Về bản đồ Unit', cfg),
-    h('header', { class: 'nv-title nv-unit-title' },
-      h('span', { class: 'nv-grade-pill' }, `Grade ${gr}`),
-      h('h1', { class: 'mh-ribbon nv-ribbon' }, `Unit ${GR.unitNo(U())}`),
-      h('p', { class: 'nv-topic' }, unit.meta.title)),
+    navTop(`#/grade/${gr}`, 'Về bản đồ Unit'),
+    h('span', { class: 'nv-grade-pill' }, `Grade ${gr} · Unit ${GR.unitNo(U())}`),
+    titleBanner(cfg, unit.meta.title, 'nv-banner-topic'),
     h('div', { class: 'mh-pills nv-pills' },
       h('span', { class: 'mh-pill' }, '🔥 ', h('b', {}, P.daysPractised()), ' ngày'),
       h('span', { class: 'mh-pill' }, '⭐ ', h('b', {}, unitStars), ' sao')),
     h('nav', { class: 'nv-levels', 'aria-label': 'Ba cấp độ' }, ...cards),
     say,
-    h('img', { class: 'nv-footer-art', src: cfg.footer, alt: '', loading: 'lazy' }),
     footLinks()));
 }
 
 // ---------------- Trang bài học của một cấp độ (các hoạt động + thử thách) ----------------
 function renderHub() {
   ensureLevelUnlocked();
-  document.body.dataset.theme = 'g6';
+  const gr = GR.gradeOf(U());
+  const cfg = gradeCfg(gr);
   const g = G.gate(gateUnit(), P.attempts(), PASS());
   const L = level();
   const cards = ACTIVITIES.map((a) => {
@@ -376,14 +383,15 @@ function renderHub() {
     const empty = list.length === 0;
     const locked = !empty && isLocked(a.key);
     const pct = s.total ? Math.round((s.done / s.total) * 100) : 0;
-    return h(empty || locked ? 'div' : 'a', { class: `mh-card ${empty ? 'off' : ''} ${locked ? 'locked' : ''} ${s.total && s.complete ? 'done' : ''}`, href: empty || locked ? null : `#/${a.route}`,
-      title: locked ? lockReason(a.key) : null, tabindex: locked ? 0 : null },
-      h('span', { class: 'mh-card-art' }, h('img', { src: ACT_ART[a.key], alt: '' })),
-      locked ? h('span', { class: 'mh-card-lock', 'aria-hidden': 'true' }, '🔒') : null,
-      s.total && s.complete ? h('span', { class: 'mh-card-check', 'aria-label': 'Đã xong' }, '✓') : null,
-      h('span', { class: 'mh-card-name' }, a.name),
+    return h(empty || locked ? 'div' : 'a', { class: `nv-act ${empty ? 'off' : ''} ${locked ? 'locked' : ''} ${s.total && s.complete ? 'done' : ''}`,
+      href: empty || locked ? null : `#/${a.route}`, style: `--card:url("${abs(cfg.card)}")`,
+      title: locked ? lockReason(a.key) : null, tabindex: locked ? 0 : null, 'aria-label': `${a.name}${locked ? ' · đang khóa' : empty ? ' · chưa có bài' : ` · ${s.done}/${s.total}`}` },
+      h('img', { class: 'nv-act-icon', src: cfg.actIcon(a.key), alt: '', decoding: 'async' }),
+      locked ? h('span', { class: 'nv-act-lock', 'aria-hidden': 'true' }, '🔒') : null,
+      s.total && s.complete ? h('span', { class: 'nv-act-check', 'aria-hidden': 'true' }, '✓') : null,
+      h('span', { class: 'nv-act-name' }, a.name),
       h('span', { class: 'mh-bar' }, h('span', { style: `width:${pct}%` })),
-      h('span', { class: 'mh-count' }, empty ? '—' : locked ? 'Chưa mở' : `${s.done} / ${s.total}`));
+      h('span', { class: 'nv-act-count' }, empty ? '—' : locked ? 'Chưa mở' : `${s.done} / ${s.total}`));
   });
 
   // Thử thách: Chương 1 Từ vựng → Chương 2 Hội thoại nhanh.
@@ -392,36 +400,36 @@ function renderHub() {
     if (!s.total) return null;
     const locked = isLocked(part);
     const best = P.bestStars(U(), part === 'challenge' ? Challenge.challengeId(L) : Challenge2.challengeId(L));
+    const style = `--btn:url("${abs(cfg.button)}")`;
     return locked
-      ? h('span', { class: 'mh-go locked', title: lockReason(part) }, '🔒 ', label)
-      : h('a', { class: `mh-go ${s.complete ? 'cleared' : ''}`, href: route }, s.complete ? '✓ ' : '', label, best ? h('small', {}, ` ${starsText(best)}`) : ' »');
+      ? h('span', { class: 'nv-chapter locked', title: lockReason(part), style }, '🔒 ', label)
+      : h('a', { class: `nv-chapter ${s.complete ? 'cleared' : ''}`, href: route, style }, s.complete ? '✓ ' : '', label, best ? h('small', {}, ` ${starsText(best)}`) : ' ›');
   };
   const ch1 = chapter('challenge', '#/challenge', 'Chương 1');
   const ch2 = chapter('challenge2', '#/challenge2', 'Chương 2');
   const questLocked = isLocked('challenge');
-  const quest = ch1 || ch2 ? h('section', { class: `mh-quest ${questLocked ? 'locked' : ''}` },
-    h('img', { class: 'mh-chest', src: 'assets/theme/chest.png', alt: '' }),
-    h('div', { class: 'mh-quest-text' },
-      h('h2', {}, 'Thử thách hôm nay'),
-      h('p', {}, questLocked ? lockReason('challenge')
-        : 'Chương 1: nhìn hình nói từ · Chương 2: nghe câu hỏi, trả lời thật nhanh. Vượt cả hai để mở cấp độ tiếp theo!')),
-    h('img', { class: 'mh-crystal', src: 'assets/theme/crystal.png', alt: '' }),
-    h('div', { class: 'mh-chapters' }, ch1, ch2)) : null;
+  const quest = ch1 || ch2 ? h('section', { class: `nv-quest ${questLocked ? 'locked' : ''}` },
+    h('div', { class: 'nv-quest-scroll', style: `--scroll:url("${abs(cfg.scroll)}")` },
+      h('img', { class: 'nv-quest-chest', src: cfg.chest, alt: '' }),
+      h('div', { class: 'nv-quest-text' },
+        h('h2', {}, 'Thử thách hôm nay'),
+        h('p', {}, questLocked ? lockReason('challenge')
+          : 'Chương 1: nhìn hình nói từ · Chương 2: nghe câu hỏi, trả lời thật nhanh. Vượt cả hai để mở cấp độ tiếp theo!'))),
+    h('div', { class: 'nv-chapters' }, ch1, ch2)) : null;
 
   const anyVisible = ACTIVITIES.some((a) => items(a.key).length);
-  const gr = GR.gradeOf(U());
-  root.replaceChildren(h('div', { class: 'mh nv-enter' },
+  root.replaceChildren(page(cfg.theme, cfg.bg.hub,
     previewBanner(),
-    navTop('#/levels', 'Về trang 3 cấp độ', GR.GRADES[gr] && !GR.GRADES[gr].soon ? GR.GRADES[gr] : GR.GRADES[6]),
-    h('header', { class: 'nv-hub-title' },
-      h('span', { class: 'nv-grade-pill' }, `Grade ${gr} · Unit ${GR.unitNo(U())}`),
-      h('h1', {}, unit.meta.title),
-      h('span', { class: `nv-level-badge l${L}` }, GR.levelName(L), ' · ', GR.LEVELS[L] ? GR.LEVELS[L].desc : '')),
+    navTop('#/levels', 'Về trang 3 cấp độ'),
+    h('span', { class: 'nv-grade-pill' }, `Grade ${gr} · Unit ${GR.unitNo(U())}`),
+    titleBanner(cfg, unit.meta.title, 'nv-banner-topic'),
+    h('span', { class: `nv-level-badge l${L}` }, GR.levelName(L), ' · ', GR.LEVELS[L] ? GR.LEVELS[L].desc : ''),
     supportNotice(),
     anyVisible ? null : emptyState('Thầy cô chưa duyệt nội dung bài này. Bạn chờ thầy cô nhé!'),
     anyVisible ? taskCard() : null,
-    h('div', { class: 'mh-cards-wrap' }, h('img', { class: 'mh-lantern', src: 'assets/theme/lantern.png', alt: '' }),
-      h('nav', { class: 'mh-cards', 'aria-label': 'Hoạt động' }, ...cards)),
+    h('div', { class: 'nv-acts-wrap' },
+      h('img', { class: 'nv-lantern', src: cfg.lantern, alt: '' }),
+      h('nav', { class: 'nv-acts', 'aria-label': 'Hoạt động' }, ...cards)),
     quest,
     footLinks(),
   ));

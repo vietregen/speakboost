@@ -66,8 +66,8 @@ data/units/unit-NN.json      Nội dung từng bài
 data/audio/unit-NN.json      Bảng tra câu → tệp âm thanh
 assets/                      Ảnh từ vựng (*.webp)
 assets/theme/                Hình giao diện phép thuật (PNG nền trong suốt + castle.jpg)
-assets/grades/home/          Hình trang chủ (sách Grade 6–9, mũ, sách phép, quả cầu)
-assets/grades/g6, g8/        Hình theo khối: units/ (12 biểu tượng + coming-soon), levels/ (3 cấp độ), common/ (nút quay lại, cảnh chân trang, khung)
+assets/grades/home/          Sách Grade 6–9 cho trang chủ
+assets/grades/g6, g8/        Hình theo khối (WebP, nền trong suốt thật): unit-01…12, coming-soon, level-1…3, act-*, chest, lantern, card, card-2, banner, scroll, button, bg-*-p/l (ảnh nền dọc/ngang)
 assets/audio/uNN/            Tệp âm thanh mẫu (.wav)
 supabase/01…05-*.sql         Cấu trúc cơ sở dữ liệu (đã chạy hết trên Supabase)
 tools/make-audio.ps1         Tạo âm thanh mẫu bằng giọng Windows
@@ -202,7 +202,8 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 - Lớp 6 Unit 2, 3, 5, 6 chưa có nội dung.
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
-- Ảnh thiết kế mới cần ChatGPT làm lại: `assets/grades/g6/levels/level-speaksmart.png` có chữ "AI" (ứng dụng không chấm bằng AI); vài biểu tượng còn viền nền (Lớp 6: unit-6-04, 05, 06, 12; Lớp 8: nền trời quanh hình). Chưa có ảnh cho Lớp 7, Lớp 9.
+- Giao diện 3 tầng làm lại (29/11/2026) bằng ảnh nền vẽ nguyên cảnh + biểu tượng/khung nền trong suốt thật (tách từ các tấm ảnh ChatGPT bằng trình duyệt, xuất WebP). Bộ Lớp 8 chưa có biểu tượng "Đóng vai" (tạm dùng mặt nạ Lớp 6) và chưa có ảnh nền khổ ngang (máy tính hiện ảnh dọc ở giữa, hai bên làm mờ). Lớp 7, 9 chưa có ảnh.
+- Lưu ý khi nhận ảnh từ ChatGPT: kiểm tra tệp có kênh alpha thật; nền ca-rô thường là hình vẽ sẵn. Ảnh dán vào khung chat bị đổi tên thành số, nên gửi thư mục hoặc zip có tên tệp.
 - Hình giao diện cũ không còn dùng ở trang chủ: castle.jpg, island1–3.png, cat.png, shield.png (vẫn để trong assets/theme).
 - Lớp thử "THU" trên Dashboard: xóa trước khi dùng dữ liệu thật cho thực nghiệm.
 - Giới hạn học sinh chỉ vào được Unit đã giao cho lớp: thầy đã yêu cầu nhưng **tạm hoãn** (28/11/2026), hiện ai có mã lớp + PIN vẫn chọn được mọi Unit.
