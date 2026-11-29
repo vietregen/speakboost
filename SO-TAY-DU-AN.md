@@ -49,6 +49,7 @@ js/
   match.js            So khớp lời nói với từ/câu mẫu
   freetalk.js         Chấm câu trả lời TỰ DO (Đóng vai + Thử thách Chương 2): nhận xét theo từng câu, chạy trên máy
   progress.js         Tiến độ trên máy (localStorage), tách theo học sinh
+  notice.js           Đọc thông báo bảo trì (bảng site_notice) khi mở trang và mỗi phút; khóa làm bài khi Super Admin bật
   cloud.js            Học sinh ↔ Supabase: đăng nhập ẩn danh + student_join, gửi lượt luyện (có hàng chờ)
   grading.js          Nhiệm vụ, hoàn thành, điểm gợi ý, luật khóa/mở (dùng chung học sinh + Dashboard)
   challenge.js        Thử thách Chương 1 · Từ vựng (nhìn hình nói từ)
@@ -70,6 +71,7 @@ assets/grades/home/          Sách Grade 6–9 cho trang chủ
 assets/grades/g6, g8/        Hình theo khối (WebP, nền trong suốt thật): unit-01…12, coming-soon, level-1…3, act-*, chest, lantern, card, card-2, banner, scroll, button, bg-*-p/l (ảnh nền dọc/ngang)
 assets/audio/uNN/            Tệp âm thanh mẫu (.wav)
 supabase/01…05-*.sql         Cấu trúc cơ sở dữ liệu (đã chạy hết trên Supabase)
+supabase/06-site-notice.sql  Bảng thông báo bảo trì (CẦN CHẠY một lần trong SQL Editor)
 tools/make-audio.ps1         Tạo âm thanh mẫu bằng giọng Windows
 serve.ps1, start.bat         Máy chủ nhỏ chạy trên máy (không cần Node/Python)
 ```
@@ -152,6 +154,8 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 - Tiến độ & điểm: % hoàn thành, **điểm gợi ý = tỉ lệ nhiệm vụ đạt × thang, làm tròn 0,5**, bài còn thiếu, từ máy hay chưa nghe rõ.
 - Xuất dữ liệu: bảng điểm CSV, tổng hợp theo học sinh, toàn bộ lượt luyện, lọc ngày, mã ẩn danh.
 - Quản trị (Super Admin / Quản trị trường): mời giáo viên theo email, thêm trường.
+- **Thông báo bảo trì** (chỉ Super Admin, đầu trang Quản trị): bật dòng thông báo cho học sinh và phụ huynh; tùy chọn "Tạm khóa làm bài" (học sinh chỉ thấy màn hình Tạm dừng, kết quả cũ giữ nguyên). Máy học sinh cập nhật trong khoảng 1 phút. Chế độ xem trước (?preview=1) không bị khóa để thầy thử bản sửa.
+- **Thông báo bảo trì** (chỉ Super Admin, đầu trang Quản trị): bật dòng thông báo cho học sinh và phụ huynh; tùy chọn "Tạm khóa làm bài" (học sinh chỉ thấy màn hình Tạm dừng, kết quả cũ giữ nguyên). Máy học sinh cập nhật trong khoảng 1 phút. Chế độ xem trước (?preview=1) không bị khóa để thầy thử bản sửa.
 
 **Duyệt nội dung** (`teacher.html`): chọn bài, nhập Excel, duyệt từng mục hoặc cả phần, tải JSON đã duyệt, xem số câu có âm thanh.
 Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học sinh thấy phải đưa tệp JSON lên GitHub.
@@ -161,7 +165,7 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 ## 7. Supabase
 
 - Đăng nhập: học sinh = **ẩn danh** + RPC `student_join(mã lớp, số, PIN)`; giáo viên = email (magic link).
-- Bảng: `schools, profiles, invites, classes (assignment jsonb), students (pin_hash bcrypt), student_links, attempts`.
+- Bảng: `schools, profiles, invites, classes (assignment jsonb), students (pin_hash bcrypt), student_links, attempts, site_notice` (một dòng; ai cũng đọc, chỉ Super Admin sửa).
 - RPC: `class_roster, student_join, student_me, student_leave, record_attempt, upsert_students, reset_pin, create_school`.
 - Quyền kiểm tra bằng **RLS**. Super Admin là email trong `supabase/02-super-admin.sql`; trường "THCS Nguyễn Văn Cừ".
 - Cài đặt đã bật: Anonymous sign-ins; Site URL = dashboard.html; Redirect URLs `https://vietregen.github.io/speakboost/**` và `http://localhost:8080/**`.

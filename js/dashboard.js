@@ -527,6 +527,44 @@ function settingsView(cls, link) {
         } }, 'Xóa lớp')), out));
 }
 
+// ---------- Thông báo bảo trì (chỉ Super Admin) ----------
+// Bật khi đang sửa lỗi: trang học sinh hiện thông báo và (nếu chọn) tạm khóa làm bài. Bảng public.site_notice (supabase/06-site-notice.sql).
+const NOTICE_DEFAULT = 'SpeakBoost đang được sửa lỗi. Các bạn tạm dừng làm bài, thầy cô sẽ báo khi xong nhé.';
+async function noticeCard() {
+  const { data, error } = await sb.from('site_notice').select('active, block, message, updated_at').eq('id', 1).maybeSingle();
+  if (error || !data) {
+    return h('section', { class: 'card' }, h('h2', {}, '🔧 Thông báo bảo trì'),
+      note('warn', 'Chưa có bảng thông báo. Mở Supabase → SQL Editor, chạy tệp supabase/06-site-notice.sql một lần rồi tải lại trang này.'),
+      error ? h('p', { class: 'muted small' }, errText(error)) : null);
+  }
+  const active = h('input', { type: 'checkbox', checked: data.active });
+  const block = h('input', { type: 'checkbox', checked: data.block });
+  const msg = h('textarea', { class: 'field', rows: 3, 'aria-label': 'Nội dung thông báo' }, data.message || NOTICE_DEFAULT);
+  const out = h('p', { class: 'muted', 'aria-live': 'polite' });
+  const status = () => (active.checked ? (block.checked ? '🔴 Đang BẬT · học sinh không làm bài được' : '🟠 Đang BẬT · chỉ hiện thông báo') : '🟢 Đang tắt · học sinh làm bài bình thường');
+  const state = h('p', {}, h('b', {}, status()));
+  const save = async (patch = {}) => {
+    Object.assign(patch, { active: active.checked, block: block.checked, message: msg.value.trim() || NOTICE_DEFAULT, updated_at: new Date().toISOString(), updated_by: session.user.id });
+    out.textContent = 'Đang lưu…';
+    const { error: err } = await sb.from('site_notice').update(patch).eq('id', 1);
+    if (err) { out.textContent = errText(err); return; }
+    state.firstChild.textContent = status();
+    out.textContent = `Đã lưu lúc ${new Date().toLocaleTimeString('vi-VN')}. Máy học sinh cập nhật trong khoảng 1 phút.`;
+  };
+  return h('section', { class: 'card' }, h('h2', {}, '🔧 Thông báo bảo trì'),
+    h('p', { class: 'muted' }, 'Bật khi đang sửa lỗi để học sinh và phụ huynh tạm dừng làm bài. Thầy cô vẫn thử được bài bằng chế độ xem trước (?preview=1).'),
+    state,
+    h('label', { class: 'row' }, active, ' Bật thông báo'),
+    h('label', { class: 'row' }, block, ' Tạm khóa làm bài (học sinh chỉ thấy màn hình "Tạm dừng")'),
+    msg,
+    h('div', { class: 'row wrap' },
+      h('button', { class: 'btn btn-main', onclick: () => save() }, 'Lưu'),
+      h('button', { class: 'btn btn-soft', onclick: () => { active.checked = true; block.checked = true; save(); } }, '🔴 Bật ngay & khóa làm bài'),
+      h('button', { class: 'btn btn-soft', onclick: () => { active.checked = false; save(); } }, '🟢 Tắt thông báo')),
+    out,
+    data.updated_at ? h('p', { class: 'muted small' }, `Lần đổi gần nhất: ${fmtDate(data.updated_at)}`) : null);
+}
+
 // ---------- Quản trị (Super Admin / Quản trị trường) ----------
 async function renderAdmin() {
   if (profile.role === 'teacher') return renderClasses();
@@ -554,6 +592,7 @@ async function renderAdmin() {
 
   const newSchool = h('input', { class: 'field', placeholder: 'Tên trường', 'aria-label': 'Tên trường' });
   show('Quản trị',
+    profile.role === 'super_admin' ? await noticeCard() : null,
     h('section', { class: 'card' }, h('h2', {}, 'Mời giáo viên'),
       h('p', { class: 'muted' }, 'Người được mời vào trang này, nhập đúng email, bấm link trong email là có quyền. Email chưa được mời thì đăng nhập được nhưng không thấy dữ liệu nào.'),
       invite, out,

@@ -11,6 +11,7 @@ import * as G from './grading.js';
 import * as Free from './freetalk.js';
 import * as Sound from './sound.js';
 import * as GR from './grades.js';
+import * as Notice from './notice.js';
 
 const root = document.getElementById('app');
 let unit = null;
@@ -784,6 +785,43 @@ function renderRoleplay(id) {
   step(0);
 }
 
+// ---------------- Thông báo bảo trì (Super Admin bật trên Dashboard) ----------------
+// Dải thông báo trên cùng (khi bật mà không khóa, hoặc thầy cô đang xem trước lúc học sinh bị khóa).
+function noticeBar() {
+  let bar = document.getElementById('sb-notice');
+  const n = Notice.get();
+  const show = n && (!n.block || preview);
+  if (!show) { if (bar) bar.remove(); return; }
+  if (!bar) { bar = h('div', { id: 'sb-notice', class: 'sb-notice', role: 'status' }); document.body.prepend(bar); }
+  bar.textContent = (preview && n.block ? '🔧 Học sinh đang bị TẠM KHÓA làm bài · ' : '🔧 ') + n.message;
+}
+function renderPaused() {
+  Sound.music(true);
+  document.body.dataset.theme = 'g6';
+  const btn = h('button', { class: 'btn btn-main', onclick: async () => {
+    btn.disabled = true; btn.textContent = 'Đang kiểm tra…';
+    await Notice.check();
+    btn.disabled = false; btn.textContent = '🔄 Kiểm tra lại';
+    if (!(Notice.get() && Notice.get().block)) render();
+  } }, '🔄 Kiểm tra lại');
+  root.replaceChildren(page('g6', GR.GRADES[6].bg.home,
+    navTop(null),
+    h('section', { class: 'card center sb-paused', role: 'alert' },
+      h('p', { class: 'big-emoji' }, '🔧'),
+      h('h1', {}, 'Tạm dừng một chút nhé!'),
+      h('p', { class: 'sb-paused-msg' }, Notice.get() ? Notice.get().message : ''),
+      h('p', { class: 'muted' }, 'Kết quả bạn đã làm vẫn được giữ nguyên. Khi thầy cô sửa xong, trang sẽ tự mở lại trong khoảng 1 phút.'),
+      btn)));
+}
+let wasBlocked = false;
+const isBlocked = () => Boolean(!preview && Notice.get() && Notice.get().block);
+function onNotice() {
+  noticeBar();
+  // Chỉ khi bật / tắt KHÓA mới vẽ lại (học sinh đang làm bài chuyển sang màn hình Tạm dừng, và ngược lại).
+  // Sửa chữ thông báo thì chỉ đổi dải trên cùng, không làm gián đoạn bài đang làm.
+  if (isBlocked() !== wasBlocked) { wasBlocked = isBlocked(); render(); }
+}
+
 // ---------------- Điều hướng ----------------
 const PLAY_ROUTES = new Set(['vocab', 'patterns', 'dialogues', 'roleplays', 'challenge', 'challenge2']);
 function render() {
@@ -792,6 +830,8 @@ function render() {
   window.scrollTo(0, 0);
   // Nhạc nền chỉ ở trang chính và màn đăng nhập; vào bài học / thử thách thì tắt để không lẫn vào micro.
   Sound.music(needLogin || !PLAY_ROUTES.has(route));
+  // Thầy cô đang bật "tạm khóa làm bài" (Dashboard → Quản trị): học sinh chỉ thấy màn hình Tạm dừng. Xem trước thì không khóa.
+  if (!preview && Notice.get() && Notice.get().block) return renderPaused();
   document.body.dataset.theme = 'g6';   // trang học dùng giao diện tím chung; trang bản đồ / cấp độ tự đổi màu theo khối
   if (needLogin) return renderLogin();
   const PART_OF = { vocab: 'vocabulary', patterns: 'patterns', dialogues: 'dialogues', roleplays: 'roleplays', challenge: 'challenge', challenge2: 'challenge2' };
@@ -812,6 +852,7 @@ function render() {
 
 async function start() {
   try {
+    const noticeReady = Notice.check();   // đọc thông báo bảo trì song song với việc nạp bài
     index = await C.loadIndex();
     if (!preview && Cloud.configured() && !Cloud.isGuest()) {
       root.replaceChildren(h('p', { class: 'loading' }, 'Đang vào lớp…'));
@@ -837,6 +878,10 @@ async function start() {
         h('ul', {}, ...errors.slice(0, 10).map((e) => h('li', {}, e)))));
       return;
     }
+    await Promise.race([noticeReady, new Promise((r) => setTimeout(r, 4000))]);
+    noticeBar();
+    wasBlocked = isBlocked();
+    Notice.watch(onNotice);
     window.addEventListener('hashchange', render);
     // Tiến độ vừa đồng bộ từ máy chủ: vẽ lại nếu đang ở trang điều hướng (không làm gián đoạn bài đang luyện).
     window.addEventListener('sb-progress', () => { if (!needLogin && ['', 'grade', 'levels', 'hub'].includes(location.hash.split('/')[1] || '')) render(); });
