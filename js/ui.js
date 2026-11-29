@@ -71,7 +71,7 @@ export function speakPanel({ text, audio, evaluate, meta, continuous = false, on
 
   // --- Nói để máy nghe ---
   let listening = false;
-  const sayBtn = h('button', { class: 'btn btn-main' }, '🎤 Nói');
+  const sayBtn = h('button', { class: 'btn btn-main', 'data-mic': true }, '🎤 Nói');
   sayBtn.addEventListener('click', async () => {
     if (listening) { S.stopListening(); return; }
     listening = true;
@@ -93,7 +93,7 @@ export function speakPanel({ text, audio, evaluate, meta, continuous = false, on
 
   // --- Ghi âm và nghe lại ---
   const playBtn = h('button', { class: 'btn btn-soft', disabled: true, onclick: () => rec.play() }, '▶ Nghe lại giọng bạn');
-  const recBtn = h('button', { class: 'btn btn-soft' }, '⏺ Ghi âm');
+  const recBtn = h('button', { class: 'btn btn-soft', 'data-mic': true }, '⏺ Ghi âm');
   const selfCheck = h('div', { class: 'self-check', hidden: true },
     h('p', {}, 'Bạn nghe lại và tự so với mẫu:'),
     h('div', { class: 'row' },

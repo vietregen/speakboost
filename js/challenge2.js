@@ -85,7 +85,7 @@ export function render(ctx) {
       const hintLine = h('p', { class: 'example', hidden: true }, '💡 Gợi ý: ', item.hint);
       const feedback = h('div', { class: 'feedback', 'aria-live': 'polite' });
       const say = (...nodes) => feedback.replaceChildren(...nodes.filter(Boolean));   // bỏ phần tử rỗng (null)
-      const sayBtn = h('button', { class: 'btn btn-main' }, S.support.recognition ? '🎤 Trả lời' : '🗣️ Bạn đã trả lời');
+      const sayBtn = h('button', { class: 'btn btn-main', 'data-mic': true }, S.support.recognition ? '🎤 Trả lời' : '🗣️ Bạn đã trả lời');
       const againBtn = h('button', { class: 'btn btn-soft', onclick: () => S.playModel(item.q) }, '🔊 Nghe lại');
       const showBtn = level === 2 ? h('button', { class: 'btn btn-soft', onclick: (e) => { qText.textContent = item.q; e.target.remove(); } }, '👀 Xem chữ') : null;
       const hintBtn = h('button', { class: 'btn btn-soft', disabled: !item.hint, onclick: () => { usedHint = true; hintLine.hidden = false; hintBtn.disabled = true; } }, '💡 Gợi ý');

@@ -126,7 +126,7 @@ export function render(ctx) {
       const hintLine = h('p', { class: 'hint-line', hidden: true });
       const feedback = h('div', { class: 'feedback', 'aria-live': 'polite' });
       const setFeedback = (...nodes) => feedback.replaceChildren(...nodes.filter(Boolean));
-      const sayBtn = h('button', { class: 'btn btn-main' }, S.support.recognition ? '🎤 Nói' : '🗣️ Bạn đã nói xong');
+      const sayBtn = h('button', { class: 'btn btn-main', 'data-mic': true }, S.support.recognition ? '🎤 Nói' : '🗣️ Bạn đã nói xong');
       const hintBtn = h('button', { class: 'btn btn-soft' }, '💡 Gợi ý');
       const skipBtn = h('button', { class: 'btn btn-soft' }, 'Bỏ qua');
       const controls = h('div', { class: 'row center' }, sayBtn, hintBtn, skipBtn);

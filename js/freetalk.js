@@ -80,7 +80,8 @@ function overlap(a, b) {
 
 // Câu cuối cùng của lượt nói của máy (VD "Hi! I'm Alex. What's your name?" → "What's your name?").
 function lastSentence(text) {
-  const parts = String(text || '').split(/(?<=[.!?])\s+/).map((s) => s.trim()).filter(Boolean);
+  // Không dùng "lookbehind" (?<=…): Safari trên iPhone cũ (iOS < 16.4) không hiểu, làm cả ứng dụng không mở được.
+  const parts = (String(text || '').match(/[^.!?]+[.!?]*/g) || []).map((s) => s.trim()).filter(Boolean);
   return parts.length ? parts[parts.length - 1] : '';
 }
 

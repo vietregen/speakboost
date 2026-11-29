@@ -151,7 +151,7 @@ const IOS_NO_SPEECH = 'Máy chưa nghe thấy tiếng. Trên iPhone/iPad cần b
 let activeRec = null;
 
 // ---- Nhật ký chẩn đoán: mở trang với ?debug=1 để xem máy nhận diện báo gì (dùng khi thử trên iPhone) ----
-export const VERSION = 'speech-2026-11-28a';
+export const VERSION = 'speech-2026-11-29a';
 const DEBUG = /[?&]debug=1/.test(location.search);
 let logBox = null;
 function dlog(msg) {
@@ -179,11 +179,15 @@ function dlog(msg) {
 const SILENCE_MS = IS_IOS ? 1800 : 2200;
 const normText = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 
+// Báo cho phần âm thanh (sound.js) tạm dừng khi micro đang mở.
+const micSignal = (on) => { try { window.dispatchEvent(new CustomEvent('sb-mic', { detail: { on } })); } catch (_) { /* bỏ qua */ } };
+
 export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
   if (!Recognition) return Promise.resolve({ alternatives: [], error: 'unsupported' });
   stopModel();
   setAudioMode('play-and-record');
   return new Promise((resolve) => {
+    micSignal(true);
     const startedAt = Date.now();
     const maxMs = continuous ? 60000 : IS_IOS ? 8000 : 15000;
     const pieces = [];       // các đoạn đã chốt
@@ -200,6 +204,7 @@ export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
       clearTimeout(silenceTimer); clearTimeout(maxTimer); clearTimeout(endTimer);
       try { rec && rec.abort(); } catch (_) { /* bỏ qua */ }
       setAudioMode('playback');
+      micSignal(false);
       resolve(res);
     };
     const addPiece = (text, alts) => {
@@ -240,7 +245,9 @@ export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
       rec.lang = lang;
       // Luôn nghe cả kết quả tạm: Safari hay không trả kết quả "cuối cùng".
       rec.interimResults = true;
-      rec.continuous = continuous || !IS_IOS;
+      // Chế độ nghe từng lượt (như trước, chạy ổn trên mọi máy). Trình duyệt tự kết thúc khi học sinh ngắt hơi:
+      // nếu vừa có chữ mới (< SILENCE_MS) thì nghe tiếp và ghép đoạn (xem onend), nên câu dài không bị cắt.
+      rec.continuous = continuous;
       rec.maxAlternatives = 5;
       rec.onspeechend = () => { dlog('speechend'); if (IS_IOS && !continuous) setTimeout(stopNow, 700); };
       for (const ev of ['audiostart', 'soundstart', 'speechstart', 'soundend', 'audioend', 'nomatch']) rec.addEventListener(ev, () => dlog(ev));
@@ -305,7 +312,9 @@ export class Recorder {
     if (!support.recorder) throw new Error('Trình duyệt này chưa hỗ trợ ghi âm.');
     stopModel();
     setAudioMode('play-and-record');
-    const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+    micSignal(true);
+    let stream;
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); } catch (err) { micSignal(false); throw err; }
     const chunks = [];
     this.rec = new MediaRecorder(stream);
     this.rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
@@ -315,6 +324,7 @@ export class Recorder {
         clearTimeout(this.timer);
         if (this.url) URL.revokeObjectURL(this.url);
         this.url = URL.createObjectURL(new Blob(chunks, { type: this.rec.mimeType || 'audio/webm' }));
+        micSignal(false);
         resolve(this.url);
       };
     });

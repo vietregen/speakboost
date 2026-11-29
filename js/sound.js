@@ -38,8 +38,13 @@ function ensure() {
 
 // Lần chạm / bấm đầu tiên: mở khóa âm thanh rồi phát nhạc nếu đang ở trang được phép.
 let unlocked = false;
-function unlock() {
-  if (unlocked || !AC) return;
+// Micro đang bật (speech.js báo qua sự kiện 'sb-mic'): tạm dừng hẳn âm thanh của trang.
+// Trên iPhone, bộ âm thanh Web Audio đang chạy khiến micro thu được im lặng ("Máy chưa nghe thấy tiếng").
+let micBusy = false;
+function unlock(e) {
+  if (unlocked || !AC || micBusy) return;
+  // Chạm vào nút 🎤 / ghi âm: không bật bộ âm thanh đúng lúc micro sắp mở.
+  if (e && e.target && e.target.closest && e.target.closest('[data-mic]')) return;
   ensure();
   if (ctx.state === 'suspended') ctx.resume();
   unlocked = true;
@@ -48,7 +53,13 @@ function unlock() {
 for (const ev of ['pointerdown', 'keydown', 'touchend']) window.addEventListener(ev, unlock, { capture: true, passive: true });
 document.addEventListener('visibilitychange', () => {
   if (!ctx) return;
-  if (document.hidden) ctx.suspend(); else if (unlocked) ctx.resume();
+  if (document.hidden) ctx.suspend(); else if (unlocked && !micBusy) ctx.resume();
+});
+window.addEventListener('sb-mic', (e) => {
+  micBusy = Boolean(e.detail && e.detail.on);
+  if (!ctx) return;
+  if (micBusy) { if (ctx.state === 'running') ctx.suspend().catch(() => {}); }
+  else if (unlocked && !document.hidden) ctx.resume().catch(() => {});
 });
 
 // ---------------- Nhạc nền ----------------
@@ -198,10 +209,12 @@ const EFFECTS = {
 
 /** Phát tiếng cho một kiểu hiệu ứng biến mất (crumple, fire, run, fly, sparkle, bubble). */
 export function effect(kind) {
-  if (!enabled || !AC) return;
+  if (!enabled || !AC || micBusy) return;
   unlock();
-  if (!ctx || ctx.state !== 'running') return;
-  try { (EFFECTS[kind] || EFFECTS.sparkle)(ctx.currentTime + 0.02); } catch (_) { /* âm thanh chỉ để trang trí */ }
+  if (!ctx) return;
+  const play = () => { try { (EFFECTS[kind] || EFFECTS.sparkle)(ctx.currentTime + 0.02); } catch (_) { /* âm thanh chỉ để trang trí */ } };
+  // Vừa tắt micro, bộ âm thanh có thể còn đang "thức dậy": chờ rồi mới phát.
+  if (ctx.state === 'running') play(); else ctx.resume().then(play).catch(() => {});
 }
 
 /** Trạng thái hiện tại (dùng khi kiểm tra). */
