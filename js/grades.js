@@ -61,9 +61,9 @@ export const GRADES = {
     ...kit('assets/grades/g8', {
       acts: ['vocabulary', 'patterns', 'dialogues'], fallbackAct: (k) => `assets/grades/g6/act-${k}.webp`,
       bg: {
-        map: ['assets/grades/g8/bg-map-p.webp'],
-        levels: ['assets/grades/g8/bg-levels-p.webp'],
-        hub: ['assets/grades/g8/bg-hub-p.webp'],
+        map: ['assets/grades/g8/bg-map-p.webp', 'assets/grades/g8/bg-map-l.webp'],
+        levels: ['assets/grades/g8/bg-levels-p.webp', 'assets/grades/g8/bg-levels-l.webp'],
+        hub: ['assets/grades/g8/bg-hub-p.webp', 'assets/grades/g8/bg-hub-l.webp'],
       },
     }),
   },

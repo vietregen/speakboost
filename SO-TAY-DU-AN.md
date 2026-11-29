@@ -202,7 +202,7 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 - Lớp 6 Unit 2, 3, 5, 6 chưa có nội dung.
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
-- Giao diện 3 tầng làm lại (29/11/2026) bằng ảnh nền vẽ nguyên cảnh + biểu tượng/khung nền trong suốt thật (tách từ các tấm ảnh ChatGPT bằng trình duyệt, xuất WebP). Bộ Lớp 8 chưa có biểu tượng "Đóng vai" (tạm dùng mặt nạ Lớp 6) và chưa có ảnh nền khổ ngang (máy tính hiện ảnh dọc ở giữa, hai bên làm mờ). Lớp 7, 9 chưa có ảnh.
+- Giao diện 3 tầng làm lại (29/11/2026) bằng ảnh nền vẽ nguyên cảnh + biểu tượng/khung nền trong suốt thật (tách từ các tấm ảnh ChatGPT bằng trình duyệt, xuất WebP). Bộ Lớp 8 chưa có biểu tượng "Đóng vai" (tạm dùng mặt nạ Lớp 6). Lớp 7, 9 chưa có ảnh.
 - Lưu ý khi nhận ảnh từ ChatGPT: kiểm tra tệp có kênh alpha thật; nền ca-rô thường là hình vẽ sẵn. Ảnh dán vào khung chat bị đổi tên thành số, nên gửi thư mục hoặc zip có tên tệp.
 - Hình giao diện cũ không còn dùng ở trang chủ: castle.jpg, island1–3.png, cat.png, shield.png (vẫn để trong assets/theme).
 - Lớp thử "THU" trên Dashboard: xóa trước khi dùng dữ liệu thật cho thực nghiệm.
