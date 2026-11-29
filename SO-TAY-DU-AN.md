@@ -165,7 +165,7 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 - RPC: `class_roster, student_join, student_me, student_leave, record_attempt, upsert_students, reset_pin, create_school`.
 - Quyền kiểm tra bằng **RLS**. Super Admin là email trong `supabase/02-super-admin.sql`; trường "THCS Nguyễn Văn Cừ".
 - Cài đặt đã bật: Anonymous sign-ins; Site URL = dashboard.html; Redirect URLs `https://vietregen.github.io/speakboost/**` và `http://localhost:8080/**`.
-- Nên nâng **Authentication → Rate Limits → anonymous users** lên ~300 trước khi cả lớp dùng phòng máy trường.
+- **Authentication → Rate Limits → anonymous users** đã nâng lên **300** (29/11/2026), để cả phòng máy dùng chung một địa chỉ mạng vẫn đăng nhập được.
 - Khóa **secret / service_role** và mật khẩu cơ sở dữ liệu: chỉ thầy giữ, không đưa cho ai.
 
 ---
