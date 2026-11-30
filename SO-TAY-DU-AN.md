@@ -154,7 +154,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 - Tiến độ & điểm: % hoàn thành, **điểm gợi ý = tỉ lệ nhiệm vụ đạt × thang, làm tròn 0,5**, bài còn thiếu, từ máy hay chưa nghe rõ.
 - Xuất dữ liệu: bảng điểm CSV, tổng hợp theo học sinh, toàn bộ lượt luyện, lọc ngày, mã ẩn danh.
 - Quản trị (Super Admin / Quản trị trường): mời giáo viên theo email, thêm trường.
-- **Thông báo bảo trì** (chỉ Super Admin, đầu trang Quản trị): bật dòng thông báo cho học sinh và phụ huynh; tùy chọn "Tạm khóa làm bài" (học sinh chỉ thấy màn hình Tạm dừng, kết quả cũ giữ nguyên). Máy học sinh cập nhật trong khoảng 1 phút. Chế độ xem trước (?preview=1) không bị khóa để thầy thử bản sửa.
+- **Đang học** (đầu trang Quản trị, Super Admin và Quản trị trường): số học sinh có lượt luyện trong 5 / 15 / 60 phút qua, theo lớp và bài; tự làm mới mỗi 30 giây. Chỉ đếm học sinh đã đăng nhập lớp và đang luyện (học thử, mở trang chưa luyện thì không tính). Không cần thêm bảng.
 - **Thông báo bảo trì** (chỉ Super Admin, đầu trang Quản trị): bật dòng thông báo cho học sinh và phụ huynh; tùy chọn "Tạm khóa làm bài" (học sinh chỉ thấy màn hình Tạm dừng, kết quả cũ giữ nguyên). Máy học sinh cập nhật trong khoảng 1 phút. Chế độ xem trước (?preview=1) không bị khóa để thầy thử bản sửa.
 
 **Duyệt nội dung** (`teacher.html`): chọn bài, nhập Excel, duyệt từng mục hoặc cả phần, tải JSON đã duyệt, xem số câu có âm thanh.

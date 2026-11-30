@@ -527,6 +527,49 @@ function settingsView(cls, link) {
         } }, 'Xóa lớp')), out));
 }
 
+// ---------- Đang học (Super Admin / Quản trị trường) ----------
+// Đếm học sinh có lượt luyện gửi lên trong N phút gần đây (chỉ học sinh đã đăng nhập lớp và đang nói bài;
+// học thử, hoặc mở trang mà chưa luyện thì không tính). Tự làm mới mỗi 30 giây khi đang mở trang Quản trị.
+const LIVE_WINDOWS = [5, 15, 60];
+function liveCard() {
+  let minutes = 5;
+  const body = h('div', {}, note('muted', 'Đang đếm…'));
+  const stamp = h('p', { class: 'muted small' });
+  const pick = h('select', { class: 'field', 'aria-label': 'Khoảng thời gian', onchange: () => { minutes = Number(pick.value); load(); } },
+    ...LIVE_WINDOWS.map((m) => h('option', { value: m, selected: m === minutes }, `${m} phút qua`)));
+  const card = h('section', { class: 'card' },
+    h('div', { class: 'row wrap', style: 'justify-content:space-between;align-items:center' }, h('h2', {}, '🟢 Đang học'), pick),
+    body, stamp,
+    h('p', { class: 'muted small' }, 'Tính học sinh đã đăng nhập lớp và có lượt luyện gửi lên trong khoảng thời gian chọn. Học thử hoặc mở trang mà chưa luyện thì không tính.'));
+  async function load() {
+    const since = new Date(Date.now() - minutes * 60000).toISOString();
+    const [{ data: rows, error }, { data: cls }] = await Promise.all([
+      sb.from('attempts').select('student_id, class_id, unit, created_at').gte('created_at', since).eq('is_simulated', false).limit(5000),
+      sb.from('classes').select('id, name'),
+    ]);
+    if (error) { body.replaceChildren(note('warn', errText(error))); return; }
+    const className = Object.fromEntries((cls || []).map((c) => [c.id, c.name]));
+    const byClass = new Map();
+    for (const r of rows || []) {
+      if (!byClass.has(r.class_id)) byClass.set(r.class_id, { students: new Set(), units: new Set(), turns: 0 });
+      const g = byClass.get(r.class_id); g.students.add(r.student_id); g.units.add(r.unit); g.turns++;
+    }
+    const total = [...byClass.values()].reduce((s, g) => s + g.students.size, 0);
+    const unitName = (u) => (u < 100 ? `L6·U${u}` : `L${Math.floor(u / 100)}·U${u % 100}`);
+    body.replaceChildren(
+      h('p', { class: 'live-total' }, h('b', { style: 'font-size:2em' }, total), ` học sinh đang học (${minutes} phút qua)`),
+      byClass.size ? h('div', { class: 'table-wrap' }, h('table', { class: 'grid' },
+        h('thead', {}, h('tr', {}, ...['Lớp', 'Học sinh', 'Lượt luyện', 'Bài đang học'].map((t) => h('th', {}, t)))),
+        h('tbody', {}, ...[...byClass.entries()].sort((a, b) => b[1].students.size - a[1].students.size).map(([id, g]) =>
+          h('tr', {}, h('td', {}, className[id] || '—'), h('td', {}, g.students.size), h('td', {}, g.turns), h('td', {}, [...g.units].sort((x, y) => x - y).map(unitName).join(', ')))))))
+        : note('muted', 'Chưa có học sinh nào luyện trong khoảng thời gian này.'));
+    stamp.textContent = `Cập nhật lúc ${new Date().toLocaleTimeString('vi-VN')} · tự làm mới mỗi 30 giây`;
+  }
+  load();
+  const timer = setInterval(() => { if (!card.isConnected) { clearInterval(timer); return; } if (!document.hidden) load(); }, 30000);
+  return card;
+}
+
 // ---------- Thông báo bảo trì (chỉ Super Admin) ----------
 // Bật khi đang sửa lỗi: trang học sinh hiện thông báo và (nếu chọn) tạm khóa làm bài. Bảng public.site_notice (supabase/06-site-notice.sql).
 const NOTICE_DEFAULT = 'SpeakBoost đang được sửa lỗi. Các bạn tạm dừng làm bài, thầy cô sẽ báo khi xong nhé.';
@@ -592,6 +635,7 @@ async function renderAdmin() {
 
   const newSchool = h('input', { class: 'field', placeholder: 'Tên trường', 'aria-label': 'Tên trường' });
   show('Quản trị',
+    liveCard(),
     profile.role === 'super_admin' ? await noticeCard() : null,
     h('section', { class: 'card' }, h('h2', {}, 'Mời giáo viên'),
       h('p', { class: 'muted' }, 'Người được mời vào trang này, nhập đúng email, bấm link trong email là có quyền. Email chưa được mời thì đăng nhập được nhưng không thấy dữ liệu nào.'),
