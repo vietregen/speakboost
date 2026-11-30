@@ -87,6 +87,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 | 1 | Lớp 6 · Unit 1 · My New School | unit-01.json | 60 mục (38 từ, 14 mẫu câu, 4 hội thoại, 4 đóng vai), 5 ảnh | 148 câu |
 | 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 8 ảnh | 223 câu |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), chưa có ảnh | 223 câu |
+| 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 8 ảnh; **đang là bản nháp, chờ thầy duyệt** | 220 câu |
 
 - **Mã nội bộ** dùng để lưu tiến độ, thư mục âm thanh (`assets/audio/u804`), tên tệp. Lớp khác lớp 6 dùng mã `lớp×100 + unit` (VD lớp 8 Unit 4 = 804) để không trùng.
 - `index.json` có thêm `grade` và `label`; tệp bài có `meta.display_label` để hiện "Lớp 8 · Unit 4".
@@ -187,6 +188,8 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 6. Tạo âm thanh: `powershell -ExecutionPolicy Bypass -File tools\make-audio.ps1 -Unit NN`.
 7. Đưa lên GitHub theo đợt (xem dưới), âm thanh trước, bảng tra âm thanh sau cùng.
 
+Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; từ 01/12/2026 bộ đọc Excel tự bỏ nhóm chỉ có dấu câu (trước đó nhóm "." làm câu không bao giờ đạt ở Mức 3).
+
 **Sửa chữ một câu** → chạy lại `make-audio.ps1` cho Unit đó (tệp cũ tự xóa, tệp mới tự tạo), rồi đưa lên.
 
 **Đưa lên web (chưa có Git)**
@@ -205,6 +208,7 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 - **iPhone**: Safari nhận diện từ đơn kém, chưa tự dừng nghe ổn định. Có sẵn `?debug=1` để chụp nhật ký và sửa tiếp. Âm thanh mẫu đã ổn nhờ tệp .wav.
 - Lớp 6 · Unit 4: "chemist's" và "pharmacy" cùng emoji 💊, khó phân biệt trong Thử thách Chương 1 → nên đổi emoji hoặc thêm ảnh.
 - Lớp 8 · Unit 4 chưa có ảnh minh họa (dùng emoji).
+- Lớp 8 · Unit 5: các cặp từ trùng emoji, khó phân biệt trong Thử thách Chương 1: gift – wrap, tradition – pass down, family reunion – relative. Ảnh offering vẽ con gà bị sai đầu, nên vẽ lại.
 - Lớp 6 Unit 2, 3, 5, 6 chưa có nội dung.
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.

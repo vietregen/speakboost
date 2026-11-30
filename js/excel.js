@@ -169,7 +169,8 @@ export async function workbookToUnit(wb, fallback) {
     if (!need(r, ['Câu mẫu', 'Nghĩa', 'Khung câu (có ___)', 'Từ điền vào khung (;)'], w)) return;
     const frame = str(r['Khung câu (có ___)']);
     if (!frame.includes('___')) errors.push(`${w}: khung câu phải có chỗ trống ___ (3 dấu gạch dưới)`);
-    const groups = str(r['Từ bắt buộc (nhóm | , từ ;)']).split(GROUP).map((g) => list(g).map((t) => t.toLowerCase())).filter((g) => g.length);
+    // Bỏ nhóm chỉ có dấu câu (VD "."): máy không nghe được dấu câu nên học sinh sẽ không bao giờ đạt.
+    const groups = str(r['Từ bắt buộc (nhóm | , từ ;)']).split(GROUP).map((g) => list(g).map((t) => t.toLowerCase()).filter((t) => /[a-z0-9*]/.test(t))).filter((g) => g.length);
     patterns.push({ id: makeId(r.id, 'p', r['Câu mẫu'], w), review: status(r['Trạng thái'], w), level: level(r['Mức (1-3)'], w),
       text: str(r['Câu mẫu']), meaning_vi: str(r['Nghĩa']), audio: str(r['Âm thanh']) || null, frame, slot_options: list(r['Từ điền vào khung (;)']),
       free_prompt_vi: str(r['Đề nói tự do (mức 3)']) || 'Nói một câu của bạn theo khung câu.',

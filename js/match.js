@@ -14,6 +14,7 @@ const SPELLING = [
   [/\bmath\b/g, 'maths'], [/\bfavorite\b/g, 'favourite'], [/\bcolor\b/g, 'colour'],
   [/\bschoolbag\b/g, 'school bag'], [/\bbreaktime\b/g, 'break time'], [/\bok\b/g, 'okay'],
   [/\bcenter(s?)\b/g, 'centre$1'], [/\btheater(s?)\b/g, 'theatre$1'], [/\bneighbor/g, 'neighbour'], [/\bcolored\b/g, 'coloured'],
+  [/\bcolorful\b/g, 'colourful'], [/\bpractice(s|d)\b/g, 'practise$1'], [/\bpracticing\b/g, 'practising'], [/\bvietnam\b/g, 'viet nam'],
   [/\bgray\b/g, 'grey'], [/\blamppost/g, 'lamp post'], [/\bgreen grocer/g, 'greengrocer'],
 ];
 
@@ -94,7 +95,8 @@ export function bestSentenceMatch(targets, alternatives) {
 
 // Từ ĐỒNG ÂM (đọc giống nhau): máy nghe một từ lẻ không có ngữ cảnh nên hay viết thành từ kia.
 // Chỉ ghi từ đồng âm thật; không ghi từ đọc gần giống (Ben, bean, pin, police…).
-const HOMOPHONES = { bin: ['been'], palace: ['pallas'], weave: ["we've"], cheap: ['cheep'], raise: ['rays', 'raze'] };
+const HOMOPHONES = { bin: ['been'], palace: ['pallas'], weave: ["we've"], cheap: ['cheep'], raise: ['rays', 'raze'],
+  wrap: ['rap'], pray: ['prey'], 'bamboo pole': ['bamboo poll'], 'martial arts': ['marshal arts'], 'chung cake': ['trung cake', 'chun cake'] };
 
 // Các cách viết khác của CÙNG một từ: số nhiều, tên cửa hàng có / không có 's, từ đồng âm.
 function wordForms(word, variants) {

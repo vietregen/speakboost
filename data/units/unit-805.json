@@ -1,0 +1,2241 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "book": "Global Success 8",
+    "grade": 8,
+    "unit": 805,
+    "title": "Our Customs and Traditions",
+    "title_vi": "Phong tục và truyền thống của chúng ta",
+    "version": "1.1.0-draft",
+    "note": "Nguồn: 5. UNIT 5. OUR CUSTOMS AND TRADITIONS - HS.pdf; tr. 1–3: từ vựng; tr. 4–11: mạo từ và phát âm; tr. 12–20: chủ đề giao tiếp. Không nói qua tranh.",
+    "display_label": "Lớp 8 · Unit 5"
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "Khởi động",
+      "description": "Từ và câu ngắn, hội thoại đơn giản."
+    },
+    {
+      "id": 2,
+      "name": "Vững vàng",
+      "description": "Cùng dạng bài, câu dài hơn và từ vựng mở rộng."
+    },
+    {
+      "id": 3,
+      "name": "Bứt phá",
+      "description": "Cùng dạng bài, câu phức tạp hơn và tình huống ít quen thuộc hơn."
+    }
+  ],
+  "challenges": {
+    "vocabulary": {
+      "title": "Thử thách từ vựng",
+      "rounds": 10,
+      "tries_per_word": 2,
+      "seconds_by_level": {
+        "1": 20,
+        "2": 15,
+        "3": 10
+      },
+      "show_meaning_levels": [
+        1
+      ],
+      "unlock": "practised_at_least_rounds"
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "g8-u5-v-01",
+      "review": "draft",
+      "word": "acrobatics",
+      "ipa": "/ˌækrəˈbætɪks/",
+      "meaning_vi": "xiếc, động tác nhào lộn",
+      "emoji": "🤸",
+      "image": null,
+      "audio": null,
+      "example": "We watched acrobatics at the festival.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-02",
+      "review": "draft",
+      "word": "admire",
+      "ipa": "/ədˈmaɪə/",
+      "meaning_vi": "khâm phục, ngưỡng mộ",
+      "emoji": "👏",
+      "image": null,
+      "audio": null,
+      "example": "I admire the dancers.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-03",
+      "review": "draft",
+      "word": "bad spirit",
+      "ipa": "/bæd ˈspɪrɪt/",
+      "meaning_vi": "điều xấu xa, tà ma",
+      "emoji": "👻",
+      "image": null,
+      "audio": null,
+      "example": "Some people believe the ritual keeps bad spirits away.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-04",
+      "review": "draft",
+      "word": "bamboo pole",
+      "ipa": "/ˌbæmˈbuː pəʊl/",
+      "meaning_vi": "cây nêu",
+      "emoji": null,
+      "image": "assets/g8-u5-bamboo-pole.webp",
+      "audio": null,
+      "example": "They put up a bamboo pole before Tet.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-05",
+      "review": "draft",
+      "word": "carp",
+      "ipa": "/kɑːp/",
+      "meaning_vi": "cá chép",
+      "emoji": null,
+      "image": "assets/g8-u5-carp.webp",
+      "audio": null,
+      "example": "They release carp into the water.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-06",
+      "review": "draft",
+      "word": "coastal",
+      "ipa": "/ˈkəʊstəl/",
+      "meaning_vi": "thuộc miền ven biển",
+      "emoji": "🌊",
+      "image": null,
+      "audio": null,
+      "example": "We visited a coastal village.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-07",
+      "review": "draft",
+      "word": "ceremony",
+      "ipa": "/ˈserəməni/",
+      "meaning_vi": "nghi thức, nghi lễ",
+      "emoji": "🕯️🎊",
+      "image": null,
+      "audio": null,
+      "example": "The ceremony starts at nine.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-08",
+      "review": "draft",
+      "word": "chase away",
+      "ipa": "/tʃeɪs əˈweɪ/",
+      "meaning_vi": "xua đuổi",
+      "emoji": "👋💨",
+      "image": null,
+      "audio": null,
+      "example": "People use the ritual to chase away bad spirits.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-09",
+      "review": "draft",
+      "word": "contestant",
+      "ipa": "/kənˈtestənt/",
+      "meaning_vi": "thí sinh, người thi đấu",
+      "emoji": "🔢🏅",
+      "image": null,
+      "audio": null,
+      "example": "Each contestant has a number.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-10",
+      "review": "draft",
+      "word": "decorative",
+      "ipa": "/ˈdekərətɪv/",
+      "meaning_vi": "có tính trang trí",
+      "emoji": "🎀",
+      "image": null,
+      "audio": null,
+      "example": "We bought some decorative lights.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-11",
+      "review": "draft",
+      "word": "family bonding",
+      "ipa": "/ˈfæməli ˈbɒndɪŋ/",
+      "meaning_vi": "sự gắn kết gia đình",
+      "emoji": "👨‍👩‍👧‍👦❤️",
+      "image": null,
+      "audio": null,
+      "example": "Cooking together helps with family bonding.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-12",
+      "review": "draft",
+      "word": "family reunion",
+      "ipa": "/ˈfæməli ˌriːˈjuːniən/",
+      "meaning_vi": "cuộc sum họp gia đình",
+      "emoji": "👨‍👩‍👧‍👦",
+      "image": null,
+      "audio": null,
+      "example": "We have a family reunion at Tet.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-13",
+      "review": "draft",
+      "word": "festival goer",
+      "ipa": "/ˈfestɪvəl ˌɡəʊə/",
+      "meaning_vi": "người đi xem lễ hội",
+      "emoji": "🚶🎉",
+      "image": null,
+      "audio": null,
+      "example": "Every festival goer gets a map.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-14",
+      "review": "draft",
+      "word": "lantern",
+      "ipa": "/ˈlæntən/",
+      "meaning_vi": "đèn lồng",
+      "emoji": "🏮",
+      "image": null,
+      "audio": null,
+      "example": "She hangs a lantern by the door.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-15",
+      "review": "draft",
+      "word": "longevity",
+      "ipa": "/lɒnˈdʒevəti/",
+      "meaning_vi": "tuổi thọ, sự trường thọ",
+      "emoji": "👵👴",
+      "image": null,
+      "audio": null,
+      "example": "We wish our grandparents health and longevity.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-16",
+      "review": "draft",
+      "word": "martial arts",
+      "ipa": "/ˌmɑːʃəl ˈɑːts/",
+      "meaning_vi": "võ thuật",
+      "emoji": "🥋",
+      "image": null,
+      "audio": null,
+      "example": "My brother practises martial arts.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-17",
+      "review": "draft",
+      "word": "monk",
+      "ipa": "/mʌŋk/",
+      "meaning_vi": "nhà sư",
+      "emoji": "🧘",
+      "image": null,
+      "audio": null,
+      "example": "We met a monk at the pagoda.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-18",
+      "review": "draft",
+      "word": "offering",
+      "ipa": "/ˈɒfərɪŋ/",
+      "meaning_vi": "đồ thờ cúng, lễ vật",
+      "emoji": null,
+      "image": "assets/g8-u5-offering.webp",
+      "audio": null,
+      "example": "They prepare offerings for the ceremony.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-19",
+      "review": "draft",
+      "word": "ornamental tree",
+      "ipa": "/ˌɔːnəˈmentəl triː/",
+      "meaning_vi": "cây cảnh",
+      "emoji": null,
+      "image": "assets/g8-u5-ornamental-tree.webp",
+      "audio": null,
+      "example": "There is an ornamental tree in our yard.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-20",
+      "review": "draft",
+      "word": "pray",
+      "ipa": "/preɪ/",
+      "meaning_vi": "cầu nguyện, lễ bái",
+      "emoji": "🙏",
+      "image": null,
+      "audio": null,
+      "example": "They pray for good health.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-21",
+      "review": "draft",
+      "word": "release",
+      "ipa": "/rɪˈliːs/",
+      "meaning_vi": "thả",
+      "emoji": "🕊️",
+      "image": null,
+      "audio": null,
+      "example": "We release the fish gently.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-22",
+      "review": "draft",
+      "word": "table manners",
+      "ipa": "/ˈteɪbəl ˌmænəz/",
+      "meaning_vi": "phép tắc ăn uống",
+      "emoji": "🍽️🤝",
+      "image": null,
+      "audio": null,
+      "example": "Good table manners are important.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-23",
+      "review": "draft",
+      "word": "worship",
+      "ipa": "/ˈwɜːʃɪp/",
+      "meaning_vi": "thờ phụng, tôn kính",
+      "emoji": "🙏🕯️",
+      "image": null,
+      "audio": null,
+      "example": "Many families worship their ancestors.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-24",
+      "review": "draft",
+      "word": "young rice",
+      "ipa": "/jʌŋ raɪs/",
+      "meaning_vi": "cốm",
+      "emoji": null,
+      "image": "assets/g8-u5-young-rice.webp",
+      "audio": null,
+      "example": "Young rice is a traditional food.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-25",
+      "review": "draft",
+      "word": "custom",
+      "ipa": "/ˈkʌstəm/",
+      "meaning_vi": "phong tục",
+      "emoji": "🤝",
+      "image": null,
+      "audio": null,
+      "example": "This is a local custom.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-26",
+      "review": "draft",
+      "word": "tradition",
+      "ipa": "/trəˈdɪʃən/",
+      "meaning_vi": "truyền thống",
+      "emoji": "👵➡️🧒",
+      "image": null,
+      "audio": null,
+      "example": "We keep this family tradition.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-27",
+      "review": "draft",
+      "word": "lucky money",
+      "ipa": "/ˈlʌki ˈmʌni/",
+      "meaning_vi": "tiền lì xì",
+      "emoji": "🧧",
+      "image": null,
+      "audio": null,
+      "example": "Children receive lucky money at Tet.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-28",
+      "review": "draft",
+      "word": "pagoda",
+      "ipa": "/pəˈɡəʊdə/",
+      "meaning_vi": "chùa",
+      "emoji": null,
+      "image": "assets/g8-u5-pagoda.webp",
+      "audio": null,
+      "example": "We visit a pagoda at Tet.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-29",
+      "review": "draft",
+      "word": "blossom branch",
+      "ipa": "/ˈblɒsəm brɑːntʃ/",
+      "meaning_vi": "cành hoa",
+      "emoji": "🌸",
+      "image": null,
+      "audio": null,
+      "example": "We buy a blossom branch before Tet.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-30",
+      "review": "draft",
+      "word": "relative",
+      "ipa": "/ˈrelətɪv/",
+      "meaning_vi": "họ hàng",
+      "emoji": "👨‍👩‍👧‍👦",
+      "image": null,
+      "audio": null,
+      "example": "We visit our relatives at Tet.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-31",
+      "review": "draft",
+      "word": "ancestor",
+      "ipa": "/ˈænsestə/",
+      "meaning_vi": "tổ tiên",
+      "emoji": "🖼️🕯️",
+      "image": null,
+      "audio": null,
+      "example": "We remember our ancestors.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-32",
+      "review": "draft",
+      "word": "decorate",
+      "ipa": "/ˈdekəreɪt/",
+      "meaning_vi": "trang trí",
+      "emoji": "🎀✨",
+      "image": null,
+      "audio": null,
+      "example": "We decorate our house with flowers.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-33",
+      "review": "draft",
+      "word": "respect",
+      "ipa": "/rɪˈspekt/",
+      "meaning_vi": "tôn trọng",
+      "emoji": "🙇",
+      "image": null,
+      "audio": null,
+      "example": "We respect older people.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-34",
+      "review": "draft",
+      "word": "wrap",
+      "ipa": "/ræp/",
+      "meaning_vi": "gói",
+      "emoji": "🎁",
+      "image": null,
+      "audio": null,
+      "example": "I wrap the gift in red paper.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-35",
+      "review": "draft",
+      "word": "reunite",
+      "ipa": "/ˌriːjuˈnaɪt/",
+      "meaning_vi": "đoàn tụ",
+      "emoji": "🫂",
+      "image": null,
+      "audio": null,
+      "example": "Families reunite during Tet.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-36",
+      "review": "draft",
+      "word": "pass down",
+      "ipa": "/pɑːs daʊn/",
+      "meaning_vi": "truyền lại",
+      "emoji": "👵➡️🧒",
+      "image": null,
+      "audio": null,
+      "example": "Parents pass down family traditions.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-37",
+      "review": "draft",
+      "word": "engagement ceremony",
+      "ipa": "/ɪnˈɡeɪdʒmənt ˈserəməni/",
+      "meaning_vi": "lễ đính hôn",
+      "emoji": "💍🎊",
+      "image": null,
+      "audio": null,
+      "example": "They plan an engagement ceremony.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-38",
+      "review": "draft",
+      "word": "gong",
+      "ipa": "/ɡɒŋ/",
+      "meaning_vi": "cồng, chiêng",
+      "emoji": null,
+      "image": "assets/g8-u5-gong.webp",
+      "audio": null,
+      "example": "We hear gongs at the festival.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-39",
+      "review": "draft",
+      "word": "kumquat",
+      "ipa": "/ˈkʌmkwɒt/",
+      "meaning_vi": "quả quất",
+      "emoji": "🪴🍊",
+      "image": null,
+      "audio": null,
+      "example": "We buy a kumquat tree before Tet.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-40",
+      "review": "draft",
+      "word": "Chung cake",
+      "ipa": "/tʃʊŋ keɪk/",
+      "meaning_vi": "bánh chưng",
+      "emoji": null,
+      "image": "assets/g8-u5-chung-cake.webp",
+      "audio": null,
+      "example": "We make Chung cakes together.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-41",
+      "review": "draft",
+      "word": "gift",
+      "ipa": "/ɡɪft/",
+      "meaning_vi": "quà tặng",
+      "emoji": "🎁",
+      "image": null,
+      "audio": null,
+      "example": "I give my parents a gift.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u5-v-42",
+      "review": "draft",
+      "word": "festival",
+      "ipa": "/ˈfestɪvəl/",
+      "meaning_vi": "lễ hội",
+      "emoji": "🎉",
+      "image": null,
+      "audio": null,
+      "example": "We enjoy the spring festival.",
+      "level": 1,
+      "accepted_variants": []
+    }
+  ],
+  "patterns": [
+    {
+      "id": "g8-u5-p-01",
+      "review": "draft",
+      "level": 1,
+      "text": "We bought a lantern.",
+      "meaning_vi": "Chúng tôi mua một chiếc đèn lồng.",
+      "audio": null,
+      "frame": "We bought a ___.",
+      "slot_options": [
+        "lantern",
+        "gift",
+        "kumquat tree"
+      ],
+      "free_prompt_vi": "Nói em đã mua một món đồ cho Tết.",
+      "free_required": [
+        [
+          "we bought a"
+        ],
+        [
+          "lantern",
+          "gift",
+          "kumquat tree"
+        ]
+      ],
+      "free_example": "We bought a gift."
+    },
+    {
+      "id": "g8-u5-p-02",
+      "review": "draft",
+      "level": 1,
+      "text": "She brought an offering.",
+      "meaning_vi": "Cô ấy mang một lễ vật.",
+      "audio": null,
+      "frame": "She brought an ___.",
+      "slot_options": [
+        "offering",
+        "apple",
+        "orange"
+      ],
+      "free_prompt_vi": "Nói một món đồ cô ấy mang đến, dùng an.",
+      "free_required": [
+        [
+          "she brought an"
+        ],
+        [
+          "offering",
+          "apple",
+          "orange"
+        ]
+      ],
+      "free_example": "She brought an apple."
+    },
+    {
+      "id": "g8-u5-p-03",
+      "review": "draft",
+      "level": 2,
+      "text": "There is an ornamental tree in our yard.",
+      "meaning_vi": "Có một cây cảnh trong sân nhà chúng tôi.",
+      "audio": null,
+      "frame": "There is an ___ in our yard.",
+      "slot_options": [
+        "ornamental tree",
+        "apricot tree"
+      ],
+      "free_prompt_vi": "Miêu tả một cây trong sân, dùng an.",
+      "free_required": [
+        [
+          "there is an"
+        ],
+        [
+          "ornamental tree",
+          "apricot tree"
+        ],
+        [
+          "in our yard."
+        ]
+      ],
+      "free_example": "There is an apricot tree in our yard."
+    },
+    {
+      "id": "g8-u5-p-04",
+      "review": "draft",
+      "level": 2,
+      "text": "He wears a uniform at the festival.",
+      "meaning_vi": "Anh ấy mặc đồng phục tại lễ hội.",
+      "audio": null,
+      "frame": "He wears a ___ at the festival.",
+      "slot_options": [
+        "uniform",
+        "costume"
+      ],
+      "free_prompt_vi": "Nói anh ấy mặc gì, dùng a.",
+      "free_required": [
+        [
+          "he wears a"
+        ],
+        [
+          "uniform",
+          "costume"
+        ],
+        [
+          "at the festival."
+        ]
+      ],
+      "free_example": "He wears a costume at the festival."
+    },
+    {
+      "id": "g8-u5-p-05",
+      "review": "draft",
+      "level": 2,
+      "text": "We waited for an hour.",
+      "meaning_vi": "Chúng tôi đợi một giờ.",
+      "audio": null,
+      "frame": "We waited for an ___.",
+      "slot_options": [
+        "hour"
+      ],
+      "free_prompt_vi": "Nói đã đợi một giờ, chú ý âm h câm.",
+      "free_required": [
+        [
+          "we waited for an"
+        ],
+        [
+          "hour"
+        ]
+      ],
+      "free_example": "We waited for an hour."
+    },
+    {
+      "id": "g8-u5-p-06",
+      "review": "draft",
+      "level": 1,
+      "text": "My aunt is a teacher.",
+      "meaning_vi": "Dì tôi là giáo viên.",
+      "audio": null,
+      "frame": "My aunt is a ___.",
+      "slot_options": [
+        "teacher",
+        "nurse",
+        "doctor"
+      ],
+      "free_prompt_vi": "Giới thiệu nghề nghiệp của dì em.",
+      "free_required": [
+        [
+          "my aunt is a"
+        ],
+        [
+          "teacher",
+          "nurse",
+          "doctor"
+        ]
+      ],
+      "free_example": "My aunt is a nurse."
+    },
+    {
+      "id": "g8-u5-p-07",
+      "review": "draft",
+      "level": 1,
+      "text": "My uncle is an engineer.",
+      "meaning_vi": "Chú tôi là kỹ sư.",
+      "audio": null,
+      "frame": "My uncle is an ___.",
+      "slot_options": [
+        "engineer",
+        "artist"
+      ],
+      "free_prompt_vi": "Giới thiệu nghề nghiệp của chú em, dùng an.",
+      "free_required": [
+        [
+          "my uncle is an"
+        ],
+        [
+          "engineer",
+          "artist"
+        ]
+      ],
+      "free_example": "My uncle is an artist."
+    },
+    {
+      "id": "g8-u5-p-08",
+      "review": "draft",
+      "level": 1,
+      "text": "I'd like a cup of tea.",
+      "meaning_vi": "Tôi muốn một tách trà.",
+      "audio": null,
+      "frame": "I'd like a cup of ___.",
+      "slot_options": [
+        "tea",
+        "coffee",
+        "milk"
+      ],
+      "free_prompt_vi": "Lịch sự yêu cầu một tách đồ uống.",
+      "free_required": [
+        [
+          "i'd like a cup of"
+        ],
+        [
+          "tea",
+          "coffee",
+          "milk"
+        ]
+      ],
+      "free_example": "I'd like a cup of coffee."
+    },
+    {
+      "id": "g8-u5-p-09",
+      "review": "draft",
+      "level": 2,
+      "text": "We need a lot of rice.",
+      "meaning_vi": "Chúng tôi cần nhiều gạo.",
+      "audio": null,
+      "frame": "We need a lot of ___.",
+      "slot_options": [
+        "rice",
+        "water",
+        "fruit"
+      ],
+      "free_prompt_vi": "Nói thứ cần nhiều để chuẩn bị lễ hội.",
+      "free_required": [
+        [
+          "we need a lot of"
+        ],
+        [
+          "rice",
+          "water",
+          "fruit"
+        ]
+      ],
+      "free_example": "We need a lot of fruit."
+    },
+    {
+      "id": "g8-u5-p-10",
+      "review": "draft",
+      "level": 2,
+      "text": "I bought a lantern. The lantern is red.",
+      "meaning_vi": "Tôi mua một chiếc đèn lồng. Chiếc đèn ấy màu đỏ.",
+      "audio": null,
+      "frame": "I bought a ___. The lantern is red.",
+      "slot_options": [
+        "lantern"
+      ],
+      "free_prompt_vi": "Giới thiệu đèn lồng rồi miêu tả nó bằng the.",
+      "free_required": [
+        [
+          "i bought a"
+        ],
+        [
+          "lantern"
+        ],
+        [
+          ". the lantern is red."
+        ]
+      ],
+      "free_example": "I bought a lantern. The lantern is red."
+    },
+    {
+      "id": "g8-u5-p-11",
+      "review": "draft",
+      "level": 1,
+      "text": "Please pass me the bowl of rice.",
+      "meaning_vi": "Làm ơn đưa tôi bát cơm ấy.",
+      "audio": null,
+      "frame": "Please pass me the bowl of ___.",
+      "slot_options": [
+        "rice",
+        "soup"
+      ],
+      "free_prompt_vi": "Nhờ người khác đưa một bát đồ ăn cụ thể.",
+      "free_required": [
+        [
+          "please pass me the bowl of"
+        ],
+        [
+          "rice",
+          "soup"
+        ]
+      ],
+      "free_example": "Please pass me the bowl of soup."
+    },
+    {
+      "id": "g8-u5-p-12",
+      "review": "draft",
+      "level": 1,
+      "text": "The ceremony starts at nine.",
+      "meaning_vi": "Buổi lễ bắt đầu lúc chín giờ.",
+      "audio": null,
+      "frame": "The ceremony starts at ___.",
+      "slot_options": [
+        "nine",
+        "ten",
+        "eleven"
+      ],
+      "free_prompt_vi": "Nói giờ bắt đầu buổi lễ đã biết.",
+      "free_required": [
+        [
+          "the ceremony starts at"
+        ],
+        [
+          "nine",
+          "ten",
+          "eleven"
+        ]
+      ],
+      "free_example": "The ceremony starts at ten."
+    },
+    {
+      "id": "g8-u5-p-13",
+      "review": "draft",
+      "level": 2,
+      "text": "The gift on the table is for you.",
+      "meaning_vi": "Món quà trên bàn dành cho bạn.",
+      "audio": null,
+      "frame": "The gift on the ___ is for you.",
+      "slot_options": [
+        "table",
+        "chair",
+        "desk"
+      ],
+      "free_prompt_vi": "Xác định món quà bằng vị trí.",
+      "free_required": [
+        [
+          "the gift on the"
+        ],
+        [
+          "table",
+          "chair",
+          "desk"
+        ],
+        [
+          "is for you."
+        ]
+      ],
+      "free_example": "The gift on the desk is for you."
+    },
+    {
+      "id": "g8-u5-p-14",
+      "review": "draft",
+      "level": 2,
+      "text": "The sun rises in the east.",
+      "meaning_vi": "Mặt trời mọc ở phía đông.",
+      "audio": null,
+      "frame": "The sun rises in the ___.",
+      "slot_options": [
+        "east"
+      ],
+      "free_prompt_vi": "Nói câu về mặt trời mọc, dùng the.",
+      "free_required": [
+        [
+          "the sun rises in the"
+        ],
+        [
+          "east"
+        ]
+      ],
+      "free_example": "The sun rises in the east."
+    },
+    {
+      "id": "g8-u5-p-15",
+      "review": "draft",
+      "level": 3,
+      "text": "This is the most exciting festival in our town.",
+      "meaning_vi": "Đây là lễ hội thú vị nhất ở thị trấn chúng tôi.",
+      "audio": null,
+      "frame": "This is the most ___ festival in our town.",
+      "slot_options": [
+        "exciting",
+        "popular",
+        "colourful"
+      ],
+      "free_prompt_vi": "Miêu tả lễ hội bằng so sánh nhất.",
+      "free_required": [
+        [
+          "this is the most"
+        ],
+        [
+          "exciting",
+          "popular",
+          "colourful"
+        ],
+        [
+          "festival in our town."
+        ]
+      ],
+      "free_example": "This is the most colourful festival in our town."
+    },
+    {
+      "id": "g8-u5-p-16",
+      "review": "draft",
+      "level": 2,
+      "text": "The first visitor brings a gift.",
+      "meaning_vi": "Vị khách đầu tiên mang một món quà.",
+      "audio": null,
+      "frame": "The first visitor brings a ___.",
+      "slot_options": [
+        "gift",
+        "lantern",
+        "flower"
+      ],
+      "free_prompt_vi": "Nói vị khách đầu tiên mang gì.",
+      "free_required": [
+        [
+          "the first visitor brings a"
+        ],
+        [
+          "gift",
+          "lantern",
+          "flower"
+        ]
+      ],
+      "free_example": "The first visitor brings a flower."
+    },
+    {
+      "id": "g8-u5-p-17",
+      "review": "draft",
+      "level": 1,
+      "text": "The moon looks bright tonight.",
+      "meaning_vi": "Mặt trăng trông sáng tối nay.",
+      "audio": null,
+      "frame": "The moon looks ___ tonight.",
+      "slot_options": [
+        "bright",
+        "beautiful"
+      ],
+      "free_prompt_vi": "Miêu tả mặt trăng.",
+      "free_required": [
+        [
+          "the moon looks"
+        ],
+        [
+          "bright",
+          "beautiful"
+        ],
+        [
+          "tonight."
+        ]
+      ],
+      "free_example": "The moon looks beautiful tonight."
+    },
+    {
+      "id": "g8-u5-p-18",
+      "review": "draft",
+      "level": 3,
+      "text": "The elderly deserve respect.",
+      "meaning_vi": "Người cao tuổi xứng đáng được tôn trọng.",
+      "audio": null,
+      "frame": "The elderly deserve ___.",
+      "slot_options": [
+        "respect",
+        "care"
+      ],
+      "free_prompt_vi": "Nói điều người cao tuổi xứng đáng nhận.",
+      "free_required": [
+        [
+          "the elderly deserve"
+        ],
+        [
+          "respect",
+          "care"
+        ]
+      ],
+      "free_example": "The elderly deserve care."
+    },
+    {
+      "id": "g8-u5-p-19",
+      "review": "draft",
+      "level": 3,
+      "text": "My cousin lives in the United States.",
+      "meaning_vi": "Anh họ tôi sống ở Hoa Kỳ.",
+      "audio": null,
+      "frame": "My cousin lives in the ___.",
+      "slot_options": [
+        "United States",
+        "United Kingdom"
+      ],
+      "free_prompt_vi": "Nói nơi người họ hàng sống, dùng the.",
+      "free_required": [
+        [
+          "my cousin lives in the"
+        ],
+        [
+          "united states",
+          "united kingdom"
+        ]
+      ],
+      "free_example": "My cousin lives in the United Kingdom."
+    },
+    {
+      "id": "g8-u5-p-20",
+      "review": "draft",
+      "level": 3,
+      "text": "The guitar is a musical instrument.",
+      "meaning_vi": "Đàn ghi-ta là một nhạc cụ.",
+      "audio": null,
+      "frame": "The ___ is a musical instrument.",
+      "slot_options": [
+        "guitar",
+        "piano",
+        "flute"
+      ],
+      "free_prompt_vi": "Giới thiệu một loại nhạc cụ dùng the.",
+      "free_required": [
+        [
+          "the"
+        ],
+        [
+          "guitar",
+          "piano",
+          "flute"
+        ],
+        [
+          "is a musical instrument."
+        ]
+      ],
+      "free_example": "The flute is a musical instrument."
+    },
+    {
+      "id": "g8-u5-p-21",
+      "review": "draft",
+      "level": 3,
+      "text": "The Smiths join our family dinner.",
+      "meaning_vi": "Gia đình Smith tham gia bữa tối của chúng tôi.",
+      "audio": null,
+      "frame": "The Smiths join our family ___.",
+      "slot_options": [
+        "dinner",
+        "lunch"
+      ],
+      "free_prompt_vi": "Nói gia đình Smith tham gia bữa ăn nào.",
+      "free_required": [
+        [
+          "the smiths join our family"
+        ],
+        [
+          "dinner",
+          "lunch"
+        ]
+      ],
+      "free_example": "The Smiths join our family lunch."
+    },
+    {
+      "id": "g8-u5-p-22",
+      "review": "draft",
+      "level": 1,
+      "text": "We live in Viet Nam.",
+      "meaning_vi": "Chúng tôi sống ở Việt Nam.",
+      "audio": null,
+      "frame": "We live in ___.",
+      "slot_options": [
+        "Viet Nam",
+        "Japan",
+        "France"
+      ],
+      "free_prompt_vi": "Nói tên một quốc gia không dùng mạo từ.",
+      "free_required": [
+        [
+          "we live in"
+        ],
+        [
+          "viet nam",
+          "japan",
+          "france"
+        ]
+      ],
+      "free_example": "We live in Viet Nam."
+    },
+    {
+      "id": "g8-u5-p-23",
+      "review": "draft",
+      "level": 2,
+      "text": "Lanterns make the street colourful.",
+      "meaning_vi": "Đèn lồng làm con phố rực rỡ.",
+      "audio": null,
+      "frame": "Lanterns make the street ___.",
+      "slot_options": [
+        "colourful",
+        "bright",
+        "beautiful"
+      ],
+      "free_prompt_vi": "Nói chung về đèn lồng.",
+      "free_required": [
+        [
+          "lanterns make the street"
+        ],
+        [
+          "colourful",
+          "bright",
+          "beautiful"
+        ]
+      ],
+      "free_example": "Lanterns make the street bright."
+    },
+    {
+      "id": "g8-u5-p-24",
+      "review": "draft",
+      "level": 1,
+      "text": "We eat rice every day.",
+      "meaning_vi": "Chúng tôi ăn cơm mỗi ngày.",
+      "audio": null,
+      "frame": "We eat ___ every day.",
+      "slot_options": [
+        "rice",
+        "bread",
+        "fruit"
+      ],
+      "free_prompt_vi": "Nói về món ăn nói chung.",
+      "free_required": [
+        [
+          "we eat"
+        ],
+        [
+          "rice",
+          "bread",
+          "fruit"
+        ],
+        [
+          "every day."
+        ]
+      ],
+      "free_example": "We eat bread every day."
+    },
+    {
+      "id": "g8-u5-p-25",
+      "review": "draft",
+      "level": 2,
+      "text": "Family bonding is important.",
+      "meaning_vi": "Sự gắn kết gia đình rất quan trọng.",
+      "audio": null,
+      "frame": "Family bonding is ___.",
+      "slot_options": [
+        "important",
+        "valuable"
+      ],
+      "free_prompt_vi": "Nêu nhận xét về sự gắn kết gia đình.",
+      "free_required": [
+        [
+          "family bonding is"
+        ],
+        [
+          "important",
+          "valuable"
+        ]
+      ],
+      "free_example": "Family bonding is valuable."
+    },
+    {
+      "id": "g8-u5-p-26",
+      "review": "draft",
+      "level": 1,
+      "text": "We have dinner together.",
+      "meaning_vi": "Chúng tôi ăn tối cùng nhau.",
+      "audio": null,
+      "frame": "We have ___ together.",
+      "slot_options": [
+        "dinner",
+        "lunch",
+        "breakfast"
+      ],
+      "free_prompt_vi": "Nói về bữa ăn thường ngày không dùng mạo từ.",
+      "free_required": [
+        [
+          "we have"
+        ],
+        [
+          "dinner",
+          "lunch",
+          "breakfast"
+        ],
+        [
+          "together."
+        ]
+      ],
+      "free_example": "We have lunch together."
+    },
+    {
+      "id": "g8-u5-p-27",
+      "review": "draft",
+      "level": 2,
+      "text": "We had a lovely dinner yesterday.",
+      "meaning_vi": "Hôm qua chúng tôi có một bữa tối tuyệt vời.",
+      "audio": null,
+      "frame": "We had a ___ dinner yesterday.",
+      "slot_options": [
+        "lovely",
+        "wonderful",
+        "delicious"
+      ],
+      "free_prompt_vi": "Miêu tả một bữa tối bằng a và tính từ.",
+      "free_required": [
+        [
+          "we had a"
+        ],
+        [
+          "lovely",
+          "wonderful",
+          "delicious"
+        ],
+        [
+          "dinner yesterday."
+        ]
+      ],
+      "free_example": "We had a delicious dinner yesterday."
+    },
+    {
+      "id": "g8-u5-p-28",
+      "review": "draft",
+      "level": 2,
+      "text": "The dinner last night was delicious.",
+      "meaning_vi": "Bữa tối hôm qua rất ngon.",
+      "audio": null,
+      "frame": "The dinner last night was ___.",
+      "slot_options": [
+        "delicious",
+        "wonderful"
+      ],
+      "free_prompt_vi": "Nhận xét một bữa ăn cụ thể.",
+      "free_required": [
+        [
+          "the dinner last night was"
+        ],
+        [
+          "delicious",
+          "wonderful"
+        ]
+      ],
+      "free_example": "The dinner last night was wonderful."
+    },
+    {
+      "id": "g8-u5-p-29",
+      "review": "draft",
+      "level": 1,
+      "text": "We go to the festival by bus.",
+      "meaning_vi": "Chúng tôi đi lễ hội bằng xe buýt.",
+      "audio": null,
+      "frame": "We go to the festival by ___.",
+      "slot_options": [
+        "bus",
+        "car",
+        "train"
+      ],
+      "free_prompt_vi": "Nói phương tiện đi lễ hội, dùng by.",
+      "free_required": [
+        [
+          "we go to the festival by"
+        ],
+        [
+          "bus",
+          "car",
+          "train"
+        ]
+      ],
+      "free_example": "We go to the festival by train."
+    },
+    {
+      "id": "g8-u5-p-30",
+      "review": "draft",
+      "level": 2,
+      "text": "We took the bus to the festival.",
+      "meaning_vi": "Chúng tôi đi chuyến xe buýt đến lễ hội.",
+      "audio": null,
+      "frame": "We took the ___ to the festival.",
+      "slot_options": [
+        "bus",
+        "train"
+      ],
+      "free_prompt_vi": "Nói phương tiện cụ thể đã đi.",
+      "free_required": [
+        [
+          "we took the"
+        ],
+        [
+          "bus",
+          "train"
+        ],
+        [
+          "to the festival."
+        ]
+      ],
+      "free_example": "We took the train to the festival."
+    },
+    {
+      "id": "g8-u5-p-31",
+      "review": "draft",
+      "level": 1,
+      "text": "I go to school every morning.",
+      "meaning_vi": "Tôi đi học mỗi sáng.",
+      "audio": null,
+      "frame": "I go to school every ___.",
+      "slot_options": [
+        "morning",
+        "weekday"
+      ],
+      "free_prompt_vi": "Nói thói quen đi học, không dùng the.",
+      "free_required": [
+        [
+          "i go to school every"
+        ],
+        [
+          "morning",
+          "weekday"
+        ]
+      ],
+      "free_example": "I go to school every morning."
+    },
+    {
+      "id": "g8-u5-p-32",
+      "review": "draft",
+      "level": 3,
+      "text": "My mother went to the school to meet my teacher.",
+      "meaning_vi": "Mẹ tôi đến trường để gặp giáo viên của tôi.",
+      "audio": null,
+      "frame": "My mother went to the school to meet my ___.",
+      "slot_options": [
+        "teacher",
+        "class teacher"
+      ],
+      "free_prompt_vi": "Nói mục đích mẹ đến trường, dùng the school.",
+      "free_required": [
+        [
+          "my mother went to the school to meet my"
+        ],
+        [
+          "teacher",
+          "class teacher"
+        ]
+      ],
+      "free_example": "My mother went to the school to meet my teacher."
+    },
+    {
+      "id": "g8-u5-p-33",
+      "review": "draft",
+      "level": 1,
+      "text": "We play football after the ceremony.",
+      "meaning_vi": "Chúng tôi chơi bóng đá sau buổi lễ.",
+      "audio": null,
+      "frame": "We play ___ after the ceremony.",
+      "slot_options": [
+        "football",
+        "chess",
+        "badminton"
+      ],
+      "free_prompt_vi": "Nói môn thể thao hoặc trò chơi không dùng mạo từ.",
+      "free_required": [
+        [
+          "we play"
+        ],
+        [
+          "football",
+          "chess",
+          "badminton"
+        ],
+        [
+          "after the ceremony."
+        ]
+      ],
+      "free_example": "We play chess after the ceremony."
+    },
+    {
+      "id": "g8-u5-p-34",
+      "review": "draft",
+      "level": 1,
+      "text": "Flowers bloom in spring.",
+      "meaning_vi": "Hoa nở vào mùa xuân.",
+      "audio": null,
+      "frame": "Flowers bloom in ___.",
+      "slot_options": [
+        "spring"
+      ],
+      "free_prompt_vi": "Nói về mùa không dùng mạo từ.",
+      "free_required": [
+        [
+          "flowers bloom in"
+        ],
+        [
+          "spring"
+        ]
+      ],
+      "free_example": "Flowers bloom in spring."
+    },
+    {
+      "id": "g8-u5-p-35",
+      "review": "draft",
+      "level": 1,
+      "text": "My friend speaks English.",
+      "meaning_vi": "Bạn tôi nói tiếng Anh.",
+      "audio": null,
+      "frame": "My friend speaks ___.",
+      "slot_options": [
+        "English",
+        "Vietnamese",
+        "French"
+      ],
+      "free_prompt_vi": "Nói ngôn ngữ bạn em sử dụng.",
+      "free_required": [
+        [
+          "my friend speaks"
+        ],
+        [
+          "english",
+          "vietnamese",
+          "french"
+        ]
+      ],
+      "free_example": "My friend speaks Vietnamese."
+    },
+    {
+      "id": "g8-u5-p-36",
+      "review": "draft",
+      "level": 1,
+      "text": "I visit my grandparents at Tet.",
+      "meaning_vi": "Tôi thăm ông bà vào dịp Tết.",
+      "audio": null,
+      "frame": "I visit my ___ at Tet.",
+      "slot_options": [
+        "grandparents",
+        "relatives",
+        "friends"
+      ],
+      "free_prompt_vi": "Nói người em đến thăm dịp Tết.",
+      "free_required": [
+        [
+          "i visit my"
+        ],
+        [
+          "grandparents",
+          "relatives",
+          "friends"
+        ],
+        [
+          "at tet."
+        ]
+      ],
+      "free_example": "I visit my relatives at Tet."
+    },
+    {
+      "id": "g8-u5-p-37",
+      "review": "draft",
+      "level": 2,
+      "text": "We usually decorate our house with flowers.",
+      "meaning_vi": "Chúng tôi thường trang trí nhà bằng hoa.",
+      "audio": null,
+      "frame": "We usually decorate our house with ___.",
+      "slot_options": [
+        "flowers",
+        "lanterns",
+        "lights"
+      ],
+      "free_prompt_vi": "Nói cách gia đình trang trí nhà.",
+      "free_required": [
+        [
+          "we usually decorate our house with"
+        ],
+        [
+          "flowers",
+          "lanterns",
+          "lights"
+        ]
+      ],
+      "free_example": "We usually decorate our house with lanterns."
+    },
+    {
+      "id": "g8-u5-p-38",
+      "review": "draft",
+      "level": 2,
+      "text": "You should use both hands when receiving a gift.",
+      "meaning_vi": "Bạn nên dùng hai tay khi nhận quà.",
+      "audio": null,
+      "frame": "You should use both hands when receiving a ___.",
+      "slot_options": [
+        "gift",
+        "present"
+      ],
+      "free_prompt_vi": "Đưa lời khuyên về cách nhận quà.",
+      "free_required": [
+        [
+          "you should use both hands when receiving a"
+        ],
+        [
+          "gift",
+          "present"
+        ]
+      ],
+      "free_example": "You should use both hands when receiving a gift."
+    },
+    {
+      "id": "g8-u5-p-39",
+      "review": "draft",
+      "level": 3,
+      "text": "You shouldn't sweep the floor on the first day of Tet if your family follows that custom.",
+      "meaning_vi": "Bạn không nên quét sàn ngày đầu Tết nếu gia đình theo phong tục đó.",
+      "audio": null,
+      "frame": "You shouldn't sweep the floor on the first day of ___ if your family follows that custom.",
+      "slot_options": [
+        "Tet"
+      ],
+      "free_prompt_vi": "Nêu một điều kiêng kỵ ngày Tết có điều kiện.",
+      "free_required": [
+        [
+          "you shouldn't sweep the floor on the first day of"
+        ],
+        [
+          "tet"
+        ],
+        [
+          "if your family follows that custom."
+        ]
+      ],
+      "free_example": "You shouldn't sweep the floor on the first day of Tet if your family follows that custom."
+    },
+    {
+      "id": "g8-u5-p-40",
+      "review": "draft",
+      "level": 1,
+      "text": "We wish you good health and happiness.",
+      "meaning_vi": "Chúng tôi chúc bạn sức khỏe và hạnh phúc.",
+      "audio": null,
+      "frame": "We wish you good health and ___.",
+      "slot_options": [
+        "happiness",
+        "success"
+      ],
+      "free_prompt_vi": "Nói lời chúc dịp Tết.",
+      "free_required": [
+        [
+          "we wish you good health and"
+        ],
+        [
+          "happiness",
+          "success"
+        ]
+      ],
+      "free_example": "We wish you good health and happiness."
+    },
+    {
+      "id": "g8-u5-p-41",
+      "review": "draft",
+      "level": 1,
+      "text": "What do you usually do at Tet?",
+      "meaning_vi": "Bạn thường làm gì vào dịp Tết?",
+      "audio": null,
+      "frame": "What do you usually do at ___?",
+      "slot_options": [
+        "Tet",
+        "Christmas"
+      ],
+      "free_prompt_vi": "Hỏi về hoạt động trong dịp lễ.",
+      "free_required": [
+        [
+          "what do you usually do at"
+        ],
+        [
+          "tet",
+          "christmas"
+        ]
+      ],
+      "free_example": "What do you usually do at Tet?"
+    },
+    {
+      "id": "g8-u5-p-42",
+      "review": "draft",
+      "level": 3,
+      "text": "Why is this tradition important to your family?",
+      "meaning_vi": "Vì sao truyền thống này quan trọng với gia đình bạn?",
+      "audio": null,
+      "frame": "Why is this tradition important to your ___?",
+      "slot_options": [
+        "family",
+        "community"
+      ],
+      "free_prompt_vi": "Hỏi lý do một truyền thống quan trọng.",
+      "free_required": [
+        [
+          "why is this tradition important to your"
+        ],
+        [
+          "family",
+          "community"
+        ]
+      ],
+      "free_example": "Why is this tradition important to your community?"
+    },
+    {
+      "id": "g8-u5-p-43",
+      "review": "draft",
+      "level": 1,
+      "text": "Can I give you a gift?",
+      "meaning_vi": "Tôi có thể tặng bạn một món quà không?",
+      "audio": null,
+      "frame": "Can I give you a ___?",
+      "slot_options": [
+        "gift",
+        "present",
+        "lantern"
+      ],
+      "free_prompt_vi": "Hỏi lịch sự khi muốn tặng quà.",
+      "free_required": [
+        [
+          "can i give you a"
+        ],
+        [
+          "gift",
+          "present",
+          "lantern"
+        ]
+      ],
+      "free_example": "Can I give you a present?"
+    },
+    {
+      "id": "g8-u5-p-44",
+      "review": "draft",
+      "level": 2,
+      "text": "Thank you for inviting me to the ceremony.",
+      "meaning_vi": "Cảm ơn bạn đã mời tôi đến buổi lễ.",
+      "audio": null,
+      "frame": "Thank you for inviting me to the ___.",
+      "slot_options": [
+        "ceremony",
+        "festival",
+        "party"
+      ],
+      "free_prompt_vi": "Cảm ơn lời mời.",
+      "free_required": [
+        [
+          "thank you for inviting me to the"
+        ],
+        [
+          "ceremony",
+          "festival",
+          "party"
+        ]
+      ],
+      "free_example": "Thank you for inviting me to the festival."
+    },
+    {
+      "id": "g8-u5-p-45",
+      "review": "draft",
+      "level": 3,
+      "text": "We keep this tradition because it brings us together.",
+      "meaning_vi": "Chúng tôi giữ truyền thống này vì nó gắn kết mọi người.",
+      "audio": null,
+      "frame": "We keep this tradition because it brings us ___.",
+      "slot_options": [
+        "together"
+      ],
+      "free_prompt_vi": "Giải thích vì sao duy trì truyền thống.",
+      "free_required": [
+        [
+          "we keep this tradition because it brings us"
+        ],
+        [
+          "together"
+        ]
+      ],
+      "free_example": "We keep this tradition because it brings us together."
+    },
+    {
+      "id": "g8-u5-p-46",
+      "review": "draft",
+      "level": 1,
+      "text": "We sing a song at the family reunion.",
+      "meaning_vi": "Chúng tôi hát một bài tại buổi sum họp.",
+      "audio": null,
+      "frame": "We sing a ___ at the family reunion.",
+      "slot_options": [
+        "song"
+      ],
+      "free_prompt_vi": "Luyện âm /ŋ/ trong sing và song.",
+      "free_required": [
+        [
+          "we sing a"
+        ],
+        [
+          "song"
+        ],
+        [
+          "at the family reunion."
+        ]
+      ],
+      "free_example": "We sing a song at the family reunion."
+    },
+    {
+      "id": "g8-u5-p-47",
+      "review": "draft",
+      "level": 2,
+      "text": "Nine lanterns hang near the door.",
+      "meaning_vi": "Chín chiếc đèn lồng treo gần cửa.",
+      "audio": null,
+      "frame": "___ lanterns hang near the door.",
+      "slot_options": [
+        "Nine",
+        "Ten"
+      ],
+      "free_prompt_vi": "Luyện âm /n/ trong nine và /ŋ/ trong hang.",
+      "free_required": [
+        [
+          "nine",
+          "ten"
+        ],
+        [
+          "lanterns hang near the door."
+        ]
+      ],
+      "free_example": "Nine lanterns hang near the door."
+    },
+    {
+      "id": "g8-u5-p-48",
+      "review": "draft",
+      "level": 2,
+      "text": "We bring gifts and thank our grandparents.",
+      "meaning_vi": "Chúng tôi mang quà và cảm ơn ông bà.",
+      "audio": null,
+      "frame": "We bring gifts and thank our ___.",
+      "slot_options": [
+        "grandparents",
+        "parents",
+        "hosts"
+      ],
+      "free_prompt_vi": "Luyện âm /ŋ/ trong bring và thank.",
+      "free_required": [
+        [
+          "we bring gifts and thank our"
+        ],
+        [
+          "grandparents",
+          "parents",
+          "hosts"
+        ]
+      ],
+      "free_example": "We bring gifts and thank our parents."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "g8-u5-d-1",
+      "review": "draft",
+      "level": 1,
+      "title": "Tet preparations",
+      "title_vi": "Chuẩn bị Tết",
+      "roles": [
+        "Mai",
+        "Alex"
+      ],
+      "turns": [
+        {
+          "speaker": "Mai",
+          "text": "What do you do before Tet?",
+          "hint_vi": "Bạn làm gì trước Tết?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "We clean and decorate our house.",
+          "hint_vi": "Chúng tôi dọn dẹp và trang trí nhà.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Do you buy flowers?",
+          "hint_vi": "Bạn có mua hoa không?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yes, we buy a blossom branch.",
+          "hint_vi": "Có, chúng tôi mua một cành hoa.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "What do you do on New Year's Day?",
+          "hint_vi": "Bạn làm gì vào ngày đầu năm?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "We visit our grandparents.",
+          "hint_vi": "Chúng tôi thăm ông bà.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u5-d-2",
+      "review": "draft",
+      "level": 2,
+      "title": "At a festival",
+      "title_vi": "Tại lễ hội",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "What is that tall bamboo pole?",
+          "hint_vi": "Cây tre cao kia là gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "It is a bamboo pole for Tet.",
+          "hint_vi": "Đó là cây nêu ngày Tết.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Why do some families put it up?",
+          "hint_vi": "Vì sao một số gia đình dựng cây nêu?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "They believe it helps chase away bad spirits.",
+          "hint_vi": "Họ tin rằng nó giúp xua đuổi tà ma.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What else can we see here?",
+          "hint_vi": "Chúng ta còn có thể xem gì ở đây?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "We can watch a martial arts performance.",
+          "hint_vi": "Chúng ta có thể xem một màn biểu diễn võ thuật.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u5-d-3",
+      "review": "draft",
+      "level": 2,
+      "title": "A family meal",
+      "title_vi": "Bữa ăn gia đình",
+      "roles": [
+        "Mai",
+        "Alex"
+      ],
+      "turns": [
+        {
+          "speaker": "Mai",
+          "text": "Would you like some rice?",
+          "hint_vi": "Bạn muốn ăn một ít cơm không?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yes, please. What are the table manners here?",
+          "hint_vi": "Vâng. Ở đây có phép tắc ăn uống nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "In my family, we wait for our grandparents before eating.",
+          "hint_vi": "Trong gia đình tôi, chúng tôi đợi ông bà trước khi ăn.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Should I use both hands to receive a gift?",
+          "hint_vi": "Tôi có nên dùng hai tay nhận quà không?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Yes, that is a polite way to receive it.",
+          "hint_vi": "Có, đó là cách nhận quà lịch sự.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Thank you for inviting me to dinner.",
+          "hint_vi": "Cảm ơn bạn đã mời tôi ăn tối.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u5-d-4",
+      "review": "draft",
+      "level": 3,
+      "title": "Keeping traditions",
+      "title_vi": "Gìn giữ truyền thống",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "What tradition is important to your family?",
+          "hint_vi": "Truyền thống nào quan trọng với gia đình bạn?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "We have a family reunion at Tet.",
+          "hint_vi": "Chúng tôi sum họp gia đình vào dịp Tết.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Why do you enjoy this tradition?",
+          "hint_vi": "Vì sao bạn thích truyền thống này?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "It helps us stay close and share stories.",
+          "hint_vi": "Nó giúp chúng tôi gần gũi và chia sẻ chuyện trò.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "How can young people keep traditions alive?",
+          "hint_vi": "Người trẻ có thể gìn giữ truyền thống bằng cách nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "They can learn from older relatives and take part in family activities.",
+          "hint_vi": "Họ có thể học hỏi người thân lớn tuổi và tham gia các hoạt động gia đình.",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "g8-u5-r-1",
+      "review": "draft",
+      "level": 1,
+      "title": "Tet with a friend",
+      "situation_vi": "Giới thiệu hoạt động ngày Tết cho bạn.",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Talk about Tet activities.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What do you do before Tet?",
+          "expect_any": [
+            "clean",
+            "decorate",
+            "shop"
+          ],
+          "hint": "We decorate our house."
+        },
+        {
+          "bot": "What food do you make?",
+          "expect_any": [
+            "chung cakes",
+            "sticky rice",
+            "cake"
+          ],
+          "hint": "We make Chung cakes."
+        },
+        {
+          "bot": "Who do you visit at Tet?",
+          "expect_any": [
+            "grandparents",
+            "relatives",
+            "friends"
+          ],
+          "hint": "We visit our grandparents."
+        },
+        {
+          "bot": "What do you wish them?",
+          "expect_any": [
+            "health",
+            "happiness",
+            "luck"
+          ],
+          "hint": "I wish them good health."
+        }
+      ],
+      "closing": "Happy Tet! Thank you for sharing."
+    },
+    {
+      "id": "g8-u5-r-2",
+      "review": "draft",
+      "level": 2,
+      "title": "Festival visitor",
+      "situation_vi": "Giới thiệu lễ hội cho khách tham quan.",
+      "bot_name": "Alex",
+      "ai_role": "visitor",
+      "goal": "Describe festival activities.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What can I see at the festival?",
+          "expect_any": [
+            "lanterns",
+            "acrobatics",
+            "martial arts",
+            "dances",
+            "gongs"
+          ],
+          "hint": "You can see a martial arts performance."
+        },
+        {
+          "bot": "When does the ceremony start?",
+          "expect_any": [
+            "o'clock",
+            "morning",
+            "afternoon",
+            "nine",
+            "ten",
+            "eight"
+          ],
+          "hint": "It starts at nine o'clock."
+        },
+        {
+          "bot": "How can we get there?",
+          "expect_any": [
+            "bus",
+            "car",
+            "walk",
+            "bike",
+            "train"
+          ],
+          "hint": "We can go there by bus."
+        },
+        {
+          "bot": "What should I bring?",
+          "expect_any": [
+            "water",
+            "hat",
+            "camera",
+            "bag"
+          ],
+          "hint": "You should bring some water."
+        }
+      ],
+      "closing": "Thanks for your advice. Let's go!"
+    },
+    {
+      "id": "g8-u5-r-3",
+      "review": "draft",
+      "level": 2,
+      "title": "A dinner guest",
+      "situation_vi": "Hướng dẫn khách về phép tắc ăn uống trong gia đình.",
+      "bot_name": "Alex",
+      "ai_role": "guest",
+      "goal": "Give polite advice.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "When should I start eating?",
+          "expect_any": [
+            "wait",
+            "elders",
+            "grandparents"
+          ],
+          "hint": "You should wait for the elders."
+        },
+        {
+          "bot": "How should I receive a gift?",
+          "expect_any": [
+            "both hands",
+            "two hands"
+          ],
+          "hint": "You should use both hands."
+        },
+        {
+          "bot": "What should I say when I receive a gift?",
+          "expect_any": [
+            "thank you",
+            "thanks"
+          ],
+          "hint": "You should say thank you."
+        },
+        {
+          "bot": "What would you like to drink?",
+          "expect_any": [
+            "tea",
+            "water",
+            "juice",
+            "milk"
+          ],
+          "hint": "I'd like a cup of tea."
+        }
+      ],
+      "closing": "Thank you for inviting me."
+    },
+    {
+      "id": "g8-u5-r-4",
+      "review": "draft",
+      "level": 3,
+      "title": "A culture interview",
+      "situation_vi": "Trả lời phỏng vấn về truyền thống gia đình.",
+      "bot_name": "Alex",
+      "ai_role": "interviewer",
+      "goal": "Explain and discuss traditions.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What family tradition do you enjoy?",
+          "expect_any": [
+            "reunion",
+            "meal",
+            "tet",
+            "visit",
+            "cooking"
+          ],
+          "hint": "I enjoy our family reunion at Tet."
+        },
+        {
+          "bot": "Why is it important?",
+          "expect_any": [
+            "bonding",
+            "together",
+            "close",
+            "respect"
+          ],
+          "hint": "It brings our family together."
+        },
+        {
+          "bot": "How do you learn about this tradition?",
+          "expect_any": [
+            "parents",
+            "grandparents",
+            "relatives",
+            "family"
+          ],
+          "hint": "I learn about it from my grandparents."
+        },
+        {
+          "bot": "How can you pass it down in the future?",
+          "expect_any": [
+            "teach",
+            "share",
+            "children",
+            "stories",
+            "practise"
+          ],
+          "hint": "I can share stories and teach my children."
+        }
+      ],
+      "closing": "Thank you for telling me about your traditions."
+    }
+  ]
+}

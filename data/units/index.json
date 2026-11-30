@@ -7,6 +7,7 @@
     { "unit": 4, "grade": 6, "label": "Lớp 6 · Unit 4", "title": "My Neighbourhood", "file": "unit-04.json" },
     { "unit": 5, "title": "Natural Wonders of Viet Nam", "file": null },
     { "unit": 6, "title": "Our Tet Holiday", "file": null },
-    { "unit": 804, "grade": 8, "label": "Lớp 8 · Unit 4", "title": "Ethnic Groups of Viet Nam", "file": "unit-804.json" }
+    { "unit": 804, "grade": 8, "label": "Lớp 8 · Unit 4", "title": "Ethnic Groups of Viet Nam", "file": "unit-804.json" },
+    { "unit": 805, "grade": 8, "label": "Lớp 8 · Unit 5", "title": "Our Customs and Traditions", "file": "unit-805.json" }
   ]
 }

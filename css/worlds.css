@@ -64,7 +64,7 @@ body.magic[data-theme="g8"] .nv-ambient i { background: #fff; }
   font-size: clamp(26px, 7vw, 46px); color: var(--w-title); text-shadow: 0 1px 0 rgba(255, 255, 255, .4); }
 .theme-g8 .nv-banner-text { font-size: clamp(18px, 4.6vw, 32px); text-shadow: 0 2px 4px rgba(0, 0, 0, .45); }
 .nv-banner-topic .nv-banner-text { font-size: clamp(19px, 5vw, 34px); }
-.theme-g8 .nv-banner-topic .nv-banner-text { font-size: clamp(16px, 4.2vw, 30px); }
+.theme-g8 .nv-banner-topic .nv-banner-text { font-size: clamp(15px, 3.9vw, 26px); }
 .nv-grade-pill { display: inline-block; margin: 4px 0 2px; padding: 4px 18px; border-radius: 99px; font-weight: 800; font-size: 16px;
   color: #3b2208; background: linear-gradient(180deg, #fff1c4, #e5b453); border: 2px solid #b9822b; box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }
 .nv-level-badge { display: inline-block; margin: 0 0 12px; padding: 6px 20px; border-radius: 99px; font-weight: 800; font-size: 17px; color: #fff;

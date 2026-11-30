@@ -15,7 +15,9 @@ const VERBS = set('am is are was were be been have has had do does did can could
   + 'play plays played study studies studied learn learns read reads live lives get gets got make makes made take takes took need needs think '
   + 'know see sit sits walk walks ride rides come comes came eat eats drink help helps use uses wear wears borrow lend give call called name '
   + 'prefer prefers visit visits buy bought hope feel feels look looks find watch watches speak speaks talk say draw paint swim dance sing cook '
-  + 'connect connects meet meets recommend show shows ask asks listen listens turn keep keeps cannot let');
+  + 'connect connects meet meets recommend show shows ask asks listen listens turn keep keeps cannot let '
+  + 'wish wishes wait waits start starts begin begins bring brings brought receive receives decorate decorates clean cleans wrap wraps celebrate celebrates '
+  + 'teach teaches share shares tell tells pass passes pray prays worship respect respects believe believes put puts sweep join joins practise practises');
 const LINKERS = ['because', 'and', 'but', 'so', 'also', 'when', 'after', 'before', 'then', 'or'];
 const PLAIN = set('yes no hi hello okay ok yeah sure');
 const POLITE = ['thank', 'thanks', 'please', 'nice to meet', 'sorry', 'excuse me', 'you are welcome', 'see you', 'goodbye', 'bye'];
@@ -38,7 +40,7 @@ const PLACE = set('in at on near next opposite behind between under above from t
   + 'canteen gym lab hall museum temple pagoda church cinema hospital station bank shop shops store supermarket restaurant cafe zoo beach mountain '
   + 'mountains river lake square centre center office building floor area neighbourhood communal stadium theatre bakery pharmacy post');
 const PEOPLE = set('mother mom mum father dad parents brother sister grandparents grandmother grandma grandfather grandpa family friend friends '
-  + 'teacher teachers classmate classmates elders elder people students student he she they mr mrs ms miss uncle aunt cousin everyone doctor members guide');
+  + 'teacher teachers classmate classmates elders elder people students student he she they mr mrs ms miss uncle aunt cousin relative relatives neighbour neighbours everyone doctor members guide');
 const DIRECTION = set('go turn left right straight take walk bus bike cross along past corner map follow first second street road');
 // Động từ KHÔNG chỉ hoạt động (dùng cho câu hỏi "What do you do…?").
 const BE_DO = set('am is are was were be been have has had can could will would should shall cannot let like likes love loves want wants need needs hope think know feel feels');
@@ -99,6 +101,8 @@ export function analyse(turn, heard) {
 
   const topic = [...(turn.expect_any || []), ...contentWords(turn.bot), ...contentWords(turn.hint)];
   const usedTopic = [...new Set(topic.filter((t) => !PLAIN.has(normalize(t)) && !VERBS.has(normalize(t)) && has(hay, t)))];
+  // Từ thầy cô ghi ở cột Từ chấp nhận (bỏ Yes/No và từ có sẵn trong câu hỏi).
+  const accepted = (turn.expect_any || []).some((t) => !PLAIN.has(normalize(t)) && !has(q, t) && has(hay, t));
   const topicStems = new Set(topic.flatMap((t) => words(normalize(t))).filter((x) => !PLAIN.has(x)).map(stem));
   // Chỉ tính danh từ / tính từ: động từ chung (like, go, have…) không cho biết câu trả lời đúng chủ đề.
   const linked = w.filter((x) => x.length > 2 && !STOP.has(x) && !VERBS.has(x) && (topicStems.has(stem(x)) || unitWords.has(stem(x))));
@@ -114,7 +118,7 @@ export function analyse(turn, heard) {
   const fits = qtype ? qtype.fit(w, hay) : true;
   const related = linked.length > 0 || usedTopic.length > 0 || (yesNoQ && startsYesNo) || polite.length > 0
     || topic.some((t) => PLAIN.has(normalize(t)) && has(hay, t));
-  return { heard, n, sentence, linkers, polite, usedTopic, linked, linkedCommon, yesNoQ, choiceQ, isQuestion, qtype, fits, startsYesNo, echo, copied, related };
+  return { heard, n, sentence, linkers, polite, usedTopic, linked, linkedCommon, yesNoQ, choiceQ, isQuestion, qtype, fits, startsYesNo, echo, copied, related, accepted };
 }
 
 // "Trả lời đúng câu hỏi" (on-topic):
@@ -126,7 +130,7 @@ function onTopic(a) {
   if (!a.isQuestion) return a.related;   // máy chào / chúc: đáp lại lịch sự hoặc đúng chủ đề
   if (a.qtype && a.qtype.id === 'like') return a.fits && (a.related || a.linkedCommon.length > 0);   // sở thích: phải nói thích CÁI GÌ
   if (a.qtype && a.qtype.id === 'describe') return a.fits || a.related;   // "It is…" hoặc nhắc đúng thứ được hỏi
-  if (a.qtype) return a.fits;
+  if (a.qtype) return a.fits || (!a.echo && a.accepted);   // hoặc dùng đúng từ thầy cô chấp nhận (VD When should I start? > wait for the elders)
   return a.related;
 }
 
