@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 28/11/2026 (giao diện mới: trang chủ chọn khối, bản đồ Unit, 3 cấp độ SpeakUp – SpeakBoost – SpeakSmart).
+Cập nhật lần cuối: 30/11/2026 (chấm từ vựng: viết liền, rời, Anh, Mỹ, đồng âm; giữ phương án nhận diện phụ).
 
 ---
 
@@ -138,10 +138,12 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 - Nút 🔊/🔇 ở góc trên trang chính tắt/bật **toàn bộ** âm thanh; lựa chọn lưu trên máy (`sb.sound`).
 - Bìa: đã bỏ chữ SpeakBoost lớn, chỉ giữ logo trên cùng (to hơn); dải ruy băng câu bùa là tâm điểm.
 
-**Nghe lời nói** (`speech.js`, bản `speech-2026-11-28a`):
+**Nghe lời nói** (`speech.js`, bản `speech-2026-11-30a`):
 - Máy nghe liên tục và **chỉ dừng khi học sinh im lặng khoảng 2 giây** (iPhone 1,8 giây), tối đa 15 giây một lượt (iPhone 8 giây).
 - Chrome Android hay tự ngắt phiên nghe ở lần ngắt hơi đầu tiên: máy tự nghe tiếp (tối đa 6 lần) và ghép các đoạn lại; đoạn bị gửi lặp được gộp. Đây là lỗi "đọc câu dài bị cắt ngang rồi báo sai" học sinh báo ngày 28/11/2026.
 - Chữ số máy nghe được được đổi thành chữ trước khi so khớp: "7:00" → seven, "6:45 a.m." → six forty five am, "2" → two, "1st" → first (`match.js`).
+- **Chấm từ vựng** (`match.js`, 30/11/2026): không phân biệt viết liền / rời (lamp post = lamppost), chính tả Anh / Mỹ (centre = center), số nhiều, tên cửa hàng có / không 's, và từ đồng âm thật (bin = been). Không nhận từ chỉ đọc gần giống (Ben, bean, pin, police). Sai 2 lần thì gợi ý nói cả câu ví dụ.
+- Khi ghép nhiều đoạn nghe, giữ các phương án nhận diện phụ của từng đoạn (trước 30/11 bị mất, nên đọc đúng mà có tiếng ồn theo sau vẫn bị chấm sai).
 
 ---
 

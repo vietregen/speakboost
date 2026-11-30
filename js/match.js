@@ -13,6 +13,8 @@ const CONTRACTIONS = [
 const SPELLING = [
   [/\bmath\b/g, 'maths'], [/\bfavorite\b/g, 'favourite'], [/\bcolor\b/g, 'colour'],
   [/\bschoolbag\b/g, 'school bag'], [/\bbreaktime\b/g, 'break time'], [/\bok\b/g, 'okay'],
+  [/\bcenter(s?)\b/g, 'centre$1'], [/\btheater(s?)\b/g, 'theatre$1'], [/\bneighbor/g, 'neighbour'], [/\bcolored\b/g, 'coloured'],
+  [/\bgray\b/g, 'grey'], [/\blamppost/g, 'lamp post'], [/\bgreen grocer/g, 'greengrocer'],
 ];
 
 // Máy nhận diện hay viết số bằng chữ số ("7:00", "2", "7 a.m.") trong khi câu mẫu viết bằng chữ ("seven").
@@ -90,12 +92,39 @@ export function bestSentenceMatch(targets, alternatives) {
   return best || { ...compareSentence(list[0], ''), target: list[0], heard: '' };
 }
 
-// Một từ / cụm từ: đúng nếu bất kỳ phương án nào chứa từ đó hoặc biến thể đã khai báo.
-export function matchWord(word, variants, alternatives) {
+// Từ ĐỒNG ÂM (đọc giống nhau): máy nghe một từ lẻ không có ngữ cảnh nên hay viết thành từ kia.
+// Chỉ ghi từ đồng âm thật; không ghi từ đọc gần giống (Ben, bean, pin, police…).
+const HOMOPHONES = { bin: ['been'], palace: ['pallas'], weave: ["we've"], cheap: ['cheep'], raise: ['rays', 'raze'] };
+
+// Các cách viết khác của CÙNG một từ: số nhiều, tên cửa hàng có / không có 's, từ đồng âm.
+function wordForms(word, variants) {
   const forms = [word, ...(variants || [])];
+  const w = String(word).toLowerCase().replace(/[’`]/g, "'");
+  if (/'s$/.test(w)) forms.push(w.slice(0, -2));                        // greengrocer's → greengrocer
+  else if (/[^aeiou]y$/.test(w)) forms.push(`${w.slice(0, -1)}ies`);
+  else forms.push(/(s|x|z|ch|sh)$/.test(w) ? `${w}es` : `${w}s`);       // palace → palaces (Unit 1 vốn đã nhận số nhiều)
+  return [...forms, ...(HOMOPHONES[w] || [])];
+}
+
+// Có từ / cụm từ này không, KHÔNG phân biệt viết liền hay viết rời: lamp post = lamppost, notebook = note book.
+// So trọn từ: "pen" không khớp "pencil".
+function hasForm(hay, form) {
+  const f = normalize(form).replace(/ /g, '');
+  if (!f) return false;
+  const w = hay.split(' ');
+  for (let i = 0; i < w.length; i++) {
+    let s = '';
+    for (let j = i; j < w.length && s.length < f.length; j++) { s += w[j]; if (s === f) return true; }
+  }
+  return false;
+}
+
+// Một từ / cụm từ: đúng nếu bất kỳ phương án nào chứa từ đó (hoặc cách viết khác của nó).
+export function matchWord(word, variants, alternatives) {
+  const forms = wordForms(word, variants);
   for (const alt of alternatives) {
     const hay = normalize(alt);
-    if (forms.some((f) => hasPhrase(hay, f))) return { ok: true, heard: alt };
+    if (forms.some((f) => hasForm(hay, f))) return { ok: true, heard: alt };
   }
   return { ok: false, heard: alternatives[0] || '' };
 }

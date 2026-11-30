@@ -151,7 +151,7 @@ const IOS_NO_SPEECH = 'Máy chưa nghe thấy tiếng. Trên iPhone/iPad cần b
 let activeRec = null;
 
 // ---- Nhật ký chẩn đoán: mở trang với ?debug=1 để xem máy nhận diện báo gì (dùng khi thử trên iPhone) ----
-export const VERSION = 'speech-2026-11-29a';
+export const VERSION = 'speech-2026-11-30a';
 const DEBUG = /[?&]debug=1/.test(location.search);
 let logBox = null;
 function dlog(msg) {
@@ -191,7 +191,7 @@ export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
     const startedAt = Date.now();
     const maxMs = continuous ? 60000 : IS_IOS ? 8000 : 15000;
     const pieces = [];       // các đoạn đã chốt
-    let lastAlts = null;     // các phương án của đoạn chốt gần nhất (dùng khi cả câu chỉ có 1 đoạn)
+    const pieceAlts = [];    // các phương án nhận diện của từng đoạn (cùng thứ tự với pieces)
     let interim = [];        // kết quả tạm mới nhất
     let done = false, userStop = false, restarts = 0;
     let silenceTimer = null, maxTimer = null, endTimer = null;
@@ -210,17 +210,22 @@ export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
     const addPiece = (text, alts) => {
       const p = String(text || '').trim();
       if (!p) return;
-      const last = pieces[pieces.length - 1];
-      if (last && normText(p).startsWith(normText(last))) pieces[pieces.length - 1] = p;   // bản đầy đủ hơn của đoạn trước
-      else if (last && normText(last).endsWith(normText(p))) return;                     // đoạn lặp lại
-      else pieces.push(p);
-      lastAlts = alts && alts.length ? alts : [p];
+      const list = alts && alts.length ? alts : [p];
+      const k = pieces.length - 1;
+      const last = pieces[k];
+      if (last && normText(p) === normText(last)) pieceAlts[k] = [...new Set([...pieceAlts[k], ...list])];      // nói / gửi lặp lại: gộp phương án
+      else if (last && normText(p).startsWith(`${normText(last)} `)) { pieces[k] = p; pieceAlts[k] = list; }     // bản đầy đủ hơn của đoạn trước
+      else if (last && normText(last).endsWith(` ${normText(p)}`)) return;                                       // đoạn lặp lại
+      else { pieces.push(p); pieceAlts.push(list); }
     };
+    // Trả về câu ghép từ phương án đầu của mỗi đoạn, kèm các câu thay MỘT đoạn bằng phương án khác của đoạn đó.
+    // (Trước đây có 2 đoạn trở lên là mất hết phương án phụ: đọc đúng mà có tiếng ồn theo sau thì bị chấm sai.)
     const result = () => {
-      const all = [...pieces, ...interim].filter(Boolean);
-      if (!all.length) return { alternatives: [], error: 'no-speech', message: environment() === 'ios' ? IOS_NO_SPEECH : ERROR_VI['no-speech'] };
-      if (pieces.length === 1 && !interim.length && lastAlts) return { alternatives: lastAlts, error: null };
-      return { alternatives: [all.join(' ')], error: null };
+      const tops = [...pieces, ...interim].filter(Boolean);
+      if (!tops.length) return { alternatives: [], error: 'no-speech', message: environment() === 'ios' ? IOS_NO_SPEECH : ERROR_VI['no-speech'] };
+      const out = new Set([tops.join(' ')]);
+      pieceAlts.forEach((list, i) => { for (const alt of list) { const t = tops.slice(); t[i] = alt; out.add(t.join(' ')); } });
+      return { alternatives: [...out].slice(0, 25), error: null };
     };
     // Dừng nghe; nếu trình duyệt không báo “đã dừng” trong 0,6 giây thì tự chốt với những gì đã nghe.
     const stopNow = () => {

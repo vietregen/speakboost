@@ -551,11 +551,15 @@ function renderVocab(i) {
   const wordBox = h('div', { class: 'word-box' });
 
   let target = v.word;
+  let misses = 0;
   let evaluate = (alts) => {
     const r = M.matchWord(v.word, v.accepted_variants, alts);
+    misses = r.ok ? 0 : misses + 1;
+    // Từ ngắn đứng một mình dễ bị máy nghe nhầm: sau 2 lần, mời nói cả câu ví dụ (câu có từ đó là được tính).
+    const help = misses >= 2 && v.example ? h('p', { class: 'free-tip' }, '💡 Máy hay nghe nhầm từ đứng một mình. Bạn thử nói cả câu: ', h('b', {}, v.example)) : null;
     return r.ok
       ? { stars: 3, title: `Máy nghe rõ từ “${v.word}”. Giỏi lắm!`, body: [heardLine(r.heard)], detail: 'khop_tu' }
-      : { stars: alts.length ? 1 : 0, title: `Máy chưa nghe ra từ “${lv === 2 ? '…' : v.word}”. Bạn nghe mẫu rồi thử lại nhé.`, body: [heardLine(r.heard)], detail: 'chua_khop_tu' };
+      : { stars: alts.length ? 1 : 0, title: `Máy chưa nghe ra từ “${lv === 2 ? '…' : v.word}”. Bạn nghe mẫu rồi thử lại nhé.`, body: [heardLine(r.heard), help].filter(Boolean), detail: 'chua_khop_tu' };
   };
 
   if (lv === 1) {
