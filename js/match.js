@@ -98,6 +98,13 @@ export function bestSentenceMatch(targets, alternatives) {
 const HOMOPHONES = { bin: ['been'], palace: ['pallas'], weave: ["we've"], cheap: ['cheep'], raise: ['rays', 'raze'],
   wrap: ['rap'], pray: ['prey'], 'bamboo pole': ['bamboo poll'], 'martial arts': ['marshal arts'], 'chung cake': ['trung cake', 'chun cake'] };
 
+// Cụm từ hiếm mà máy nhận diện hầu như luôn viết thành cụm quen hơn (âm /t/ bị nuốt trước house). Được tính 2 sao "gần đúng".
+// Chỉ dùng khi cụm nghe nhầm không phải là một từ khác trong bài.
+const NEAR = {
+  'stilt house': ['still', 'stills', 'stilts', 'stilted', 'steel', 'steal', 'silt', 'tilt', 'till', 'style', 'styled', 'stealth', 'skilled', 'stilt', 'stil']
+    .flatMap((x) => [`${x} house`, `${x} houses`]),
+};
+
 // Các cách viết khác của CÙNG một từ: số nhiều, tên cửa hàng có / không có 's, từ đồng âm.
 function wordForms(word, variants) {
   const forms = [word, ...(variants || [])];
@@ -127,6 +134,11 @@ export function matchWord(word, variants, alternatives) {
   for (const alt of alternatives) {
     const hay = normalize(alt);
     if (forms.some((f) => hasForm(hay, f))) return { ok: true, heard: alt };
+  }
+  const near = NEAR[String(word).toLowerCase()] || [];
+  for (const alt of alternatives) {
+    const hay = normalize(alt);
+    if (near.some((f) => hasForm(hay, f))) return { ok: false, near: true, heard: alt };
   }
   return { ok: false, heard: alternatives[0] || '' };
 }

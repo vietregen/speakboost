@@ -554,6 +554,15 @@ function renderVocab(i) {
   let misses = 0;
   let evaluate = (alts) => {
     const r = M.matchWord(v.word, v.accepted_variants, alts);
+    // Chưa khớp từ, nhưng máy nghe gần đúng, hoặc nghe được gần hết câu ví dụ (từ 4 chữ, khớp 75%): 2 sao, đủ để đi tiếp.
+    if (!r.ok) {
+      const s = v.example ? M.bestSentenceMatch(v.example, alts) : null;
+      if (r.near || (s && s.words.length >= 4 && s.ratio >= 0.75)) {
+        misses = 0;
+        return { stars: 2, title: r.near ? 'Máy nghe gần đúng từ này. Đạt rồi! Nghe mẫu và nói lại nếu muốn đủ 3 sao.' : 'Máy nghe được gần hết câu ví dụ. Đạt rồi!',
+          body: [heardLine(r.near ? r.heard : s.heard)], detail: r.near ? 'gan_dung_tu' : 'khop_cau_vi_du' };
+      }
+    }
     misses = r.ok ? 0 : misses + 1;
     // Từ ngắn đứng một mình dễ bị máy nghe nhầm: sau 2 lần, mời nói cả câu ví dụ (câu có từ đó là được tính).
     const help = misses >= 2 && v.example ? h('p', { class: 'free-tip' }, '💡 Máy hay nghe nhầm từ đứng một mình. Bạn thử nói cả câu: ', h('b', {}, v.example)) : null;

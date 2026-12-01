@@ -212,6 +212,7 @@ export function render(ctx) {
         if (res.error) { feedback.replaceChildren(h('p', { class: 'warn' }, res.message || 'Máy chưa nghe được, bạn bấm 🎤 nói lại nhé.')); return; }
         const m = M.matchWord(v.word, v.accepted_variants, res.alternatives);
         if (m.ok) return win(m.heard);
+        if (m.near) { attempt = Math.max(attempt, 1); return win(m.heard); }   // nghe gần đúng: tính như đúng ở lần 2 (2 điểm)
         attempt += 1;
         if (attempt >= tries) return reveal('Máy chưa nghe ra từ cần nói.', m.heard);
         feedback.replaceChildren(

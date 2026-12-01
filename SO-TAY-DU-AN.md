@@ -143,7 +143,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 - Máy nghe liên tục và **chỉ dừng khi học sinh im lặng khoảng 2 giây** (iPhone 1,8 giây), tối đa 15 giây một lượt (iPhone 8 giây).
 - Chrome Android hay tự ngắt phiên nghe ở lần ngắt hơi đầu tiên: máy tự nghe tiếp (tối đa 6 lần) và ghép các đoạn lại; đoạn bị gửi lặp được gộp. Đây là lỗi "đọc câu dài bị cắt ngang rồi báo sai" học sinh báo ngày 28/11/2026.
 - Chữ số máy nghe được được đổi thành chữ trước khi so khớp: "7:00" → seven, "6:45 a.m." → six forty five am, "2" → two, "1st" → first (`match.js`).
-- **Chấm từ vựng** (`match.js`, 30/11/2026): không phân biệt viết liền / rời (lamp post = lamppost), chính tả Anh / Mỹ (centre = center), số nhiều, tên cửa hàng có / không 's, và từ đồng âm thật (bin = been). Không nhận từ chỉ đọc gần giống (Ben, bean, pin, police). Sai 2 lần thì gợi ý nói cả câu ví dụ.
+- **Chấm từ vựng** (`match.js`, 30/11/2026): không phân biệt viết liền / rời (lamp post = lamppost), chính tả Anh / Mỹ (centre = center), số nhiều, tên cửa hàng có / không 's, và từ đồng âm thật (bin = been). Không nhận từ chỉ đọc gần giống (Ben, bean, pin, police). Sai 2 lần thì gợi ý nói cả câu ví dụ. Từ 01/12/2026: ở Từ vựng mức 1–2, nói cả câu ví dụ (từ 4 chữ trở lên) mà máy nghe được từ 75% thì được 2 sao dù từ đó bị nghe nhầm; riêng "stilt house" nhận still / steel / stilts house… là gần đúng, 2 sao (bảng `NEAR` trong match.js; ở Thử thách Chương 1 tính như đúng lần 2).
 - Khi ghép nhiều đoạn nghe, giữ các phương án nhận diện phụ của từng đoạn (trước 30/11 bị mất, nên đọc đúng mà có tiếng ồn theo sau vẫn bị chấm sai).
 
 ---
