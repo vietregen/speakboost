@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema_version": 1,
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null,
+    "status": "approved",
+    "reviewed_by": "Giáo viên (điền tên khi lưu trữ)",
+    "reviewed_at": "2026-12-01",
     "book": "Global Success 8",
     "grade": 8,
     "unit": 805,
     "title": "Our Customs and Traditions",
     "title_vi": "Phong tục và truyền thống của chúng ta",
-    "version": "1.1.0-draft",
+    "version": "1.1.0",
     "note": "Nguồn: 5. UNIT 5. OUR CUSTOMS AND TRADITIONS - HS.pdf; tr. 1–3: từ vựng; tr. 4–11: mạo từ và phát âm; tr. 12–20: chủ đề giao tiếp. Không nói qua tranh.",
     "display_label": "Lớp 8 · Unit 5"
   },
@@ -49,7 +49,7 @@
   "vocabulary": [
     {
       "id": "g8-u5-v-01",
-      "review": "draft",
+      "review": "approved",
       "word": "acrobatics",
       "ipa": "/ˌækrəˈbætɪks/",
       "meaning_vi": "xiếc, động tác nhào lộn",
@@ -62,7 +62,7 @@
     },
     {
       "id": "g8-u5-v-02",
-      "review": "draft",
+      "review": "approved",
       "word": "admire",
       "ipa": "/ədˈmaɪə/",
       "meaning_vi": "khâm phục, ngưỡng mộ",
@@ -75,7 +75,7 @@
     },
     {
       "id": "g8-u5-v-03",
-      "review": "draft",
+      "review": "approved",
       "word": "bad spirit",
       "ipa": "/bæd ˈspɪrɪt/",
       "meaning_vi": "điều xấu xa, tà ma",
@@ -88,7 +88,7 @@
     },
     {
       "id": "g8-u5-v-04",
-      "review": "draft",
+      "review": "approved",
       "word": "bamboo pole",
       "ipa": "/ˌbæmˈbuː pəʊl/",
       "meaning_vi": "cây nêu",
@@ -101,7 +101,7 @@
     },
     {
       "id": "g8-u5-v-05",
-      "review": "draft",
+      "review": "approved",
       "word": "carp",
       "ipa": "/kɑːp/",
       "meaning_vi": "cá chép",
@@ -114,7 +114,7 @@
     },
     {
       "id": "g8-u5-v-06",
-      "review": "draft",
+      "review": "approved",
       "word": "coastal",
       "ipa": "/ˈkəʊstəl/",
       "meaning_vi": "thuộc miền ven biển",
@@ -127,7 +127,7 @@
     },
     {
       "id": "g8-u5-v-07",
-      "review": "draft",
+      "review": "approved",
       "word": "ceremony",
       "ipa": "/ˈserəməni/",
       "meaning_vi": "nghi thức, nghi lễ",
@@ -140,7 +140,7 @@
     },
     {
       "id": "g8-u5-v-08",
-      "review": "draft",
+      "review": "approved",
       "word": "chase away",
       "ipa": "/tʃeɪs əˈweɪ/",
       "meaning_vi": "xua đuổi",
@@ -153,7 +153,7 @@
     },
     {
       "id": "g8-u5-v-09",
-      "review": "draft",
+      "review": "approved",
       "word": "contestant",
       "ipa": "/kənˈtestənt/",
       "meaning_vi": "thí sinh, người thi đấu",
@@ -166,7 +166,7 @@
     },
     {
       "id": "g8-u5-v-10",
-      "review": "draft",
+      "review": "approved",
       "word": "decorative",
       "ipa": "/ˈdekərətɪv/",
       "meaning_vi": "có tính trang trí",
@@ -179,7 +179,7 @@
     },
     {
       "id": "g8-u5-v-11",
-      "review": "draft",
+      "review": "approved",
       "word": "family bonding",
       "ipa": "/ˈfæməli ˈbɒndɪŋ/",
       "meaning_vi": "sự gắn kết gia đình",
@@ -192,7 +192,7 @@
     },
     {
       "id": "g8-u5-v-12",
-      "review": "draft",
+      "review": "approved",
       "word": "family reunion",
       "ipa": "/ˈfæməli ˌriːˈjuːniən/",
       "meaning_vi": "cuộc sum họp gia đình",
@@ -205,7 +205,7 @@
     },
     {
       "id": "g8-u5-v-13",
-      "review": "draft",
+      "review": "approved",
       "word": "festival goer",
       "ipa": "/ˈfestɪvəl ˌɡəʊə/",
       "meaning_vi": "người đi xem lễ hội",
@@ -218,7 +218,7 @@
     },
     {
       "id": "g8-u5-v-14",
-      "review": "draft",
+      "review": "approved",
       "word": "lantern",
       "ipa": "/ˈlæntən/",
       "meaning_vi": "đèn lồng",
@@ -231,7 +231,7 @@
     },
     {
       "id": "g8-u5-v-15",
-      "review": "draft",
+      "review": "approved",
       "word": "longevity",
       "ipa": "/lɒnˈdʒevəti/",
       "meaning_vi": "tuổi thọ, sự trường thọ",
@@ -244,7 +244,7 @@
     },
     {
       "id": "g8-u5-v-16",
-      "review": "draft",
+      "review": "approved",
       "word": "martial arts",
       "ipa": "/ˌmɑːʃəl ˈɑːts/",
       "meaning_vi": "võ thuật",
@@ -257,7 +257,7 @@
     },
     {
       "id": "g8-u5-v-17",
-      "review": "draft",
+      "review": "approved",
       "word": "monk",
       "ipa": "/mʌŋk/",
       "meaning_vi": "nhà sư",
@@ -270,7 +270,7 @@
     },
     {
       "id": "g8-u5-v-18",
-      "review": "draft",
+      "review": "approved",
       "word": "offering",
       "ipa": "/ˈɒfərɪŋ/",
       "meaning_vi": "đồ thờ cúng, lễ vật",
@@ -283,7 +283,7 @@
     },
     {
       "id": "g8-u5-v-19",
-      "review": "draft",
+      "review": "approved",
       "word": "ornamental tree",
       "ipa": "/ˌɔːnəˈmentəl triː/",
       "meaning_vi": "cây cảnh",
@@ -296,7 +296,7 @@
     },
     {
       "id": "g8-u5-v-20",
-      "review": "draft",
+      "review": "approved",
       "word": "pray",
       "ipa": "/preɪ/",
       "meaning_vi": "cầu nguyện, lễ bái",
@@ -309,7 +309,7 @@
     },
     {
       "id": "g8-u5-v-21",
-      "review": "draft",
+      "review": "approved",
       "word": "release",
       "ipa": "/rɪˈliːs/",
       "meaning_vi": "thả",
@@ -322,7 +322,7 @@
     },
     {
       "id": "g8-u5-v-22",
-      "review": "draft",
+      "review": "approved",
       "word": "table manners",
       "ipa": "/ˈteɪbəl ˌmænəz/",
       "meaning_vi": "phép tắc ăn uống",
@@ -335,7 +335,7 @@
     },
     {
       "id": "g8-u5-v-23",
-      "review": "draft",
+      "review": "approved",
       "word": "worship",
       "ipa": "/ˈwɜːʃɪp/",
       "meaning_vi": "thờ phụng, tôn kính",
@@ -348,7 +348,7 @@
     },
     {
       "id": "g8-u5-v-24",
-      "review": "draft",
+      "review": "approved",
       "word": "young rice",
       "ipa": "/jʌŋ raɪs/",
       "meaning_vi": "cốm",
@@ -361,7 +361,7 @@
     },
     {
       "id": "g8-u5-v-25",
-      "review": "draft",
+      "review": "approved",
       "word": "custom",
       "ipa": "/ˈkʌstəm/",
       "meaning_vi": "phong tục",
@@ -374,7 +374,7 @@
     },
     {
       "id": "g8-u5-v-26",
-      "review": "draft",
+      "review": "approved",
       "word": "tradition",
       "ipa": "/trəˈdɪʃən/",
       "meaning_vi": "truyền thống",
@@ -387,7 +387,7 @@
     },
     {
       "id": "g8-u5-v-27",
-      "review": "draft",
+      "review": "approved",
       "word": "lucky money",
       "ipa": "/ˈlʌki ˈmʌni/",
       "meaning_vi": "tiền lì xì",
@@ -400,7 +400,7 @@
     },
     {
       "id": "g8-u5-v-28",
-      "review": "draft",
+      "review": "approved",
       "word": "pagoda",
       "ipa": "/pəˈɡəʊdə/",
       "meaning_vi": "chùa",
@@ -413,7 +413,7 @@
     },
     {
       "id": "g8-u5-v-29",
-      "review": "draft",
+      "review": "approved",
       "word": "blossom branch",
       "ipa": "/ˈblɒsəm brɑːntʃ/",
       "meaning_vi": "cành hoa",
@@ -426,7 +426,7 @@
     },
     {
       "id": "g8-u5-v-30",
-      "review": "draft",
+      "review": "approved",
       "word": "relative",
       "ipa": "/ˈrelətɪv/",
       "meaning_vi": "họ hàng",
@@ -439,7 +439,7 @@
     },
     {
       "id": "g8-u5-v-31",
-      "review": "draft",
+      "review": "approved",
       "word": "ancestor",
       "ipa": "/ˈænsestə/",
       "meaning_vi": "tổ tiên",
@@ -452,7 +452,7 @@
     },
     {
       "id": "g8-u5-v-32",
-      "review": "draft",
+      "review": "approved",
       "word": "decorate",
       "ipa": "/ˈdekəreɪt/",
       "meaning_vi": "trang trí",
@@ -465,7 +465,7 @@
     },
     {
       "id": "g8-u5-v-33",
-      "review": "draft",
+      "review": "approved",
       "word": "respect",
       "ipa": "/rɪˈspekt/",
       "meaning_vi": "tôn trọng",
@@ -478,7 +478,7 @@
     },
     {
       "id": "g8-u5-v-34",
-      "review": "draft",
+      "review": "approved",
       "word": "wrap",
       "ipa": "/ræp/",
       "meaning_vi": "gói",
@@ -491,7 +491,7 @@
     },
     {
       "id": "g8-u5-v-35",
-      "review": "draft",
+      "review": "approved",
       "word": "reunite",
       "ipa": "/ˌriːjuˈnaɪt/",
       "meaning_vi": "đoàn tụ",
@@ -504,7 +504,7 @@
     },
     {
       "id": "g8-u5-v-36",
-      "review": "draft",
+      "review": "approved",
       "word": "pass down",
       "ipa": "/pɑːs daʊn/",
       "meaning_vi": "truyền lại",
@@ -517,7 +517,7 @@
     },
     {
       "id": "g8-u5-v-37",
-      "review": "draft",
+      "review": "approved",
       "word": "engagement ceremony",
       "ipa": "/ɪnˈɡeɪdʒmənt ˈserəməni/",
       "meaning_vi": "lễ đính hôn",
@@ -530,7 +530,7 @@
     },
     {
       "id": "g8-u5-v-38",
-      "review": "draft",
+      "review": "approved",
       "word": "gong",
       "ipa": "/ɡɒŋ/",
       "meaning_vi": "cồng, chiêng",
@@ -543,7 +543,7 @@
     },
     {
       "id": "g8-u5-v-39",
-      "review": "draft",
+      "review": "approved",
       "word": "kumquat",
       "ipa": "/ˈkʌmkwɒt/",
       "meaning_vi": "quả quất",
@@ -556,7 +556,7 @@
     },
     {
       "id": "g8-u5-v-40",
-      "review": "draft",
+      "review": "approved",
       "word": "Chung cake",
       "ipa": "/tʃʊŋ keɪk/",
       "meaning_vi": "bánh chưng",
@@ -569,7 +569,7 @@
     },
     {
       "id": "g8-u5-v-41",
-      "review": "draft",
+      "review": "approved",
       "word": "gift",
       "ipa": "/ɡɪft/",
       "meaning_vi": "quà tặng",
@@ -582,7 +582,7 @@
     },
     {
       "id": "g8-u5-v-42",
-      "review": "draft",
+      "review": "approved",
       "word": "festival",
       "ipa": "/ˈfestɪvəl/",
       "meaning_vi": "lễ hội",
@@ -597,7 +597,7 @@
   "patterns": [
     {
       "id": "g8-u5-p-01",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We bought a lantern.",
       "meaning_vi": "Chúng tôi mua một chiếc đèn lồng.",
@@ -623,7 +623,7 @@
     },
     {
       "id": "g8-u5-p-02",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "She brought an offering.",
       "meaning_vi": "Cô ấy mang một lễ vật.",
@@ -649,7 +649,7 @@
     },
     {
       "id": "g8-u5-p-03",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "There is an ornamental tree in our yard.",
       "meaning_vi": "Có một cây cảnh trong sân nhà chúng tôi.",
@@ -676,7 +676,7 @@
     },
     {
       "id": "g8-u5-p-04",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "He wears a uniform at the festival.",
       "meaning_vi": "Anh ấy mặc đồng phục tại lễ hội.",
@@ -703,7 +703,7 @@
     },
     {
       "id": "g8-u5-p-05",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We waited for an hour.",
       "meaning_vi": "Chúng tôi đợi một giờ.",
@@ -725,7 +725,7 @@
     },
     {
       "id": "g8-u5-p-06",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "My aunt is a teacher.",
       "meaning_vi": "Dì tôi là giáo viên.",
@@ -751,7 +751,7 @@
     },
     {
       "id": "g8-u5-p-07",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "My uncle is an engineer.",
       "meaning_vi": "Chú tôi là kỹ sư.",
@@ -775,7 +775,7 @@
     },
     {
       "id": "g8-u5-p-08",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I'd like a cup of tea.",
       "meaning_vi": "Tôi muốn một tách trà.",
@@ -801,7 +801,7 @@
     },
     {
       "id": "g8-u5-p-09",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We need a lot of rice.",
       "meaning_vi": "Chúng tôi cần nhiều gạo.",
@@ -827,7 +827,7 @@
     },
     {
       "id": "g8-u5-p-10",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I bought a lantern. The lantern is red.",
       "meaning_vi": "Tôi mua một chiếc đèn lồng. Chiếc đèn ấy màu đỏ.",
@@ -852,7 +852,7 @@
     },
     {
       "id": "g8-u5-p-11",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Please pass me the bowl of rice.",
       "meaning_vi": "Làm ơn đưa tôi bát cơm ấy.",
@@ -876,7 +876,7 @@
     },
     {
       "id": "g8-u5-p-12",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "The ceremony starts at nine.",
       "meaning_vi": "Buổi lễ bắt đầu lúc chín giờ.",
@@ -902,7 +902,7 @@
     },
     {
       "id": "g8-u5-p-13",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The gift on the table is for you.",
       "meaning_vi": "Món quà trên bàn dành cho bạn.",
@@ -931,7 +931,7 @@
     },
     {
       "id": "g8-u5-p-14",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The sun rises in the east.",
       "meaning_vi": "Mặt trời mọc ở phía đông.",
@@ -953,7 +953,7 @@
     },
     {
       "id": "g8-u5-p-15",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "This is the most exciting festival in our town.",
       "meaning_vi": "Đây là lễ hội thú vị nhất ở thị trấn chúng tôi.",
@@ -982,7 +982,7 @@
     },
     {
       "id": "g8-u5-p-16",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The first visitor brings a gift.",
       "meaning_vi": "Vị khách đầu tiên mang một món quà.",
@@ -1008,7 +1008,7 @@
     },
     {
       "id": "g8-u5-p-17",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "The moon looks bright tonight.",
       "meaning_vi": "Mặt trăng trông sáng tối nay.",
@@ -1035,7 +1035,7 @@
     },
     {
       "id": "g8-u5-p-18",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The elderly deserve respect.",
       "meaning_vi": "Người cao tuổi xứng đáng được tôn trọng.",
@@ -1059,7 +1059,7 @@
     },
     {
       "id": "g8-u5-p-19",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "My cousin lives in the United States.",
       "meaning_vi": "Anh họ tôi sống ở Hoa Kỳ.",
@@ -1083,7 +1083,7 @@
     },
     {
       "id": "g8-u5-p-20",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The guitar is a musical instrument.",
       "meaning_vi": "Đàn ghi-ta là một nhạc cụ.",
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "g8-u5-p-21",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The Smiths join our family dinner.",
       "meaning_vi": "Gia đình Smith tham gia bữa tối của chúng tôi.",
@@ -1136,7 +1136,7 @@
     },
     {
       "id": "g8-u5-p-22",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We live in Viet Nam.",
       "meaning_vi": "Chúng tôi sống ở Việt Nam.",
@@ -1162,7 +1162,7 @@
     },
     {
       "id": "g8-u5-p-23",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Lanterns make the street colourful.",
       "meaning_vi": "Đèn lồng làm con phố rực rỡ.",
@@ -1188,7 +1188,7 @@
     },
     {
       "id": "g8-u5-p-24",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We eat rice every day.",
       "meaning_vi": "Chúng tôi ăn cơm mỗi ngày.",
@@ -1217,7 +1217,7 @@
     },
     {
       "id": "g8-u5-p-25",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Family bonding is important.",
       "meaning_vi": "Sự gắn kết gia đình rất quan trọng.",
@@ -1241,7 +1241,7 @@
     },
     {
       "id": "g8-u5-p-26",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We have dinner together.",
       "meaning_vi": "Chúng tôi ăn tối cùng nhau.",
@@ -1270,7 +1270,7 @@
     },
     {
       "id": "g8-u5-p-27",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We had a lovely dinner yesterday.",
       "meaning_vi": "Hôm qua chúng tôi có một bữa tối tuyệt vời.",
@@ -1299,7 +1299,7 @@
     },
     {
       "id": "g8-u5-p-28",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The dinner last night was delicious.",
       "meaning_vi": "Bữa tối hôm qua rất ngon.",
@@ -1323,7 +1323,7 @@
     },
     {
       "id": "g8-u5-p-29",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We go to the festival by bus.",
       "meaning_vi": "Chúng tôi đi lễ hội bằng xe buýt.",
@@ -1349,7 +1349,7 @@
     },
     {
       "id": "g8-u5-p-30",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We took the bus to the festival.",
       "meaning_vi": "Chúng tôi đi chuyến xe buýt đến lễ hội.",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "g8-u5-p-31",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I go to school every morning.",
       "meaning_vi": "Tôi đi học mỗi sáng.",
@@ -1400,7 +1400,7 @@
     },
     {
       "id": "g8-u5-p-32",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "My mother went to the school to meet my teacher.",
       "meaning_vi": "Mẹ tôi đến trường để gặp giáo viên của tôi.",
@@ -1424,7 +1424,7 @@
     },
     {
       "id": "g8-u5-p-33",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We play football after the ceremony.",
       "meaning_vi": "Chúng tôi chơi bóng đá sau buổi lễ.",
@@ -1453,7 +1453,7 @@
     },
     {
       "id": "g8-u5-p-34",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Flowers bloom in spring.",
       "meaning_vi": "Hoa nở vào mùa xuân.",
@@ -1475,7 +1475,7 @@
     },
     {
       "id": "g8-u5-p-35",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "My friend speaks English.",
       "meaning_vi": "Bạn tôi nói tiếng Anh.",
@@ -1501,7 +1501,7 @@
     },
     {
       "id": "g8-u5-p-36",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I visit my grandparents at Tet.",
       "meaning_vi": "Tôi thăm ông bà vào dịp Tết.",
@@ -1530,7 +1530,7 @@
     },
     {
       "id": "g8-u5-p-37",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We usually decorate our house with flowers.",
       "meaning_vi": "Chúng tôi thường trang trí nhà bằng hoa.",
@@ -1556,7 +1556,7 @@
     },
     {
       "id": "g8-u5-p-38",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You should use both hands when receiving a gift.",
       "meaning_vi": "Bạn nên dùng hai tay khi nhận quà.",
@@ -1580,7 +1580,7 @@
     },
     {
       "id": "g8-u5-p-39",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "You shouldn't sweep the floor on the first day of Tet if your family follows that custom.",
       "meaning_vi": "Bạn không nên quét sàn ngày đầu Tết nếu gia đình theo phong tục đó.",
@@ -1605,7 +1605,7 @@
     },
     {
       "id": "g8-u5-p-40",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We wish you good health and happiness.",
       "meaning_vi": "Chúng tôi chúc bạn sức khỏe và hạnh phúc.",
@@ -1629,7 +1629,7 @@
     },
     {
       "id": "g8-u5-p-41",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What do you usually do at Tet?",
       "meaning_vi": "Bạn thường làm gì vào dịp Tết?",
@@ -1653,7 +1653,7 @@
     },
     {
       "id": "g8-u5-p-42",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Why is this tradition important to your family?",
       "meaning_vi": "Vì sao truyền thống này quan trọng với gia đình bạn?",
@@ -1677,7 +1677,7 @@
     },
     {
       "id": "g8-u5-p-43",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Can I give you a gift?",
       "meaning_vi": "Tôi có thể tặng bạn một món quà không?",
@@ -1703,7 +1703,7 @@
     },
     {
       "id": "g8-u5-p-44",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Thank you for inviting me to the ceremony.",
       "meaning_vi": "Cảm ơn bạn đã mời tôi đến buổi lễ.",
@@ -1729,7 +1729,7 @@
     },
     {
       "id": "g8-u5-p-45",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "We keep this tradition because it brings us together.",
       "meaning_vi": "Chúng tôi giữ truyền thống này vì nó gắn kết mọi người.",
@@ -1751,7 +1751,7 @@
     },
     {
       "id": "g8-u5-p-46",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We sing a song at the family reunion.",
       "meaning_vi": "Chúng tôi hát một bài tại buổi sum họp.",
@@ -1776,7 +1776,7 @@
     },
     {
       "id": "g8-u5-p-47",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Nine lanterns hang near the door.",
       "meaning_vi": "Chín chiếc đèn lồng treo gần cửa.",
@@ -1800,7 +1800,7 @@
     },
     {
       "id": "g8-u5-p-48",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We bring gifts and thank our grandparents.",
       "meaning_vi": "Chúng tôi mang quà và cảm ơn ông bà.",
@@ -1828,7 +1828,7 @@
   "dialogues": [
     {
       "id": "g8-u5-d-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "Tet preparations",
       "title_vi": "Chuẩn bị Tết",
@@ -1877,7 +1877,7 @@
     },
     {
       "id": "g8-u5-d-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "At a festival",
       "title_vi": "Tại lễ hội",
@@ -1926,7 +1926,7 @@
     },
     {
       "id": "g8-u5-d-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "A family meal",
       "title_vi": "Bữa ăn gia đình",
@@ -1975,7 +1975,7 @@
     },
     {
       "id": "g8-u5-d-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "Keeping traditions",
       "title_vi": "Gìn giữ truyền thống",
@@ -2026,7 +2026,7 @@
   "roleplays": [
     {
       "id": "g8-u5-r-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "Tet with a friend",
       "situation_vi": "Giới thiệu hoạt động ngày Tết cho bạn.",
@@ -2076,7 +2076,7 @@
     },
     {
       "id": "g8-u5-r-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Festival visitor",
       "situation_vi": "Giới thiệu lễ hội cho khách tham quan.",
@@ -2134,7 +2134,7 @@
     },
     {
       "id": "g8-u5-r-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "A dinner guest",
       "situation_vi": "Hướng dẫn khách về phép tắc ăn uống trong gia đình.",
@@ -2183,7 +2183,7 @@
     },
     {
       "id": "g8-u5-r-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "A culture interview",
       "situation_vi": "Trả lời phỏng vấn về truyền thống gia đình.",

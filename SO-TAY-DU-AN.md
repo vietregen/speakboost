@@ -87,7 +87,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 | 1 | Lớp 6 · Unit 1 · My New School | unit-01.json | 60 mục (38 từ, 14 mẫu câu, 4 hội thoại, 4 đóng vai), 5 ảnh | 148 câu |
 | 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 8 ảnh | 223 câu |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), chưa có ảnh | 223 câu |
-| 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 14 ảnh; **đang là bản nháp, chờ thầy duyệt** | 220 câu |
+| 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 14 ảnh | 220 câu |
 
 - **Mã nội bộ** dùng để lưu tiến độ, thư mục âm thanh (`assets/audio/u804`), tên tệp. Lớp khác lớp 6 dùng mã `lớp×100 + unit` (VD lớp 8 Unit 4 = 804) để không trùng.
 - `index.json` có thêm `grade` và `label`; tệp bài có `meta.display_label` để hiện "Lớp 8 · Unit 4".
