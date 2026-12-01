@@ -17,6 +17,7 @@ Cập nhật lần cuối: 30/11/2026 (chấm từ vựng: viết liền, rời,
 | Xem trước (không khóa, có bản nháp) | `…/speakboost/?preview=1&unit=804` |
 | Chẩn đoán nhận diện giọng nói | `…/speakboost/?debug=1` |
 | Mã nguồn | GitHub `vietregen/speakboost`, nhánh `main` (GitHub Pages, thư mục gốc) |
+| Bảng kê tính năng (cho báo cáo SKKN) | https://claude.ai/artifact/CeQ69Q28pQ8u2JyqZ2ekUv (Claude Docs, riêng tư) |
 | Máy chủ dữ liệu | Supabase, dự án `ypubympnwddmlrulylto` (Singapore, gói Free) |
 
 ---
@@ -32,6 +33,7 @@ Cập nhật lần cuối: 30/11/2026 (chấm từ vựng: viết liền, rời,
 - Không gửi thông tin định danh cho dịch vụ AI. Xuất dữ liệu mặc định dùng mã ẩn danh (VD `6A-07`).
 - Trang giáo viên giữ **giao diện tối giản**; chỉ trang học sinh dùng giao diện "phép thuật".
 - Tính năng là **mã dùng chung cho mọi Unit**. Không viết riêng theo Unit trừ khi thật cần.
+- **Sau mỗi lần đưa tính năng, bài học hoặc bản sửa lỗi lên web, tự cập nhật bảng kê tính năng** (link ở mục 1) mà không cần thầy nhắc: thêm một dòng vào mục 2 của bảng kê (ngày giờ, nội dung, trạng thái), sửa mục 1, 3, 4, 5 nếu liên quan (kể cả trạng thái của dòng cũ bị thay thế). Chỉ ghi phần đã lên web. Đọc bản hiện tại trước khi sửa, giữ nguyên chữ thầy đã sửa; không ghi tên học sinh, PIN, email. Nếu không mở được bảng kê thì báo thầy.
 
 ---
 
