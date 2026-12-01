@@ -578,7 +578,8 @@ function renderVocab(i) {
   root.replaceChildren(shell('Từ vựng',
     h('div', { class: 'card vocab-card' },
       draftBadge(v),
-      v.image ? h('img', { class: 'pic', src: v.image, alt: v.word }) : h('div', { class: 'pic-emoji', role: 'img', 'aria-label': lv === 2 ? 'tranh minh họa' : v.word }, v.emoji || '🖼️'),
+      v.image ? h('img', { class: 'pic', src: v.image, alt: v.word })
+        : v.emoji ? h('div', { class: 'pic-emoji', role: 'img', 'aria-label': lv === 2 ? 'tranh minh họa' : v.word }, v.emoji) : null,
       wordBox,
       lv < 3 ? h('p', { class: 'example muted' }, '📖 ', v.example) : null,
       h('p', { class: 'item-stars' }, starsText(P.bestStars(U(), v.id))),

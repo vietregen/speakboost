@@ -38,9 +38,13 @@ function shuffle(list) {
   return a;
 }
 
-const picture = (v, cls) => (v.image
+// Từ trừu tượng chưa có hình: hiện nghĩa tiếng Việt để học sinh biết cần nói từ nào (không hiện khung tranh trống).
+const hasPicture = (v) => Boolean(v.image || v.emoji);
+const picture = (v, cls) => (!hasPicture(v)
+  ? h('div', { class: `pic-text ${cls || ''}` }, v.meaning_vi)
+  : v.image
   ? h('img', { class: `pic ${cls || ''}`, src: v.image, alt: 'tranh của từ cần nói' })
-  : h('div', { class: `pic-emoji ${cls || ''}`, role: 'img', 'aria-label': 'tranh của từ cần nói' }, v.emoji || '🖼️'));
+  : h('div', { class: `pic-emoji ${cls || ''}`, role: 'img', 'aria-label': 'tranh của từ cần nói' }, v.emoji));
 
 const thumb = (v) => (v.image ? h('img', { class: 'thumb', src: v.image, alt: '' }) : `${v.emoji || ''} `);
 
@@ -122,7 +126,8 @@ export function render(ctx) {
 
       const bar = h('span', { style: 'width:100%' });
       const meter = h('div', { class: 'meter timer', 'aria-hidden': 'true' }, bar);
-      const meaning = h('p', { class: 'meaning', hidden: !showMeaning }, v.meaning_vi);
+      const told = showMeaning || !hasPicture(v);   // đã thấy nghĩa tiếng Việt: gợi ý sẽ cho chữ cái đầu
+      const meaning = h('p', { class: 'meaning', hidden: !showMeaning || !hasPicture(v) }, v.meaning_vi);
       const hintLine = h('p', { class: 'hint-line', hidden: true });
       const feedback = h('div', { class: 'feedback', 'aria-live': 'polite' });
       const setFeedback = (...nodes) => feedback.replaceChildren(...nodes.filter(Boolean));
@@ -168,7 +173,7 @@ export function render(ctx) {
         setFeedback(
           h('p', { class: 'result-title' }, `${reason} Từ đúng là:`),
           h('p', { class: 'word' }, v.word), h('p', { class: 'ipa' }, v.ipa),
-          showMeaning ? null : h('p', { class: 'meaning' }, v.meaning_vi),
+          told ? null : h('p', { class: 'meaning' }, v.meaning_vi),
           heard ? h('p', { class: 'heard' }, 'Máy nghe được: ', h('q', {}, heard)) : null);
         controls.replaceChildren(h('button', { class: 'btn btn-soft', onclick: () => S.playModel(v.word, { audio: v.audio }) }, '🔊 Nghe từ'), next());
         S.playModel(v.word, { audio: v.audio });
@@ -176,9 +181,9 @@ export function render(ctx) {
 
       hintBtn.addEventListener('click', () => {
         hintLevel += 1;
-        if (!showMeaning && hintLevel === 1) { meaning.hidden = false; }
+        if (!told && hintLevel === 1) { meaning.hidden = false; }
         else { hintLine.hidden = false; hintLine.textContent = maskWord(v.word); hintBtn.disabled = true; }
-        if (showMeaning) hintBtn.disabled = true;
+        if (told) hintBtn.disabled = true;
       });
       skipBtn.addEventListener('click', () => { if (!busy) reveal('Bạn bỏ qua từ này.'); });
 
@@ -203,7 +208,7 @@ export function render(ctx) {
         busy = false;
         sayBtn.classList.remove('active');
         sayBtn.textContent = '🎤 Nói lại';
-        hintBtn.disabled = hintLevel >= 2 || (showMeaning && hintLevel >= 1); skipBtn.disabled = false;
+        hintBtn.disabled = hintLevel >= 2 || (told && hintLevel >= 1); skipBtn.disabled = false;
         if (res.error) { feedback.replaceChildren(h('p', { class: 'warn' }, res.message || 'Máy chưa nghe được, bạn bấm 🎤 nói lại nhé.')); return; }
         const m = M.matchWord(v.word, v.accepted_variants, res.alternatives);
         if (m.ok) return win(m.heard);

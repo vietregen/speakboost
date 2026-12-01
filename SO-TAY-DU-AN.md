@@ -86,7 +86,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 |---|---|---|---|---|
 | 1 | Lớp 6 · Unit 1 · My New School | unit-01.json | 60 mục (38 từ, 14 mẫu câu, 4 hội thoại, 4 đóng vai), 5 ảnh | 148 câu |
 | 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 8 ảnh | 223 câu |
-| 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), chưa có ảnh | 223 câu |
+| 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), 14 ảnh (13 hình SVG) | 223 câu |
 | 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 14 ảnh | 220 câu |
 
 - **Mã nội bộ** dùng để lưu tiến độ, thư mục âm thanh (`assets/audio/u804`), tên tệp. Lớp khác lớp 6 dùng mã `lớp×100 + unit` (VD lớp 8 Unit 4 = 804) để không trùng.
@@ -207,7 +207,8 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 
 - **iPhone**: Safari nhận diện từ đơn kém, chưa tự dừng nghe ổn định. Có sẵn `?debug=1` để chụp nhật ký và sửa tiếp. Âm thanh mẫu đã ổn nhờ tệp .wav.
 - Lớp 6 · Unit 4: "chemist's" và "pharmacy" cùng emoji 💊, khó phân biệt trong Thử thách Chương 1 → nên đổi emoji hoặc thêm ảnh.
-- Lớp 8 · Unit 4 chưa có ảnh minh họa (dùng emoji).
+- Lớp 8 · Unit 4: 14 từ trừu tượng chưa có hình (ethnic, minority, culture…); Thử thách Chương 1 hiện nghĩa tiếng Việt thay hình.
+- Emoji quá mới (Unicode 12 trở lên) thành ô vuông trên Windows 10 và máy cũ: desk 🪑 (L6U1); cemetery 🪦, children's playground 🛝, health centre 🩺, temple 🛕 (L6U4); reunite 🫂, kumquat 🪴 (L8U5) → nên đổi.
 - Lớp 6 Unit 2, 3, 5, 6 chưa có nội dung.
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
