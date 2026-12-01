@@ -196,8 +196,8 @@
       "word": "family reunion",
       "ipa": "/ˈfæməli ˌriːˈjuːniən/",
       "meaning_vi": "cuộc sum họp gia đình",
-      "emoji": "👨‍👩‍👧‍👦",
-      "image": null,
+      "emoji": null,
+      "image": "assets/g8-u5-family-reunion.webp",
       "audio": null,
       "example": "We have a family reunion at Tet.",
       "level": 2,
@@ -378,8 +378,8 @@
       "word": "tradition",
       "ipa": "/trəˈdɪʃən/",
       "meaning_vi": "truyền thống",
-      "emoji": "👵➡️🧒",
-      "image": null,
+      "emoji": null,
+      "image": "assets/g8-u5-tradition.webp",
       "audio": null,
       "example": "We keep this family tradition.",
       "level": 1,
@@ -430,8 +430,8 @@
       "word": "relative",
       "ipa": "/ˈrelətɪv/",
       "meaning_vi": "họ hàng",
-      "emoji": "👨‍👩‍👧‍👦",
-      "image": null,
+      "emoji": null,
+      "image": "assets/g8-u5-relative.webp",
       "audio": null,
       "example": "We visit our relatives at Tet.",
       "level": 1,
@@ -482,8 +482,8 @@
       "word": "wrap",
       "ipa": "/ræp/",
       "meaning_vi": "gói",
-      "emoji": "🎁",
-      "image": null,
+      "emoji": null,
+      "image": "assets/g8-u5-wrap.webp",
       "audio": null,
       "example": "I wrap the gift in red paper.",
       "level": 1,
@@ -508,8 +508,8 @@
       "word": "pass down",
       "ipa": "/pɑːs daʊn/",
       "meaning_vi": "truyền lại",
-      "emoji": "👵➡️🧒",
-      "image": null,
+      "emoji": null,
+      "image": "assets/g8-u5-pass-down.webp",
       "audio": null,
       "example": "Parents pass down family traditions.",
       "level": 3,
@@ -573,8 +573,8 @@
       "word": "gift",
       "ipa": "/ɡɪft/",
       "meaning_vi": "quà tặng",
-      "emoji": "🎁",
-      "image": null,
+      "emoji": null,
+      "image": "assets/g8-u5-gift.webp",
       "audio": null,
       "example": "I give my parents a gift.",
       "level": 1,
@@ -669,7 +669,7 @@
           "apricot tree"
         ],
         [
-          "in our yard."
+          "in our yard"
         ]
       ],
       "free_example": "There is an apricot tree in our yard."
@@ -696,7 +696,7 @@
           "costume"
         ],
         [
-          "at the festival."
+          "at the festival"
         ]
       ],
       "free_example": "He wears a costume at the festival."
@@ -845,7 +845,7 @@
           "lantern"
         ],
         [
-          ". the lantern is red."
+          "the lantern is red"
         ]
       ],
       "free_example": "I bought a lantern. The lantern is red."
@@ -924,7 +924,7 @@
           "desk"
         ],
         [
-          "is for you."
+          "is for you"
         ]
       ],
       "free_example": "The gift on the desk is for you."
@@ -975,7 +975,7 @@
           "colourful"
         ],
         [
-          "festival in our town."
+          "festival in our town"
         ]
       ],
       "free_example": "This is the most colourful festival in our town."
@@ -1028,7 +1028,7 @@
           "beautiful"
         ],
         [
-          "tonight."
+          "tonight"
         ]
       ],
       "free_example": "The moon looks beautiful tonight."
@@ -1105,7 +1105,7 @@
           "flute"
         ],
         [
-          "is a musical instrument."
+          "is a musical instrument"
         ]
       ],
       "free_example": "The flute is a musical instrument."
@@ -1210,7 +1210,7 @@
           "fruit"
         ],
         [
-          "every day."
+          "every day"
         ]
       ],
       "free_example": "We eat bread every day."
@@ -1263,7 +1263,7 @@
           "breakfast"
         ],
         [
-          "together."
+          "together"
         ]
       ],
       "free_example": "We have lunch together."
@@ -1292,7 +1292,7 @@
           "delicious"
         ],
         [
-          "dinner yesterday."
+          "dinner yesterday"
         ]
       ],
       "free_example": "We had a delicious dinner yesterday."
@@ -1369,7 +1369,7 @@
           "train"
         ],
         [
-          "to the festival."
+          "to the festival"
         ]
       ],
       "free_example": "We took the train to the festival."
@@ -1446,7 +1446,7 @@
           "badminton"
         ],
         [
-          "after the ceremony."
+          "after the ceremony"
         ]
       ],
       "free_example": "We play chess after the ceremony."
@@ -1523,7 +1523,7 @@
           "friends"
         ],
         [
-          "at tet."
+          "at tet"
         ]
       ],
       "free_example": "I visit my relatives at Tet."
@@ -1598,7 +1598,7 @@
           "tet"
         ],
         [
-          "if your family follows that custom."
+          "if your family follows that custom"
         ]
       ],
       "free_example": "You shouldn't sweep the floor on the first day of Tet if your family follows that custom."
@@ -1769,7 +1769,7 @@
           "song"
         ],
         [
-          "at the family reunion."
+          "at the family reunion"
         ]
       ],
       "free_example": "We sing a song at the family reunion."
@@ -1793,7 +1793,7 @@
           "ten"
         ],
         [
-          "lanterns hang near the door."
+          "lanterns hang near the door"
         ]
       ],
       "free_example": "Nine lanterns hang near the door."
@@ -1888,8 +1888,8 @@
       "turns": [
         {
           "speaker": "Alex",
-          "text": "What is that tall bamboo pole?",
-          "hint_vi": "Cây tre cao kia là gì?",
+          "text": "What is that tall pole?",
+          "hint_vi": "Cây sào cao kia là gì?",
           "audio": null
         },
         {
@@ -2005,7 +2005,7 @@
         {
           "speaker": "Mai",
           "text": "It helps us stay close and share stories.",
-          "hint_vi": "Nó giúp chúng tôi gần gũi và chia sẻ chuyện trò.",
+          "hint_vi": "Nó giúp chúng tôi gần gũi và chia sẻ những câu chuyện.",
           "audio": null
         },
         {
