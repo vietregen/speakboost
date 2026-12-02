@@ -3,6 +3,7 @@
 import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 import * as C from './content.js';
 import * as G from './grading.js';
+import * as R from './report.js';
 
 const SDK = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm';
 const QR_LIB = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.js';
@@ -18,6 +19,7 @@ let profile = null;
 let unit = null;
 let pendingSlips = null;
 let unitsIndex = [];
+let fullIndex = [];      // cả các Unit chưa có học liệu (để ghi tên bài trong báo cáo)
 const unitCache = new Map();
 // Nội dung một Unit (để tính nhiệm vụ / điểm theo đúng Unit lớp đang học)
 async function getUnit(n) {
@@ -119,7 +121,7 @@ function renderSignIn(msg) {
 async function renderClasses() {
   show('Lớp học', note('muted', 'Đang tải…'));
   const [{ data: classes, error }, { data: schools }] = await Promise.all([
-    sb.from('classes').select('id, name, code, study_group, active, school_id, teacher_id, created_at').order('name'),
+    sb.from('classes').select('id, name, code, study_group, active, assignment, school_id, teacher_id, created_at').order('name'),
     sb.from('schools').select('id, name').order('name'),
   ]);
   if (error) return show('Lớp học', note('warn', errText(error)));
@@ -155,6 +157,9 @@ async function renderClasses() {
         h('span', { class: 'muted' }, `${counts[c.id] || 0} học sinh`, c.study_group ? ` · ${GROUP_VI[c.study_group]}` : '', c.active ? '' : ' · đã khóa'),
         profile.role !== 'teacher' ? h('span', { class: 'muted small' }, schoolName[c.school_id] || '') : null)))
       : h('div', { class: 'card' }, h('p', {}, 'Chưa có lớp nào. Tạo lớp đầu tiên ở dưới.')),
+    classes.length ? excelCard(classes, `Tất cả ${classes.length} lớp bạn được xem`,
+      `Một tệp Excel cho cả ${classes.length} lớp bạn được xem (mọi khối): tổng quan từng lớp, tiến độ từng học sinh, chi tiết theo Unit và kỹ năng.`,
+      'tat-ca-lop') : null,
     h('section', { class: 'card' }, h('h2', {}, 'Tạo lớp mới'), form, out,
       h('p', { class: 'muted small' }, 'Mã lớp được tạo tự động. Nhóm thực nghiệm / đối chứng dùng khi xuất dữ liệu.')));
 }
@@ -384,6 +389,64 @@ function studentsView(cls, students) {
   return view;
 }
 
+// ---- Báo cáo Excel (.xlsx) ----
+// Tải lại dữ liệu mới nhất của các lớp, kiểm tra số học sinh và tính toàn vẹn, rồi mới tạo tệp.
+async function loadReportData(classList) {
+  const ids = classList.map((c) => c.id);
+  const students = [];
+  const attempts = [];
+  const serverCounts = new Map();
+  // Đếm trên máy chủ TRƯỚC khi tải: tải được ít hơn số này là thiếu dữ liệu
+  // (nhiều hơn là học sinh vừa luyện thêm trong lúc tải, không sao).
+  for (const id of ids) {
+    const { count, error } = await sb.from('attempts').select('id', { count: 'exact', head: true }).eq('class_id', id);
+    if (error) throw error;
+    serverCounts.set(id, count);
+  }
+  for (let i = 0; i < ids.length; i += 50) {           // chia nhóm để địa chỉ truy vấn không quá dài
+    const part = ids.slice(i, i + 50);
+    students.push(...await allRows(() => sb.from('students').select('id, class_id, roster_no, nickname').in('class_id', part).order('id')));
+    attempts.push(...await allRows(() => sb.from('attempts').select('id, class_id, student_id, unit, activity, item_id, level, source, stars, is_simulated, created_at').in('class_id', part).order('id')));
+  }
+  const units = new Map();
+  const nos = new Set([...classList.map((c) => G.normAssignment(c.assignment).unit), ...attempts.map((a) => Number(a.unit))]);
+  for (const n of nos) {
+    if (!unitsIndex.some((u) => u.unit === n)) continue;   // Unit chưa có học liệu: chỉ đếm lượt
+    try { units.set(n, await getUnit(n)); } catch (_) { /* báo ở bước kiểm tra */ }
+  }
+  return { classes: classList, students, attempts, serverCounts, units, index: fullIndex };
+}
+
+function excelCard(classList, scope, desc, fileTag) {
+  const out = h('div', { 'aria-live': 'polite' });
+  const btn = h('button', { class: 'btn btn-main' }, '⬇ Tải báo cáo Excel (.xlsx)');
+  btn.addEventListener('click', async () => {
+    btn.disabled = true;
+    out.replaceChildren(note('muted', 'Đang tải dữ liệu mới nhất và kiểm tra…'));
+    try {
+      if (!window.ExcelJS) await loadScript(R.EXCELJS_URL);
+      const data = await loadReportData(classList);
+      const res = await R.buildReport(window.ExcelJS, data, { scope });
+      if (res.checks.errors.length) {
+        out.replaceChildren(note('warn', 'Chưa xuất tệp vì dữ liệu chưa khớp:'), h('ul', {}, ...res.checks.errors.map((e) => h('li', {}, e))));
+        return;
+      }
+      const day = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
+      const safe = String(fileTag).replace(/[\\/:*?"<>|\s]+/g, '-');
+      download(`speakboost-bao-cao-${safe}-${day}.xlsx`, res.buffer, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
+      const c = res.counts;
+      out.replaceChildren(note('ok-text', `✓ Đã tạo tệp: ${c.classes} lớp, ${c.students} học sinh, ${c.attempts} lượt luyện. Số học sinh và tổng lượt luyện đã khớp giữa các sheet.`),
+        res.checks.warnings.length ? h('ul', { class: 'muted small' }, ...res.checks.warnings.map((w) => h('li', {}, w))) : null);
+    } catch (e) {
+      out.replaceChildren(note('warn', `Chưa tạo được tệp: ${errText(e)}`));
+    } finally { btn.disabled = false; }
+  });
+  return h('section', { class: 'card' }, h('h2', {}, 'Báo cáo theo dõi tiến độ (Excel)'),
+    h('p', {}, desc),
+    h('p', { class: 'muted small' }, 'Tệp có tên học sinh: chỉ dùng trong nhà trường. Giờ theo giờ Việt Nam; ô trống là chưa có kết quả; không gồm lượt luyện thử.'),
+    btn, out);
+}
+
 // ---- Xuất dữ liệu ----
 function exportView(cls, students, attempts) {
   const byId = new Map(students.map((s) => [s.id, s]));
@@ -440,6 +503,9 @@ function exportView(cls, students, attempts) {
   };
 
   return h('div', {},
+    excelCard([cls], `Lớp ${cls.name}`,
+      `Báo cáo theo dõi tiến độ lớp ${cls.name}: tổng quan lớp, tiến độ từng học sinh, chi tiết theo Unit và kỹ năng.`,
+      cls.name),
     h('section', { class: 'card' }, h('h2', {}, 'Bảng điểm'),
       h('p', {}, 'Mức hoàn thành bài được giao và điểm gợi ý của từng học sinh, theo cài đặt ở thẻ “Giao bài & cài đặt”. Tệp có tên gọi để nhập vào sổ điểm; không gửi tệp này ra ngoài nhà trường.'),
       free ? h('p', { class: 'muted' }, 'Lớp đang để “Không giao bài” nên không có bảng điểm. Dùng “Bảng tổng hợp theo học sinh” bên dưới để xem số liệu luyện tập.')
@@ -686,7 +752,7 @@ async function start() {
       if (location.hash.includes('access_token')) history.replaceState(null, '', location.pathname);
     }
     if (!unit) {
-      try { unitsIndex = (await C.loadIndex()).units.filter((u) => u.file); unit = await getUnit(unitsIndex[0].unit); } catch (_) { unit = null; }
+      try { fullIndex = (await C.loadIndex()).units; unitsIndex = fullIndex.filter((u) => u.file); unit = await getUnit(unitsIndex[0].unit); } catch (_) { unit = null; }
     }
     if (!session && urlErr) return renderSignIn(`Link đăng nhập không dùng được (${urlErr}). Gửi link mới nhé.`);
     route();
