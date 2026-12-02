@@ -104,7 +104,7 @@ export function checkData(data) {
 }
 
 // ---------- Tính số liệu ----------
-function compute(data, now) {
+function compute(data, now, pick = null) {
   const { classes, students, attempts, units, index } = data;
   const real = attempts.filter((a) => !a.is_simulated);
   const simByClass = new Map();
@@ -113,7 +113,8 @@ function compute(data, now) {
   const sorted = [...classes].sort((a, b) => String(a.name).localeCompare(String(b.name), 'vi', { numeric: true }));
 
   for (const cls of sorted) {
-    const asg = G.normAssignment(cls.assignment);
+    // pick: xuất theo một Unit cố định; bỏ hạn chót vì hạn chót lưu chung cho cả lớp, không theo Unit
+    const asg = pick ? { ...G.normAssignment(cls.assignment), unit: pick, due: null } : G.normAssignment(cls.assignment);
     const free = asg.mode === 'free';
     const info = unitInfo(index, asg.unit);
     const unit = units.get(asg.unit) || null;
@@ -122,7 +123,7 @@ function compute(data, now) {
     const by = new Map(roster.map((s) => [s.id, []]));
     for (const a of mineAll) by.get(a.student_id)?.push(a);
     // Unit có trong báo cáo chi tiết: Unit đang giao + mọi Unit lớp đã luyện
-    const unitNos = [...new Set([asg.unit, ...mineAll.map((a) => Number(a.unit))])].sort((a, b) => a - b);
+    const unitNos = pick ? [pick] : [...new Set([asg.unit, ...mineAll.map((a) => Number(a.unit))])].sort((a, b) => a - b);
 
     let practised = 0, active7 = 0, finished = 0, pctSum = 0;
     for (const s of roster) {
@@ -143,7 +144,7 @@ function compute(data, now) {
       const lv = (L) => c?.byLevel.find((b) => b.level === L) || null;
       let status;
       if (!list.length) status = 'Chưa luyện';
-      else if (!hasResult) status = 'Chưa luyện bài được giao';
+      else if (!hasResult) status = pick ? 'Chưa luyện Unit này' : 'Chưa luyện bài được giao';
       else if (c && c.total && c.done === c.total) status = 'Đã hoàn thành';
       else status = free ? 'Đã luyện' : 'Đang luyện';
       rowsStudent.push({
@@ -193,7 +194,8 @@ function compute(data, now) {
       first: mineAll.length ? mineAll[0].created_at : null, last: mineAll.length ? mineAll[mineAll.length - 1].created_at : null,
     });
   }
-  return { rowsClass, rowsStudent, rowsDetail, realCount: real.filter((a) => classes.some((c) => c.id === a.class_id)).length };
+  const inClasses = real.filter((a) => classes.some((c) => c.id === a.class_id));
+  return { rowsClass, rowsStudent, rowsDetail, realCount: inClasses.length, detailCount: pick ? inClasses.filter((a) => Number(a.unit) === pick).length : inClasses.length };
 }
 
 // ---------- Ghi sheet ----------
@@ -321,17 +323,18 @@ export const SHEET_NAMES = ['Tổng quan lớp học', 'Tiến độ từng họ
  * Tạo sổ Excel. Gọi checkData trước; có lỗi thì trả về { checks } mà không tạo tệp.
  * Trả về { checks, buffer (ArrayBuffer .xlsx), counts }.
  */
-export async function buildReport(ExcelJS, data, { now = Date.now(), scope = '' } = {}) {
+export async function buildReport(ExcelJS, data, { now = Date.now(), scope = '', unit = null } = {}) {
+  const pick = unit ? Number(unit) : null;
   const checks = checkData(data);
   if (checks.errors.length) return { checks };
-  const r = compute(data, now);
+  const r = compute(data, now, pick);
   // Đối chiếu nội bộ: mỗi học sinh đúng một dòng; tổng lượt ở sheet 3 bằng tổng lượt thật.
   const nStudents = data.students.filter((s) => data.classes.some((c) => c.id === s.class_id)).length;
   if (r.rowsStudent.length !== nStudents) checks.errors.push(`Sheet 2 có ${r.rowsStudent.length} dòng nhưng danh sách có ${nStudents} học sinh.`);
   const sumClass = r.rowsClass.reduce((t, x) => t + x.students, 0);
   if (sumClass !== nStudents) checks.errors.push(`Sheet 1 cộng được ${sumClass} học sinh nhưng danh sách có ${nStudents}.`);
   const sumDetail = r.rowsDetail.reduce((t, x) => t + x.n, 0);
-  if (sumDetail !== r.realCount) checks.errors.push(`Sheet 3 cộng được ${sumDetail} lượt nhưng hệ thống có ${r.realCount} lượt luyện thật.`);
+  if (sumDetail !== r.detailCount) checks.errors.push(`Sheet 3 cộng được ${sumDetail} lượt nhưng hệ thống có ${r.detailCount} lượt luyện thật${pick ? ' của Unit này' : ''}.`);
   const sumStudent = r.rowsStudent.reduce((t, x) => t + x.n, 0);
   if (sumStudent !== r.realCount) checks.errors.push(`Sheet 2 cộng được ${sumStudent} lượt nhưng hệ thống có ${r.realCount} lượt luyện thật.`);
   if (checks.errors.length) return { checks };
@@ -339,8 +342,10 @@ export async function buildReport(ExcelJS, data, { now = Date.now(), scope = '' 
   const wb = new ExcelJS.Workbook();
   wb.creator = 'SpeakBoost';
   wb.created = new Date(now);
-  addTable(wb, SHEET_NAMES[0], CLASS_COLS, r.rowsClass);
-  addTable(wb, SHEET_NAMES[1], STUDENT_COLS, r.rowsStudent);
+  // Xuất theo một Unit: cột "Unit đang giao" thành "Unit báo cáo" (Unit dùng để tính tiến độ trong tệp này)
+  const unitHead = (cols) => (pick ? cols.map((c) => (c.key === 'unit' ? { ...c, header: 'Unit báo cáo' } : c)) : cols);
+  addTable(wb, SHEET_NAMES[0], unitHead(CLASS_COLS), r.rowsClass);
+  addTable(wb, SHEET_NAMES[1], unitHead(STUDENT_COLS), r.rowsStudent);
   addTable(wb, SHEET_NAMES[2], DETAIL_COLS, r.rowsDetail);
 
   const notes = wb.addWorksheet(SHEET_NAMES[3]);
@@ -349,10 +354,15 @@ export async function buildReport(ExcelJS, data, { now = Date.now(), scope = '' 
   notes.addRow(['Báo cáo theo dõi tiến độ học sinh · SpeakBoost']).font = { bold: true, size: 14 };
   add('Thời điểm xuất', excelDateTime(new Date(now).toISOString()), FMT.datetime).getCell(2).alignment = { horizontal: 'left' };
   add('Phạm vi', scope || `${data.classes.length} lớp`);
+  add('Unit báo cáo', pick
+    ? `${unitInfo(data.index, pick).label}. Nhiệm vụ và điểm gợi ý tính theo Unit này cho mọi lớp trong tệp, dùng mức, Thử thách, ngưỡng sao và thang điểm đang cài của lớp. Không áp hạn chót (hạn chót lưu chung cho cả lớp, không theo Unit), nên mọi lượt luyện của Unit này đều được tính. Sheet 3 chỉ gồm Unit này.`
+    : 'Unit đang giao của từng lớp.');
   add('Số lớp', data.classes.length);
   add('Số học sinh', nStudents);
   add('Số lượt luyện thật', r.realCount);
-  add('Kiểm tra dữ liệu', `Đạt: số học sinh ở sheet 1 và sheet 2 khớp danh sách lớp (${nStudents}); tổng lượt luyện ở sheet 2 và sheet 3 khớp hệ thống (${r.realCount}).`);
+  add('Kiểm tra dữ liệu', pick
+    ? `Đạt: số học sinh ở sheet 1 và sheet 2 khớp danh sách lớp (${nStudents}); tổng lượt luyện ở sheet 2 khớp hệ thống (${r.realCount}, mọi Unit); sheet 3 khớp số lượt của Unit này (${r.detailCount}).`
+    : `Đạt: số học sinh ở sheet 1 và sheet 2 khớp danh sách lớp (${nStudents}); tổng lượt luyện ở sheet 2 và sheet 3 khớp hệ thống (${r.realCount}).`);
   checks.warnings.forEach((w, i) => add(i ? '' : 'Lưu ý', w));
   notes.addRow([]);
   [
@@ -360,11 +370,25 @@ export async function buildReport(ExcelJS, data, { now = Date.now(), scope = '' 
     ['Ô trống', 'Kết quả chưa có (học sinh chưa luyện phần đó, lớp tự luyện không tính điểm) để trống, không ghi 0. Ô “Số lượt luyện” = 0 nghĩa là chưa có lượt nào.'],
     ['Sao', '“Sao” là mức máy nhận diện được lời nói so với câu mẫu, không phải điểm phát âm chi tiết. Lượt tự đánh giá là học sinh tự chấm khi trình duyệt không nhận diện được lời nói.'],
     ['Nhiệm vụ, điểm gợi ý', 'Tính như thẻ “Tiến độ & điểm” trên Dashboard: một nhiệm vụ là một mục đã duyệt luyện ở một mức, đạt khi có lượt ở đúng mức đó đạt ngưỡng sao của lớp, tính đến hết ngày hạn chót. Điểm gợi ý = tỉ lệ nhiệm vụ đạt × thang điểm, làm tròn 0,5; thầy cô quyết định điểm cuối cùng.'],
-    ['Sheet 3', 'Mỗi học sinh có một dòng cho từng kỹ năng của Unit đang giao và của mọi Unit lớp đã luyện. Số bài tính trên các mục đã duyệt hiện có trong bài, ở bất kỳ mức nào.'],
+    ['Sheet 3', pick ? 'Mỗi học sinh có một dòng cho từng kỹ năng của Unit báo cáo. Số bài tính trên các mục đã duyệt hiện có trong bài, ở bất kỳ mức nào.' : 'Mỗi học sinh có một dòng cho từng kỹ năng của Unit đang giao và của mọi Unit lớp đã luyện. Số bài tính trên các mục đã duyệt hiện có trong bài, ở bất kỳ mức nào.'],
     ['Tên học sinh', 'Lấy đúng tên giáo viên đã nhập trong thẻ “Học sinh & PIN”. Hệ thống không lưu thêm họ tên đầy đủ.'],
     ['Dữ liệu', 'Chỉ gồm dữ liệu thật trên máy chủ, đã loại lượt luyện thử. Tệp có tên học sinh: không gửi ra ngoài nhà trường.'],
   ].forEach(([a, b]) => add(a, b));
 
   const buffer = await wb.xlsx.writeBuffer();
   return { checks, buffer, counts: { classes: data.classes.length, students: nStudents, attempts: r.realCount, detailRows: r.rowsDetail.length } };
+}
+
+// Xuất theo một Unit: chỉ giữ các lớp cùng khối với Unit đó (theo Unit đang giao) hoặc đã có lượt luyện Unit đó.
+export function forUnit(data, n, index) {
+  const grade = unitInfo(index, n).grade;
+  const keep = new Set(data.classes.filter((c) =>
+    unitInfo(index, G.normAssignment(c.assignment).unit).grade === grade
+    || data.attempts.some((a) => a.class_id === c.id && Number(a.unit) === Number(n))).map((c) => c.id));
+  return {
+    ...data,
+    classes: data.classes.filter((c) => keep.has(c.id)),
+    students: data.students.filter((s) => keep.has(s.class_id)),
+    attempts: data.attempts.filter((a) => keep.has(a.class_id)),
+  };
 }

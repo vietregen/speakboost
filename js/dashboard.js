@@ -420,19 +420,32 @@ async function loadReportData(classList) {
 function excelCard(classList, scope, desc, fileTag) {
   const out = h('div', { 'aria-live': 'polite' });
   const btn = h('button', { class: 'btn btn-main' }, '⬇ Tải báo cáo Excel (.xlsx)');
+  // Chọn Unit: mặc định theo Unit đang giao của từng lớp; một lớp thì chỉ liệt kê Unit cùng khối với lớp.
+  const gradeOf = (n) => R.unitInfo(fullIndex, n).grade;
+  const grades = new Set(classList.map((c) => gradeOf(G.normAssignment(c.assignment).unit)));
+  const unitOpts = unitsIndex.filter((u) => classList.length > 1 || grades.has(gradeOf(u.unit)));
+  const unitPick = h('select', { class: 'field', 'aria-label': 'Xuất theo Unit' },
+    h('option', { value: '' }, 'Unit đang giao của từng lớp'),
+    ...unitOpts.map((u) => h('option', { value: u.unit }, `${u.label || `Unit ${u.unit}`} · ${u.title}`)));
   btn.addEventListener('click', async () => {
     btn.disabled = true;
     out.replaceChildren(note('muted', 'Đang tải dữ liệu mới nhất và kiểm tra…'));
     try {
       if (!window.ExcelJS) await loadScript(R.EXCELJS_URL);
-      const data = await loadReportData(classList);
-      const res = await R.buildReport(window.ExcelJS, data, { scope });
+      const pick = Number(unitPick.value) || null;
+      let data = await loadReportData(classList);
+      if (pick) {
+        data = R.forUnit(data, pick, fullIndex);
+        if (!data.classes.length) { out.replaceChildren(note('warn', 'Không có lớp nào cùng khối hoặc đã luyện Unit này.')); return; }
+        if (!data.units.has(pick)) data.units.set(pick, await getUnit(pick));
+      }
+      const res = await R.buildReport(window.ExcelJS, data, { scope: pick ? `${scope} · ${data.classes.length} lớp có Unit này` : scope, unit: pick });
       if (res.checks.errors.length) {
         out.replaceChildren(note('warn', 'Chưa xuất tệp vì dữ liệu chưa khớp:'), h('ul', {}, ...res.checks.errors.map((e) => h('li', {}, e))));
         return;
       }
       const day = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
-      const safe = String(fileTag).replace(/[\\/:*?"<>|\s]+/g, '-');
+      const safe = String(pick ? `${fileTag}-lop${gradeOf(pick)}-unit${R.unitInfo(fullIndex, pick).bookUnit}` : fileTag).replace(/[\\/:*?"<>|\s]+/g, '-');
       download(`speakboost-bao-cao-${safe}-${day}.xlsx`, res.buffer, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet');
       const c = res.counts;
       out.replaceChildren(note('ok-text', `✓ Đã tạo tệp: ${c.classes} lớp, ${c.students} học sinh, ${c.attempts} lượt luyện. Số học sinh và tổng lượt luyện đã khớp giữa các sheet.`),
@@ -444,7 +457,9 @@ function excelCard(classList, scope, desc, fileTag) {
   return h('section', { class: 'card' }, h('h2', {}, 'Báo cáo theo dõi tiến độ (Excel)'),
     h('p', {}, desc),
     h('p', { class: 'muted small' }, 'Tệp có tên học sinh: chỉ dùng trong nhà trường. Giờ theo giờ Việt Nam; ô trống là chưa có kết quả; không gồm lượt luyện thử.'),
-    btn, out);
+    h('div', { class: 'row wrap' }, h('label', {}, 'Xuất theo Unit: ', unitPick), btn),
+    h('p', { class: 'muted small' }, 'Chọn một Unit để xem lại tiến độ Unit đã học xong (ví dụ lớp đã chuyển sang Unit mới). Nhiệm vụ và điểm gợi ý tính theo Unit đó với mức, Thử thách, ngưỡng sao đang cài của lớp, không áp hạn chót. Bài giao của lớp không thay đổi.'),
+    out);
 }
 
 // ---- Xuất dữ liệu ----
