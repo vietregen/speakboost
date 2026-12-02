@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 30/11/2026 (chấm từ vựng: viết liền, rời, Anh, Mỹ, đồng âm; giữ phương án nhận diện phụ).
+Cập nhật lần cuối: 02/12/2026 (stilt house nghe gần đúng; nói cả câu ví dụ được 2 sao).
 
 ---
 
@@ -17,6 +17,7 @@ Cập nhật lần cuối: 30/11/2026 (chấm từ vựng: viết liền, rời,
 | Xem trước (không khóa, có bản nháp) | `…/speakboost/?preview=1&unit=804` |
 | Chẩn đoán nhận diện giọng nói | `…/speakboost/?debug=1` |
 | Mã nguồn | GitHub `vietregen/speakboost`, nhánh `main` (GitHub Pages, thư mục gốc) |
+| Bảng kê tính năng (cho báo cáo SKKN) | https://claude.ai/artifact/CeQ69Q28pQ8u2JyqZ2ekUv (Claude Docs, riêng tư) |
 | Máy chủ dữ liệu | Supabase, dự án `ypubympnwddmlrulylto` (Singapore, gói Free) |
 
 ---
@@ -32,6 +33,7 @@ Cập nhật lần cuối: 30/11/2026 (chấm từ vựng: viết liền, rời,
 - Không gửi thông tin định danh cho dịch vụ AI. Xuất dữ liệu mặc định dùng mã ẩn danh (VD `6A-07`).
 - Trang giáo viên giữ **giao diện tối giản**; chỉ trang học sinh dùng giao diện "phép thuật".
 - Tính năng là **mã dùng chung cho mọi Unit**. Không viết riêng theo Unit trừ khi thật cần.
+- **Sau mỗi lần đưa tính năng, bài học hoặc bản sửa lỗi lên web, tự cập nhật bảng kê tính năng** (link ở mục 1) mà không cần thầy nhắc: thêm một dòng vào mục 2 của bảng kê (ngày giờ, nội dung, trạng thái), sửa mục 1, 3, 4, 5 nếu liên quan (kể cả trạng thái của dòng cũ bị thay thế). Chỉ ghi phần đã lên web. Đọc bản hiện tại trước khi sửa, giữ nguyên chữ thầy đã sửa; không ghi tên học sinh, PIN, email. Nếu không mở được bảng kê thì báo thầy.
 
 ---
 
@@ -112,7 +114,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 - Chế độ xem trước của giáo viên không khóa gì.
 
 **Thử thách** (một lượt chơi = một ván):
-- Chương 1: 10 từ (nhìn hình/emoji, nói từ). Chương 2: 8 câu hỏi lấy từ phần Đóng vai đã duyệt, học sinh trả lời tự do (xem dưới). Câu được tính khi đạt từ 2 sao **và đúng ý** câu hỏi; lạc đề thì nói lại.
+- Chương 1: 10 từ (nhìn hình/emoji, nói từ). Hai từ cùng hình **và** cùng nghĩa trong một Unit (VD chemist's / pharmacy) thì nói từ nào cũng được tính đúng (01/12/2026, `synonymsOf` trong challenge.js); phần luyện Từ vựng vẫn cần đúng từ đang học. Chương 2: 8 câu hỏi lấy từ phần Đóng vai đã duyệt, học sinh trả lời tự do (xem dưới). Câu được tính khi đạt từ 2 sao **và đúng ý** câu hỏi; lạc đề thì nói lại.
 - Mỗi từ/câu 2 lần nói; đúng lần 1 = 3 điểm, lần 2 = 2 điểm, dùng gợi ý = 1 điểm.
 - Vượt chương khi **≥ 90% số từ/câu trong ván đạt ⭐⭐** (đúng ở lần 1 hoặc 2, không gợi ý): 9/10 và 7/8.
 - Mã ghi kết quả: `challenge-vocab-L{mức}` và `challenge-dialog-L{mức}`, tính riêng theo Unit.
@@ -206,7 +208,6 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 ## 9. Việc còn dang dở
 
 - **iPhone**: Safari nhận diện từ đơn kém, chưa tự dừng nghe ổn định. Có sẵn `?debug=1` để chụp nhật ký và sửa tiếp. Âm thanh mẫu đã ổn nhờ tệp .wav.
-- Lớp 6 · Unit 4: "chemist's" và "pharmacy" cùng emoji 💊, khó phân biệt trong Thử thách Chương 1 → nên đổi emoji hoặc thêm ảnh.
 - Lớp 8 · Unit 4: 14 từ trừu tượng chưa có hình (ethnic, minority, culture…); Thử thách Chương 1 hiện nghĩa tiếng Việt thay hình.
 - Khi thêm từ vựng: tránh emoji quá mới (Unicode 13 trở lên, VD 🪴 🪈 🫂 🛝), vì thành ô vuông trên Windows 10 và máy cũ. Đã thay hết bằng hình (01/12/2026).
 - Lớp 6 Unit 2, 3, 5, 6 chưa có nội dung.

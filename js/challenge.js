@@ -48,6 +48,12 @@ const picture = (v, cls) => (!hasPicture(v)
 
 const thumb = (v) => (v.image ? h('img', { class: 'thumb', src: v.image, alt: '' }) : `${v.emoji || ''} `);
 
+// Từ ĐỒNG NGHĨA không phân biệt được bằng hình: cùng hình VÀ cùng nghĩa (VD chemist's / pharmacy).
+// Trong thử thách nhìn hình, nói từ nào cũng được tính đúng. Phần luyện Từ vựng vẫn cần đúng từ đang học.
+const samePicture = (a, b) => (a.image || b.image ? a.image === b.image : Boolean(a.emoji) && a.emoji === b.emoji);
+const sameMeaning = (a, b) => Boolean(a.meaning_vi) && a.meaning_vi.trim().toLowerCase() === (b.meaning_vi || '').trim().toLowerCase();
+export const synonymsOf = (v, words) => words.filter((o) => o.id !== v.id && samePicture(v, o) && sameMeaning(v, o));
+
 const maskWord = (w) => w.split(' ').map((part) => part[0] + ' _'.repeat(Math.max(0, part.length - 1))).join('   ');
 
 /**
@@ -150,7 +156,7 @@ export function render(ctx) {
 
       const next = (label = 'Tiếp ›') => h('button', { class: 'btn btn-main', onclick: () => round(k + 1) }, k + 1 >= deck.length ? 'Xem kết quả' : label);
 
-      const win = (heard) => {
+      const win = (heard, said = v) => {
         const pts = hintLevel > 0 ? 1 : attempt === 0 ? 3 : 2;
         score += pts; combo += 1;
         results.push({ v, ok: true, pts, heard });
@@ -158,11 +164,12 @@ export function render(ctx) {
         stage.classList.add('flash-ok');
         Fx.vanish(stage.querySelector('.game-pic'));
         setFeedback(
-          h('p', { class: 'result-title ok-text' }, `✓ Đúng rồi: ${v.word}  (+${pts})`),
-          h('p', { class: 'ipa' }, v.ipa),
+          h('p', { class: 'result-title ok-text' }, `✓ Đúng rồi: ${said.word}  (+${pts})`),
+          h('p', { class: 'ipa' }, said.ipa),
+          said === v ? null : h('p', { class: 'muted' }, `Hình này còn một cách nói cùng nghĩa: ${v.word} ${v.ipa}`),
           heard ? h('p', { class: 'heard' }, 'Máy nghe được: ', h('q', {}, heard)) : null);
         controls.replaceChildren(next());
-        S.playModel(v.word, { audio: v.audio });
+        S.playModel(said.word, { audio: said.audio });
       };
 
       function reveal(reason, heard) {
@@ -212,6 +219,10 @@ export function render(ctx) {
         if (res.error) { feedback.replaceChildren(h('p', { class: 'warn' }, res.message || 'Máy chưa nghe được, bạn bấm 🎤 nói lại nhé.')); return; }
         const m = M.matchWord(v.word, v.accepted_variants, res.alternatives);
         if (m.ok) return win(m.heard);
+        for (const o of synonymsOf(v, words)) {
+          const mo = M.matchWord(o.word, o.accepted_variants, res.alternatives);
+          if (mo.ok) return win(mo.heard, o);
+        }
         if (m.near) { attempt = Math.max(attempt, 1); return win(m.heard); }   // nghe gần đúng: tính như đúng ở lần 2 (2 điểm)
         attempt += 1;
         if (attempt >= tries) return reveal('Máy chưa nghe ra từ cần nói.', m.heard);
