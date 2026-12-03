@@ -91,6 +91,7 @@ export async function join(code, rosterNo, pin) {
 export async function signOut() {
   await flush();
   me = null;
+  sync = { state: 'idle', n: 0, at: null, error: '' };
   P.useStudent(null);
   try {
     const { error } = await (await sb()).rpc('student_leave');
@@ -131,22 +132,52 @@ export async function flush() {
 }
 window.addEventListener('online', () => flush());
 
-// Lấy tiến độ đã lưu ở máy chủ (khi học sinh đổi máy).
-async function pull() {
-  try {
-    // Máy chủ trả tối đa 1000 dòng mỗi lần: tải từng trang cho đến hết (trước đây chỉ lấy được 1000 lượt CŨ NHẤT).
-    const c = await sb();
-    const data = [];
-    const PAGE = 1000;
-    while (data.length < 50000) {
-      const { data: rows, error } = await c.from('attempts')
-        .select('id, unit, activity, item_id, level, source, stars, detail, created_at')
-        .order('created_at', { ascending: true }).order('id', { ascending: true }).range(data.length, data.length + PAGE - 1);
-      if (error || !rows) return;
-      data.push(...rows);
-      if (!rows.length) break;
-    }
-    P.mergeServer(data.map((r) => ({ t: r.created_at, unit: r.unit, activity: ACTIVITY_BACK[r.activity] || r.activity, item: r.item_id, level: r.level, source: r.source, stars: r.stars, detail: r.detail || '' })));
-    window.dispatchEvent(new Event('sb-progress'));
-  } catch (_) { /* bỏ qua */ }
+// ---------- Lấy tiến độ đã lưu ở máy chủ (khi học sinh đổi máy / máy mới) ----------
+// 03/12/2026: học sinh có đủ kết quả trên máy chủ nhưng trang hiện 0 ngày, 0 sao, bắt làm lại từ SpeakUp.
+// Trước đây việc tải chạy ngầm, lỗi thì bỏ qua im lặng. Nay: thử lại tối đa 3 lần, trang chờ tải xong mới hiện,
+// và tình trạng tải (đang tải / đã tải N lượt / lỗi) hiện cho học sinh và thầy cô thấy.
+let sync = { state: 'idle', n: 0, at: null, error: '' };
+let pulling = null;
+export const syncStatus = () => sync;
+function setSync(s) { sync = { ...sync, ...s }; window.dispatchEvent(new Event('sb-sync')); }
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function fetchAll() {
+  // Máy chủ trả tối đa 1000 dòng mỗi lần: tải từng trang cho đến hết.
+  const c = await sb();
+  const data = [];
+  const PAGE = 1000;
+  while (data.length < 50000) {
+    const { data: rows, error } = await withTimeout(c.from('attempts')
+      .select('id, unit, activity, item_id, level, source, stars, detail, created_at')
+      .order('created_at', { ascending: true }).order('id', { ascending: true }).range(data.length, data.length + PAGE - 1), 20000, 'timeout');
+    if (error) throw new Error(error.message || 'server');
+    if (!rows) throw new Error('no data');
+    data.push(...rows);
+    if (rows.length < PAGE) break;
+  }
+  return data;
 }
+
+export function pull() {
+  if (pulling) return pulling;
+  pulling = (async () => {
+    setSync({ state: 'loading', error: '' });
+    let last = null;
+    for (let i = 0; i < 3; i++) {
+      if (!me) break;
+      try {
+        const data = await fetchAll();
+        P.mergeServer(data.map((r) => ({ t: r.created_at, unit: r.unit, activity: ACTIVITY_BACK[r.activity] || r.activity, item: r.item_id, level: r.level, source: r.source, stars: r.stars, detail: r.detail || '' })));
+        setSync({ state: 'ok', n: data.length, at: new Date(), error: '' });
+        window.dispatchEvent(new Event('sb-progress'));
+        return true;
+      } catch (e) { last = e; await wait(1500 * (i + 1)); }
+    }
+    setSync({ state: 'error', error: String((last && last.message) || last || '') });
+    return false;
+  })().finally(() => { pulling = null; });
+  return pulling;
+}
+// Chờ lần tải đang chạy (nếu có) xong, tối đa ms mili giây.
+export const synced = (ms = 12000) => Promise.race([pulling || Promise.resolve(sync.state === 'ok'), wait(ms).then(() => false)]);

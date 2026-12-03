@@ -251,3 +251,10 @@ body.magic[data-theme="g8"] .nv-top .mh-logo-text { text-shadow: 0 2px 6px rgba(
 .nv-next-btn:focus-visible, .btn-next:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .btn-next, .nv-next-btn { animation: none; } }
 body.magic a.nv-next-btn, body.magic a.btn-next { color: #2b1257; }
+/* Tình trạng tải tiến độ từ máy chủ */
+.sync-bar { width: min(100%, 640px); margin: 8px auto 4px; padding: 10px 14px; border-radius: 14px; text-align: center; font-weight: 700; color: #fff;
+  background: rgba(20, 10, 50, .75); border: 2px solid var(--w-border, #e8b850); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
+.sync-bar.err { background: rgba(120, 30, 20, .85); border-color: #ffb199; }
+.sync-retry { min-height: 40px; padding: 6px 16px; border-radius: 99px; border: 0; font: inherit; font-weight: 800; cursor: pointer; color: #2b1257;
+  background: linear-gradient(180deg, #ffe08a, #f2b84b); box-shadow: 0 3px 0 #8a5a1e; }
+.mh-sync { font-size: 13px; opacity: .9; }

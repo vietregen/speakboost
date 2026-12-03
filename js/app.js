@@ -141,6 +141,8 @@ function missingText(g, L) {
 function ensureLevelUnlocked() {
   const g = gating();
   if (!g || g.levelUnlocked(level())) return;
+  // Tiến độ chưa tải xong / tải lỗi: không hạ mức (sẽ đúng lại khi tải xong).
+  if (Cloud.student() && Cloud.syncStatus().state !== 'ok') return;
   const open = g.levels.filter((L) => g.levelUnlocked(L));
   P.setLevel(open.length ? open[open.length - 1] : 1);
 }
@@ -183,6 +185,7 @@ function avatar() {
   const st = Cloud.student();
   const menu = h('div', { class: 'mh-menu', hidden: true },
     st ? h('p', {}, h('b', {}, st.nickname), h('br'), `Số ${st.roster_no} · Lớp ${st.class_name}`) : h('p', {}, 'Bạn đang học thử Unit 1 (không lưu kết quả).'),
+    st ? h('p', { class: 'mh-sync' }, syncLine(), ' ', h('button', { class: 'link-btn', type: 'button', onclick: () => Cloud.pull() }, 'Tải lại')) : null,
     st ? h('button', { class: 'btn btn-soft', onclick: switchStudent }, '🔄 Đổi bạn')
       : (Cloud.configured() && !preview ? h('button', { class: 'btn btn-main', onclick: () => { Cloud.setGuest(false); needLogin = true; render(); } }, '🏫 Đăng nhập lớp') : null));
   const btn = h('button', { class: 'mh-avatar', 'aria-label': 'Tài khoản', 'aria-expanded': 'false', onclick: () => {
@@ -199,6 +202,23 @@ async function switchStudent() { await Cloud.signOut(); needLogin = true; locati
 // Đường dẫn đầy đủ cho ảnh truyền qua biến CSS (nếu để tương đối, trình duyệt tính theo thư mục css/ nên sai).
 const abs = (p) => new URL(p, document.baseURI).href;
 const gradeCfg = (gr) => (GR.GRADES[gr] && !GR.GRADES[gr].soon ? GR.GRADES[gr] : GR.GRADES[6]);
+// Tình trạng tải tiến độ từ máy chủ: chỉ hiện khi đang tải hoặc tải lỗi (tải xong thì không hiện gì).
+function syncBar() {
+  if (preview || !Cloud.student()) return null;
+  const s = Cloud.syncStatus();
+  if (s.state === 'loading') return h('div', { class: 'sync-bar' }, '⏳ Đang tải tiến độ của bạn từ máy chủ…');
+  if (s.state !== 'error') return null;
+  const btn = h('button', { class: 'sync-retry', type: 'button', onclick: () => { btn.disabled = true; btn.textContent = 'Đang tải…'; Cloud.pull(); } }, '🔄 Thử lại');
+  return h('div', { class: 'sync-bar err', role: 'alert' },
+    h('span', {}, '⚠️ Chưa tải được tiến độ từ máy chủ, nên trang có thể hiện thiếu bài đã làm. Kết quả của bạn vẫn còn trên máy chủ, đừng làm lại từ đầu.'), btn);
+}
+function syncLine() {
+  const s = Cloud.syncStatus();
+  if (s.state === 'ok') return `Tiến độ: đã tải ${s.n} lượt từ máy chủ lúc ${s.at.toLocaleTimeString('vi-VN', { hour: '2-digit', minute: '2-digit' })}.`;
+  if (s.state === 'loading') return 'Tiến độ: đang tải từ máy chủ…';
+  if (s.state === 'error') return `Tiến độ: chưa tải được từ máy chủ (${s.error || 'lỗi mạng'}).`;
+  return '';
+}
 function previewBanner() {
   return preview ? h('div', { class: 'preview-banner' }, 'CHẾ ĐỘ XEM TRƯỚC CỦA GIÁO VIÊN · có cả nội dung chưa duyệt · không khóa phần nào',
     fromExcel ? ' · nội dung nhập từ Excel trên máy này, chưa đưa lên web' : '') : null;
@@ -267,7 +287,7 @@ function renderHomeGrades() {
     return h('a', { class: `nv-book g${gr}`, href: `#/grade/${gr}`, 'aria-label': `Grade ${gr}: ${cfg.world}` }, img, name);
   });
   root.replaceChildren(page('g6', GR.GRADES[6].bg.home,
-    previewBanner(),
+    previewBanner(), syncBar(),
     navTop(null),
     h('section', { class: 'nv-hero' }, spellBox()),
     // Ô ngày/sao và tiêu đề "Alohomora!" nằm trên các khối: cuối ảnh nền có quyển sách mở, chữ đặt ở đó sẽ bị đè.
@@ -327,7 +347,7 @@ function renderMap(gr) {
     return card;
   });
   root.replaceChildren(page(cfg.theme, cfg.bg.map,
-    previewBanner(),
+    previewBanner(), syncBar(),
     navTop('#/', 'Về trang chủ'),
     titleBanner(cfg, `Grade ${gr}`),
     h('nav', { class: 'nv-map', 'aria-label': `Bản đồ Unit · Grade ${gr}` }, ...cards),
@@ -367,7 +387,7 @@ function renderLevels() {
   });
   const unitStars = P.summary(U(), ACTIVITIES.flatMap((a) => items(a.key).map((x) => x.id))).stars;
   root.replaceChildren(page(cfg.theme, cfg.bg.levels,
-    previewBanner(),
+    previewBanner(), syncBar(),
     navTop(`#/grade/${gr}`, 'Về bản đồ Unit'),
     h('span', { class: 'nv-grade-pill' }, `Grade ${gr} · Unit ${GR.unitNo(U())}`),
     titleBanner(cfg, unit.meta.title, 'nv-banner-topic'),
@@ -428,7 +448,7 @@ function renderHub() {
 
   const anyVisible = ACTIVITIES.some((a) => items(a.key).length);
   root.replaceChildren(page(cfg.theme, cfg.bg.hub,
-    previewBanner(),
+    previewBanner(), syncBar(),
     navTop('#/levels', 'Về trang 3 cấp độ'),
     h('span', { class: 'nv-grade-pill' }, `Grade ${gr} · Unit ${GR.unitNo(U())}`),
     titleBanner(cfg, unit.meta.title, 'nv-banner-topic'),
@@ -576,7 +596,7 @@ function renderLogin(state = {}) {
       e.preventDefault();
       if (!/^\d{4,6}$/.test(pin.value)) return fail(new Error('PIN gồm 4 đến 6 chữ số.'));
       go.disabled = true; go.textContent = 'Đang vào…';
-      try { await Cloud.join(state.code, state.pick.roster_no, pin.value); needLogin = false; location.hash = '#/'; render(); }
+      try { await Cloud.join(state.code, state.pick.roster_no, pin.value); needLogin = false; await Cloud.synced(12000); location.hash = '#/'; render(); }
       catch (err) { go.disabled = false; go.textContent = 'Vào học'; pin.value = ''; fail(err); }
     } }, pin, go));
   setTimeout(() => pin.focus(), 0);
@@ -924,6 +944,8 @@ async function start() {
       root.replaceChildren(h('p', { class: 'loading' }, 'Đang vào lớp…'));
       try { needLogin = !(await Promise.race([Cloud.restore(), new Promise((r) => setTimeout(() => r(null), 12000))])); }
       catch (_) { needLogin = true; }
+      // Chờ tải xong tiến độ từ máy chủ rồi mới vẽ trang (trước đây trang hiện 0 bài rồi đẩy học sinh về SpeakUp).
+      if (!needLogin) { root.replaceChildren(h('p', { class: 'loading' }, 'Đang tải tiến độ của bạn…')); await Cloud.synced(12000); }
     }
     // Chọn Unit: ?unit=4 trên địa chỉ, hoặc Unit học lần trước. Học thử (chưa đăng nhập lớp) chỉ có Unit 1.
     const avail = index.units.filter((u) => u.file);
@@ -951,6 +973,8 @@ async function start() {
     window.addEventListener('hashchange', render);
     // Tiến độ vừa đồng bộ từ máy chủ: vẽ lại nếu đang ở trang điều hướng (không làm gián đoạn bài đang luyện).
     window.addEventListener('sb-progress', () => { if (!needLogin && ['', 'grade', 'levels', 'hub'].includes(location.hash.split('/')[1] || '')) render(); });
+    // Đổi tình trạng tải (đang tải → lỗi): vẽ lại trang điều hướng để hiện / ẩn dòng báo.
+    window.addEventListener('sb-sync', () => { if (!needLogin && Cloud.syncStatus().state !== 'ok' && ['', 'grade', 'levels', 'hub'].includes(location.hash.split('/')[1] || '')) render(); });
     render();
   } catch (err) {
     root.replaceChildren(h('div', { class: 'card warn' }, h('h2', {}, 'Chưa mở được bài học'), h('p', {}, err.message),
