@@ -435,6 +435,7 @@ function renderHub() {
     h('span', { class: `nv-level-badge l${L}` }, GR.levelName(L), ' · ', GR.LEVELS[L] ? GR.LEVELS[L].desc : ''),
     supportNotice(),
     anyVisible ? null : emptyState('Thầy cô chưa duyệt nội dung bài này. Bạn chờ thầy cô nhé!'),
+    anyVisible ? hubNext() : null,
     anyVisible ? taskCard() : null,
     h('div', { class: 'nv-acts-wrap' },
       h('img', { class: 'nv-lantern', src: cfg.lantern, alt: '' }),
@@ -450,11 +451,52 @@ function renderLocked(part) {
     h('div', { class: 'card center' },
       h('p', { class: 'big-emoji' }, '🔒'),
       h('h2', {}, `${G.PART_VI[part]} · ${GR.levelName(level())} đang khóa`),
-      h('p', {}, lockReason(part)),
-      h('a', { class: 'btn btn-main', href: '#/hub' }, 'Về trang bài học'))));
+      h('p', {}, lockReason(part))),
+    nextCard()));
 }
 
 const SECTION_ROUTE = { vocabulary: '#/vocab', patterns: '#/patterns', dialogues: '#/dialogues', roleplays: '#/roleplays', challenge: '#/challenge', challenge2: '#/challenge2' };
+
+// ---- Bước tiếp theo ----
+// Phụ huynh phản ánh học sinh không biết làm gì tiếp (nhất là xong Chương 2 của SpeakUp không biết sang SpeakBoost).
+// Tính lại mỗi lần cần: phần đầu tiên của mức đang học còn chưa xong → mở đúng bài còn thiếu;
+// xong cả mức → sang mức sau; xong cả 3 mức → về trang 3 cấp độ.
+function nextStep(L = level()) {
+  const g = G.gate(gateUnit(), P.attempts(), PASS());
+  const stars = '⭐'.repeat(g.pass);
+  for (const p of G.PARTS) {
+    const s = g.status(L, p);
+    if (!s.total || s.complete) continue;
+    const id = g.firstUndone(L, p);
+    let href = SECTION_ROUTE[p];
+    if (p === 'vocabulary' || p === 'patterns') {
+      const i = items(p).filter((x) => (x.level || 1) <= L).findIndex((x) => x.id === id);
+      if (i > 0) href += `/${i}`;
+    } else if ((p === 'dialogues' || p === 'roleplays') && id) href += `/${encodeURIComponent(id)}`;
+    const name = G.PART_VI[p];
+    return { level: L, href, label: `${name} ›`,
+      note: s.done ? `Phần ${name} còn ${s.need - s.done} bài cần đạt ${stars}.` : `Tiếp theo là phần ${name}.` };
+  }
+  const L2 = g.levels[g.levels.indexOf(L) + 1];
+  if (L2 && GR.LEVELS[L2]) return { level: L2, href: '#/hub', label: `Sang ${GR.levelName(L2)} ›`, note: `🎉 Bạn đã hoàn thành ${GR.levelName(L)}!` };
+  return { level: L, href: '#/levels', label: 'Về trang 3 cấp độ ›', note: '🏆 Bạn đã hoàn thành cả 3 cấp độ của Unit này!' };
+}
+// Trên trang bài học: một dải nút gọn ngay dưới tên cấp độ.
+function hubNext() {
+  const n = nextStep();
+  return h('div', { class: 'nv-next' }, h('span', {}, n.note),
+    h('a', { class: 'nv-next-btn', href: n.href, onclick: (e) => { e.preventDefault(); goNext(n); } }, '👉 ', n.label));
+}
+function goNext(n = nextStep()) {
+  if (n.level !== level()) P.setLevel(n.level);
+  if (location.hash === n.href) render(); else location.hash = n.href;
+}
+// Khung "Bước tiếp theo" với một nút lớn. Đặt cuối mỗi bài, cuối Thử thách và trên trang bài học.
+function nextCard(n = nextStep()) {
+  return h('div', { class: 'card center next-step' },
+    h('p', { class: 'next-note' }, n.note),
+    h('a', { class: 'btn btn-main btn-next', href: n.href, onclick: (e) => { e.preventDefault(); goNext(n); } }, '👉 ', n.label));
+}
 function taskCard() {
   const st = Cloud.student();
   if (!st || preview || G.isFree(st.assignment)) return null;   // lớp tự luyện: không hiện nhiệm vụ
@@ -602,19 +644,21 @@ function renderVocab(i) {
       h('p', { class: 'item-stars' }, starsText(P.bestStars(U(), v.id))),
       speakPanel({ text: target, audio: lv === 3 ? null : v.audio, evaluate, meta: meta('vocabulary', v.id) }),
     ),
-    pager(k, list.length, (n) => `#/vocab/${n}`, { href: '#/challenge', label: '🏆 Thử thách' }),
+    pager(k, list.length, (n) => `#/vocab/${n}`),
   ));
 }
 
 function renderChallenge() {
-  Challenge.render({ root, shell, unitNo: U(), level: level(), preview, unit, words: byLevel(items('vocabulary')) });
+  Challenge.render({ root, shell, unitNo: U(), level: level(), preview, unit, words: byLevel(items('vocabulary')), next: () => nextCard() });
 }
 
-function pager(k, n, href, end = { href: '#/hub', label: 'Xong ✓' }) {
+// Bài cuối của phần: nút "Bước tiếp theo" tính lúc bấm (lúc đó đã có kết quả bài vừa nói).
+function pager(k, n, href) {
   return h('nav', { class: 'pager' },
     k > 0 ? h('a', { class: 'btn btn-soft', href: href(k - 1) }, '‹ Trước') : h('span'),
     h('span', { class: 'muted' }, `${k + 1} / ${n}`),
-    k < n - 1 ? h('a', { class: 'btn btn-soft', href: href(k + 1) }, 'Tiếp ›') : h('a', { class: 'btn btn-main', href: end.href }, end.label));
+    k < n - 1 ? h('a', { class: 'btn btn-soft', href: href(k + 1) }, 'Tiếp ›')
+      : h('button', { class: 'btn btn-main', type: 'button', onclick: () => goNext() }, '👉 Bước tiếp theo'));
 }
 
 // ---------------- Mẫu câu ----------------
@@ -700,7 +744,7 @@ function renderDialogue(id) {
           h('p', { class: 'item-stars' }, starsText(avg)),
           h('div', { class: 'row center' }, h('button', { class: 'btn btn-soft', onclick: () => play(role) }, 'Làm lại'),
             h('button', { class: 'btn btn-soft', onclick: () => renderDialogue(d.id) }, 'Đổi vai'),
-            h('a', { class: 'btn btn-main', href: '#/dialogues' }, 'Bài khác'))));
+            h('a', { class: 'btn btn-soft', href: '#/dialogues' }, 'Bài khác'))), nextCard());
         return;
       }
       const t = d.turns[k];
@@ -773,7 +817,7 @@ function renderRoleplay(id) {
           best[i].stars ? h('span', {}, `${starsText(best[i].stars)} `, h('q', {}, best[i].heard || '(bạn tự đánh giá)')) : h('span', { class: 'muted' }, '— bỏ qua')))),
         h('p', { class: 'note' }, `Sao chung: ⭐⭐⭐ khi có từ ${Math.ceil(0.9 * n * 3)}/${n * 3} sao, ⭐⭐ khi có từ ${2 * n}/${n * 3} sao (câu bỏ qua tính 0).` + ' Sao cho biết máy nghe được câu trả lời đầy đủ đến đâu, không phải điểm phát âm.'),
         h('div', { class: 'row center' }, h('button', { class: 'btn btn-soft', onclick: () => renderRoleplay(r.id) }, 'Chơi lại'),
-          h('a', { class: 'btn btn-main', href: '#/roleplays' }, 'Tình huống khác'))));
+          h('a', { class: 'btn btn-soft', href: '#/roleplays' }, 'Tình huống khác'))), nextCard());
       return;
     }
     const t = r.turns[k];
@@ -862,7 +906,7 @@ function render() {
     case 'vocab': return renderVocab(Number(arg) || 0);
     case 'patterns': return renderPatterns(Number(arg) || 0);
     case 'challenge': return renderChallenge();
-    case 'challenge2': return Challenge2.render({ root, shell, unitNo: U(), level: level(), roleplays: items('roleplays') });
+    case 'challenge2': return Challenge2.render({ root, shell, unitNo: U(), level: level(), roleplays: items('roleplays'), next: () => nextCard() });
     case 'dialogues': return arg ? renderDialogue(decodeURIComponent(arg)) : renderList('dialogues', 'Hội thoại', 'dialogues', (x) => x.title_vi);
     case 'roleplays': return arg ? renderRoleplay(decodeURIComponent(arg)) : renderList('roleplays', 'Đóng vai', 'roleplays', (x) => x.situation_vi);
     case 'grade': return renderMap(Number(arg));

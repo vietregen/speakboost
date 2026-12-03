@@ -114,6 +114,8 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 - Một phần "xong" khi **≥ 90% số bài đạt ⭐⭐** (làm tròn xuống, tối thiểu 1), luyện **ở đúng mức đó**. Nếu lớp đặt ngưỡng sao khác thì dùng ngưỡng của lớp.
 - Chế độ xem trước của giáo viên không khóa gì.
 
+**Bước tiếp theo** (03/12/2026, `nextStep` / `nextCard` / `hubNext` trong app.js; `firstUndone` trong grading.js): phụ huynh phản ánh học sinh không biết làm gì tiếp, nhất là xong Chương 2 của SpeakUp không biết sang SpeakBoost. Nút "👉 Bước tiếp theo" tính lại lúc hiện / lúc bấm: phần đầu tiên (theo thứ tự `PARTS`) của mức đang học chưa xong → mở thẳng bài đầu tiên còn chưa đạt; xong cả mức → "Sang SpeakBoost / SpeakSmart" (đổi mức rồi về trang bài học); xong cả 3 mức → về trang 3 cấp độ. Có ở: trang bài học (dải dưới tên cấp độ), bài cuối của Từ vựng / Mẫu câu (thay nút "Xong ✓"), cuối mỗi Hội thoại / Đóng vai, cuối Thử thách Chương 1 và Chương 2, trang báo phần đang khóa.
+
 **Thử thách** (một lượt chơi = một ván):
 - Chương 1: 10 từ (nhìn hình/emoji, nói từ). Hai từ cùng hình **và** cùng nghĩa trong một Unit (VD chemist's / pharmacy) thì nói từ nào cũng được tính đúng (01/12/2026, `synonymsOf` trong challenge.js); phần luyện Từ vựng vẫn cần đúng từ đang học. Chương 2: 8 câu hỏi lấy từ phần Đóng vai đã duyệt, học sinh trả lời tự do (xem dưới). Câu được tính khi đạt từ 2 sao **và đúng ý** câu hỏi; lạc đề thì nói lại.
 - Mỗi từ/câu 2 lần nói; đúng lần 1 = 3 điểm, lần 2 = 2 điểm, dùng gợi ý = 1 điểm.

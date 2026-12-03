@@ -134,5 +134,10 @@ export function gate(unit, attempts, pass = 2) {
     const p = (REQUIRES[part] || []).find((x) => !status(L, x).complete);
     return p ? { level: L, part: p } : null;
   };
-  return { status, levelDone, levelUnlocked, partUnlocked, blocker, levels, pass };
+  // Bài đầu tiên của phần chưa đạt ngưỡng sao (để nút "Bước tiếp theo" mở đúng bài còn thiếu).
+  const firstUndone = (L, part) => {
+    const t = tasksFor(unit, { levels: [L], challenge: true }).find((x) => x.section === part && (best.get(x.key) || 0) < pass);
+    return t ? t.item : null;
+  };
+  return { status, levelDone, levelUnlocked, partUnlocked, blocker, firstUndone, levels, pass };
 }

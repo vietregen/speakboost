@@ -184,6 +184,7 @@ export function render(ctx) {
             ? `✓ ${good}/${results.length} câu đạt từ ⭐⭐ — bạn đã vượt chương này!`
             : `${good}/${results.length} câu đạt từ ⭐⭐. Cần ${need} câu để vượt chương này, bạn chơi lại nhé!`),
           h('p', { class: 'note' }, 'Kết quả cho biết máy nghe được bao nhiêu câu trả lời rõ ý. Đây chưa phải điểm phát âm.')),
+        ctx.next ? ctx.next() : null,
         missed.length ? h('div', { class: 'card' }, h('h2', {}, 'Câu cần luyện thêm'),
           h('div', { class: 'list' }, ...missed.map((r) => h('div', { class: 'list-item' },
             h('span', {}, h('b', {}, r.item.q), r.item.hint ? ` → ${r.item.hint}` : ''),

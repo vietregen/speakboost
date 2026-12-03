@@ -255,6 +255,7 @@ export function render(ctx) {
             ? `✓ ${good}/${results.length} từ đạt từ ⭐⭐ — bạn đã vượt chương này!`
             : `${good}/${results.length} từ đạt từ ⭐⭐. Cần ${need} từ để vượt chương này, bạn chơi lại nhé!`),
           h('p', { class: 'note' }, 'Kết quả cho biết máy nhận ra đúng bao nhiêu từ bạn nói. Đây chưa phải điểm phát âm.')),
+        ctx.next ? ctx.next() : null,
         correct.length ? h('div', { class: 'card' }, h('h2', {}, 'Từ bạn nói đúng'),
           h('div', { class: 'chips' }, ...correct.map((r) => h('span', { class: 'chip ok' }, thumb(r.v), r.v.word)))) : null,
         missed.length ? h('div', { class: 'card' }, h('h2', {}, 'Từ cần luyện thêm'),
