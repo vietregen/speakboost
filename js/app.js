@@ -210,7 +210,8 @@ function syncBar() {
   if (s.state !== 'error') return null;
   const btn = h('button', { class: 'sync-retry', type: 'button', onclick: () => { btn.disabled = true; btn.textContent = 'Đang tải…'; Cloud.pull(); } }, '🔄 Thử lại');
   return h('div', { class: 'sync-bar err', role: 'alert' },
-    h('span', {}, '⚠️ Chưa tải được tiến độ từ máy chủ, nên trang có thể hiện thiếu bài đã làm. Kết quả của bạn vẫn còn trên máy chủ, đừng làm lại từ đầu.'), btn);
+    h('span', {}, '⚠️ Chưa tải được tiến độ từ máy chủ, nên trang có thể hiện thiếu bài đã làm. Kết quả của bạn vẫn còn trên máy chủ, đừng làm lại từ đầu.'), btn,
+    s.error ? h('small', { class: 'sync-err' }, `Mã lỗi: ${s.error}`) : null);
 }
 function syncLine() {
   const s = Cloud.syncStatus();

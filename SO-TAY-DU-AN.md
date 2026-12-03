@@ -52,7 +52,7 @@ js/
   freetalk.js         Chấm câu trả lời TỰ DO (Đóng vai + Thử thách Chương 2): nhận xét theo từng câu, chạy trên máy
   progress.js         Tiến độ trên máy (localStorage), tách theo học sinh; giữ đủ 1000 lượt gần nhất, lượt cũ hơn gọn lại (mỗi mục/mức/số sao giữ lượt sớm nhất) để không mất bài đã đạt
   notice.js           Đọc thông báo bảo trì (bảng site_notice) khi mở trang và mỗi phút; khóa làm bài khi Super Admin bật
-  cloud.js            Học sinh ↔ Supabase: đăng nhập ẩn danh + student_join, gửi lượt luyện (có hàng chờ); tải tiến độ từ máy chủ theo trang 1000 dòng, thử lại 3 lần, trang chờ tải xong mới hiện, tình trạng tải hiện ở đầu trang (khi đang tải / lỗi) và trong menu tài khoản ("đã tải N lượt"); chưa tải xong thì không hạ mức (03/12/2026)
+  cloud.js            Học sinh ↔ Supabase: đăng nhập ẩn danh + student_join, gửi lượt luyện (có hàng chờ); tải tiến độ từ máy chủ theo trang 1000 dòng, thử lại 3 lần, trang chờ tải xong mới hiện, tình trạng tải hiện ở đầu trang (khi đang tải / lỗi) và trong menu tài khoản ("đã tải N lượt"); chưa tải xong thì không hạ mức (03/12/2026); lọc thẳng theo lớp + mã học sinh (trước đây không lọc, máy chủ xét quyền trên cả bảng nên quá thời gian); lỗi hiện kèm mã lỗi. supabase/07-attempts-speed.sql (tùy chọn) tăng tốc quy tắc đọc
   grading.js          Nhiệm vụ, hoàn thành, điểm gợi ý, luật khóa/mở (dùng chung học sinh + Dashboard)
   challenge.js        Thử thách Chương 1 · Từ vựng (nhìn hình nói từ)
   challenge2.js       Thử thách Chương 2 · Hội thoại nhanh (nghe câu hỏi, trả lời)

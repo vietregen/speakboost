@@ -258,3 +258,4 @@ body.magic a.nv-next-btn, body.magic a.btn-next { color: #2b1257; }
 .sync-retry { min-height: 40px; padding: 6px 16px; border-radius: 99px; border: 0; font: inherit; font-weight: 800; cursor: pointer; color: #2b1257;
   background: linear-gradient(180deg, #ffe08a, #f2b84b); box-shadow: 0 3px 0 #8a5a1e; }
 .mh-sync { font-size: 13px; opacity: .9; }
+.sync-err { flex-basis: 100%; font-weight: 400; font-size: 12px; opacity: .85; word-break: break-word; }

@@ -53,6 +53,7 @@ export async function restore() {
 
 async function activate(info) {
   me = info;
+  myId = null;
   P.useStudent(`${info.class_id}.${info.roster_no}`);   // sổ tiến độ riêng của học sinh này trên máy
   flush();
   pull();
@@ -91,6 +92,7 @@ export async function join(code, rosterNo, pin) {
 export async function signOut() {
   await flush();
   me = null;
+  myId = null;
   sync = { state: 'idle', n: 0, at: null, error: '' };
   P.useStudent(null);
   try {
@@ -142,16 +144,31 @@ export const syncStatus = () => sync;
 function setSync(s) { sync = { ...sync, ...s }; window.dispatchEvent(new Event('sb-sync')); }
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
+// Mã học sinh (để lọc đúng dòng của mình). Học sinh được đọc dòng của chính mình trong bảng students.
+let myId = null;
+async function studentId(c) {
+  if (myId) return myId;
+  const { data } = await c.from('students').select('id').eq('class_id', me.class_id).eq('roster_no', me.roster_no).maybeSingle();
+  myId = data ? data.id : null;
+  return myId;
+}
+
 async function fetchAll() {
   // Máy chủ trả tối đa 1000 dòng mỗi lần: tải từng trang cho đến hết.
+  // 03/12/2026: LỌC THẲNG theo lớp + học sinh. Trước đây không lọc, máy chủ phải xét quyền đọc trên TOÀN BỘ bảng lượt luyện
+  // của mọi lớp; bảng lớn dần nên truy vấn quá thời gian cho phép và học sinh không tải được tiến độ.
   const c = await sb();
+  const sid = await studentId(c);
   const data = [];
   const PAGE = 1000;
   while (data.length < 50000) {
-    const { data: rows, error } = await withTimeout(c.from('attempts')
+    let q = c.from('attempts')
       .select('id, unit, activity, item_id, level, source, stars, detail, created_at')
+      .eq('class_id', me.class_id);
+    if (sid) q = q.eq('student_id', sid);
+    const { data: rows, error } = await withTimeout(q
       .order('created_at', { ascending: true }).order('id', { ascending: true }).range(data.length, data.length + PAGE - 1), 20000, 'timeout');
-    if (error) throw new Error(error.message || 'server');
+    if (error) throw new Error([error.code, error.message].filter(Boolean).join(' ') || 'server');
     if (!rows) throw new Error('no data');
     data.push(...rows);
     if (rows.length < PAGE) break;
