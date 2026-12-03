@@ -228,3 +228,13 @@ body.magic[data-theme="g8"] .nv-top .mh-logo-text { text-shadow: 0 2px 6px rgba(
 .sb-paused { margin-top: 24px; max-width: 520px; }
 .sb-paused h1 { margin: 4px 0 8px; color: #ffe9a6; }
 .sb-paused-msg { font-size: 19px; font-weight: 700; }
+/* Lớp 8: tiêu đề vào giữa dải; biểu tượng hoạt động đặt trên khung, chữ nằm phần trống bên dưới;
+   chữ "Thử thách hôm nay" gom vào phần giấy trống ở giữa, không nằm trên lá, pha lê, sóng nước. */
+.theme-g8 .nv-banner { padding: 2.6% 17% 0; }
+.theme-g8 .nv-act { aspect-ratio: 420 / 560; background: var(--card) center bottom / 100% 77% no-repeat; padding: 0 12% 13%; }
+.theme-g8 .nv-act-icon { top: 0; height: 42%; width: 86%; }
+.theme-g8 .nv-act-lock, .theme-g8 .nv-act-check { top: 27%; }
+.theme-g8 .nv-quest-scroll { aspect-ratio: 900 / 360; grid-template-columns: 22% 1fr; padding: 0 19% 0 1%; }
+.theme-g8 .nv-quest-chest { width: 100%; transform: translateX(-6%) scale(1.2); }
+.theme-g8 .nv-quest-text { text-align: center; padding: 0; align-self: stretch; display: flex; flex-direction: column; justify-content: center; margin: 9% 0 13%; }
+.theme-g8 .nv-quest-text h2 { font-size: clamp(17px, 4.4vw, 26px); }

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" stroke="#1d1a16" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<path d="M24 456h464" stroke="#4d8a2c" stroke-width="16"/>
+<!-- sạp trái: mái sọc đỏ, người bán đội nón lá -->
+<path d="M56 196v252M236 196v252" fill="none" stroke-width="10"/>
+<circle cx="146" cy="262" r="26" fill="#f2c79a"/>
+<path d="M98 262L146 206L194 262Z" fill="#e8cf7a"/>
+<path d="M120 288h52l14 64H106z" fill="#3e7cc2"/>
+<path d="M40 196h212l-10-66H50z" fill="#fff"/>
+<path d="M50 130l-10 66h35l6-66zM111 130l-4 66h35l1-66zM171 130l3 66h35l-4-66z" fill="#e04b3c" stroke-width="5"/>
+<path d="M40 196q19 22 38 0q19 22 38 0q19 22 38 0q19 22 38 0q19 22 38 0q15 18 22 0" fill="#e04b3c"/>
+<path d="M48 330h196v34H48z" fill="#b5793a"/>
+<path d="M60 364h172v84H60z" fill="#d79a52"/>
+<path d="M60 392h172M60 420h172" fill="none" stroke-width="5"/>
+<g fill="#f59a23"><circle cx="78" cy="316" r="17"/><circle cx="110" cy="312" r="17"/><circle cx="94" cy="294" r="15"/></g>
+<g fill="#e0342c"><circle cx="152" cy="316" r="16"/><circle cx="182" cy="314" r="16"/><circle cx="168" cy="296" r="14"/></g>
+<path d="M200 330q8-44 36-40q-4 30-36 40z" fill="#5cb85c"/><path d="M212 330q0-30 22-36" fill="none" stroke-width="5"/>
+<!-- sạp phải: mái sọc xanh, chuối và dưa hấu -->
+<path d="M282 220v228M462 220v228" fill="none" stroke-width="10"/>
+<path d="M266 220h212l-10-62H276z" fill="#fff"/>
+<path d="M276 158l-10 62h35l6-62zM337 158l-4 62h35l1-62zM397 158l3 62h35l-4-62z" fill="#2f9e6e" stroke-width="5"/>
+<path d="M266 220q19 22 38 0q19 22 38 0q19 22 38 0q19 22 38 0q19 22 38 0q15 18 22 0" fill="#2f9e6e"/>
+<path d="M274 340h196v34H274z" fill="#b5793a"/>
+<path d="M286 374h172v74H286z" fill="#d79a52"/>
+<path d="M286 402h172M286 428h172" fill="none" stroke-width="5"/>
+<path d="M290 336a40 40 0 0 1 80 0z" fill="#3f9a3a"/><path d="M302 336a28 28 0 0 1 56 0z" fill="#e8463c" stroke-width="5"/>
+<g fill="#1d1a16" stroke="none"><circle cx="320" cy="326" r="3"/><circle cx="338" cy="322" r="3"/><circle cx="330" cy="332" r="3"/></g>
+<path d="M386 334q10-46 62-40q-14 8-20 20q-20 0-42 20z" fill="#f7d33c"/>
+<path d="M394 340q16-36 60-30q-14 10-18 18q-22 0-42 12z" fill="#f7d33c"/>
+<path d="M444 292l10-10" stroke-width="8"/>
+</svg>
