@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <!-- Thung lũng Ánh sáng (Lớp 8): mặt trời mọc giữa hai sườn đồi, dòng sông, ruộng bậc thang. -->
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c9"/><stop offset=".45" stop-color="#f2c25a"/><stop offset="1" stop-color="#9c6a1e"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3fb6d8"/><stop offset=".55" stop-color="#9fe2ee"/><stop offset=".8" stop-color="#ffeeb0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fffbe6" stop-opacity=".95"/><stop offset=".5" stop-color="#fff2b0" stop-opacity=".45"/><stop offset="1" stop-color="#fff2b0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffbe6"/><stop offset="1" stop-color="#8fe3f5"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="160" cy="160" r="128"/></clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="150" fill="url(#ring)"/>
+  <circle cx="160" cy="160" r="140" fill="#00627a"/>
+  <circle cx="160" cy="160" r="134" fill="none" stroke="#f2c25a" stroke-width="3"/>
+  <g clip-path="url(#c)">
+    <rect x="30" y="30" width="260" height="260" fill="url(#sky)"/>
+    <!-- tia nắng -->
+    <g fill="#fffbe6" opacity=".45">
+      <path d="M160 190 L120 30 L142 30Z"/><path d="M160 190 L178 30 L200 30Z"/><path d="M160 190 L60 40 L82 34Z"/>
+      <path d="M160 190 L238 34 L260 40Z"/><path d="M160 190 L30 92 L30 112Z"/><path d="M160 190 L290 92 L290 112Z"/>
+    </g>
+    <circle cx="160" cy="190" r="70" fill="url(#glow)"/>
+    <circle cx="160" cy="190" r="30" fill="#fff6c4"/>
+    <!-- chim -->
+    <g fill="none" stroke="#1c6b78" stroke-width="2.4" stroke-linecap="round">
+      <path d="M92 92 q7 -7 14 0 q7 -7 14 0"/><path d="M196 74 q5 -5 10 0 q5 -5 10 0"/>
+    </g>
+    <!-- đồi xa -->
+    <path d="M30 196 Q70 140 118 170 Q140 182 152 204 L30 230Z" fill="#4fb8a2"/>
+    <path d="M290 192 Q252 136 204 168 Q180 182 168 204 L290 230Z" fill="#45aa96"/>
+    <!-- đồi gần + ruộng bậc thang -->
+    <path d="M30 214 Q78 172 128 200 Q148 212 156 232 L156 290 H30Z" fill="#2f9580"/>
+    <path d="M290 210 Q242 170 192 198 Q172 210 164 232 L164 290 H290Z" fill="#2a8774"/>
+    <g fill="none" stroke="#7fd6a6" stroke-width="2.2" opacity=".8">
+      <path d="M40 228 Q84 196 132 214"/><path d="M38 246 Q86 216 140 232"/><path d="M36 264 Q90 236 146 252"/>
+      <path d="M282 224 Q236 194 188 212"/><path d="M284 242 Q234 214 180 230"/><path d="M286 260 Q230 234 174 250"/>
+    </g>
+    <!-- sông -->
+    <path d="M154 212 Q170 228 150 248 Q128 268 158 290 H196 Q166 268 182 248 Q198 228 166 212Z" fill="url(#river)"/>
+    <!-- cây -->
+    <g fill="#1d6e5e">
+      <circle cx="66" cy="222" r="9"/><circle cx="80" cy="216" r="7"/><circle cx="246" cy="220" r="9"/><circle cx="232" cy="214" r="6"/>
+    </g>
+    <!-- đốm sáng -->
+    <g fill="#fffbe6">
+      <circle cx="110" cy="140" r="2.4"/><circle cx="214" cy="134" r="2"/><circle cx="96" cy="190" r="1.8"/><circle cx="226" cy="186" r="2.2"/><circle cx="160" cy="120" r="1.6"/>
+    </g>
+  </g>
+  <g fill="#fff3c9">
+    <path d="M160 2 L165 12 L160 22 L155 12Z"/><path d="M160 298 L165 308 L160 318 L155 308Z"/>
+    <path d="M2 160 L12 155 L22 160 L12 165Z"/><path d="M298 160 L308 155 L318 160 L308 165Z"/>
+  </g>
+</svg>

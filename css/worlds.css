@@ -54,7 +54,7 @@ body.magic[data-theme="g8"] .nv-ambient i { background: #fff; }
 .nv-peek { font-size: clamp(30px, 7vw, 44px); display: flex; align-items: center; justify-content: center; gap: 14px; width: 100%; }
 .nv-peek::before, .nv-peek::after { content: ''; height: 2px; width: min(20vw, 130px); background: linear-gradient(90deg, transparent, var(--w-border)); }
 .nv-peek::after { transform: scaleX(-1); }
-.nv-alo { font-size: clamp(34px, 8vw, 52px); margin: 10px 0 4px; }
+.nv-alo { font-size: clamp(34px, 8vw, 52px); margin: 2px 0 0; }
 
 /* Dải tiêu đề: ảnh khung + chữ */
 .nv-banner { width: min(100%, 560px); aspect-ratio: 568 / 216; background: var(--img) center / 100% 100% no-repeat; display: grid; place-items: center;
@@ -77,14 +77,20 @@ body.magic[data-theme="g8"] .nv-ambient i { background: #fff; }
 .nv-hero { display: flex; justify-content: center; text-align: center; width: 100%; }
 .nv-hero .mh-spellbox { align-items: center; min-height: 140px; }
 .nv-hero .mh-verse, .nv-hero .mh-spellbox .mh-tagline { margin-left: 0; text-align: center; }
-.nv-books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; width: min(100%, 540px); margin: 0 auto 6px; }
-.nv-book { position: relative; display: block; border-radius: 22px; transition: transform .18s ease, filter .18s ease; -webkit-tap-highlight-color: transparent; }
-.nv-book img { width: 100%; height: auto; display: block; margin: -6% 0; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .45)); }
+.nv-books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; width: min(100%, 440px); margin: 4px auto 10px; }
+.nv-book { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; border-radius: 22px; text-decoration: none; color: var(--w-ink);
+  transition: transform .18s ease, filter .18s ease; -webkit-tap-highlight-color: transparent; }
+.nv-book img { width: 82%; height: auto; display: block; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .45)); }
+.nv-land-name { display: flex; flex-direction: column; align-items: center; line-height: 1.15; text-align: center; padding: 4px 12px; border-radius: 12px;
+  background: rgba(20, 10, 50, .62); }
+.nv-land-name b { font-family: "Playfair Display", Georgia, serif; font-style: italic; font-size: clamp(17px, 4.6vw, 22px); color: var(--w-name); }
+.nv-land-name span { font-size: clamp(13px, 3.4vw, 15px); font-weight: 700; }
 .nv-book:not(.soon):hover, .nv-book:not(.soon):focus-visible { transform: translateY(-4px) scale(1.03); filter: drop-shadow(0 0 18px var(--w-glow)); }
 .nv-book:not(.soon):active { transform: scale(.97); }
 .nv-book:focus-visible { outline: 3px solid var(--w-accent); outline-offset: -6px; }
 .nv-book.soon img { filter: grayscale(.5) brightness(.7) drop-shadow(0 8px 14px rgba(0, 0, 0, .45)); }
-.nv-soon { position: absolute; left: 50%; bottom: 14%; transform: translateX(-50%); padding: 4px 14px; border-radius: 99px; font-weight: 800; font-size: 15px;
+.nv-book.soon .nv-land-name { opacity: .8; }
+.nv-soon { position: absolute; left: 50%; top: 34%; transform: translateX(-50%); padding: 4px 14px; border-radius: 99px; font-weight: 800; font-size: 15px;
   color: #3b2208; background: linear-gradient(180deg, #ffe9a6, #e0a83f); box-shadow: 0 2px 8px rgba(0, 0, 0, .4); white-space: nowrap; }
 .nv-assigned { display: block; margin: 4px auto 8px; padding: 10px 18px; border-radius: 99px; border: 2px solid var(--w-accent); background: var(--w-panel);
   color: #fff; font: inherit; font-size: 17px; cursor: pointer; min-height: 44px; }

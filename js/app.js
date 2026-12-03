@@ -260,22 +260,24 @@ function assignedShortcut() {
 function renderHomeGrades() {
   const books = [6, 7, 8, 9].map((gr) => {
     const cfg = GR.GRADES[gr];
-    const img = h('img', { src: cfg.book, alt: `Grade ${gr}`, width: 320, height: 320, decoding: 'async' });
-    if (cfg.soon) return h('div', { class: 'nv-book soon', 'aria-label': `Grade ${gr} · sắp có` }, img, h('span', { class: 'nv-soon' }, 'Sắp có'));
-    return h('a', { class: `nv-book g${gr}`, href: `#/grade/${gr}`, 'aria-label': `Grade ${gr}: ${cfg.world}` }, img);
+    // Mỗi khối một vùng đất: biểu tượng tròn (SVG) + tên khối và tên vùng đất bằng chữ HTML.
+    const img = h('img', { src: cfg.book, alt: '', width: 320, height: 320, decoding: 'async' });
+    const name = h('span', { class: 'nv-land-name' }, h('b', {}, `Grade ${gr}`), h('span', {}, cfg.world));
+    if (cfg.soon) return h('div', { class: 'nv-book soon', 'aria-label': `Grade ${gr}: ${cfg.world} · sắp có` }, img, h('span', { class: 'nv-soon' }, 'Sắp có'), name);
+    return h('a', { class: `nv-book g${gr}`, href: `#/grade/${gr}`, 'aria-label': `Grade ${gr}: ${cfg.world}` }, img, name);
   });
   root.replaceChildren(page('g6', GR.GRADES[6].bg.home,
     previewBanner(),
     navTop(null),
     h('section', { class: 'nv-hero' }, spellBox()),
-    h('h2', { class: 'nv-script nv-peek' }, 'Peekaboo!'),
-    h('nav', { class: 'nv-books', 'aria-label': 'Chọn khối lớp' }, ...books),
-    assignedShortcut(),
-    isGuestUser() ? h('p', { class: 'nv-note' }, 'Bạn đang học thử: chỉ mở được Lớp 6 · Unit 1 và không lưu kết quả. Đăng nhập lớp để học các Unit khác.') : null,
+    // Ô ngày/sao và tiêu đề "Alohomora!" nằm trên các khối: cuối ảnh nền có quyển sách mở, chữ đặt ở đó sẽ bị đè.
     h('div', { class: 'mh-pills nv-pills' },
       h('span', { class: 'mh-pill' }, '🔥 ', h('b', {}, P.daysPractised()), ' ngày'),
       h('span', { class: 'mh-pill' }, '⭐ ', h('b', {}, P.totalStars()))),
-    h('p', { class: 'nv-script nv-alo' }, 'Alohomora!'),
+    h('h2', { class: 'nv-script nv-peek' }, 'Alohomora!'),
+    h('nav', { class: 'nv-books', 'aria-label': 'Chọn khối lớp' }, ...books),
+    assignedShortcut(),
+    isGuestUser() ? h('p', { class: 'nv-note' }, 'Bạn đang học thử: chỉ mở được Lớp 6 · Unit 1 và không lưu kết quả. Đăng nhập lớp để học các Unit khác.') : null,
     footLinks()));
 }
 

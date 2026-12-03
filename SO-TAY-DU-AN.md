@@ -70,7 +70,7 @@ data/units/unit-NN.json      Nội dung từng bài
 data/audio/unit-NN.json      Bảng tra câu → tệp âm thanh
 assets/                      Ảnh từ vựng (*.webp)
 assets/theme/                Hình giao diện phép thuật (PNG nền trong suốt + castle.jpg)
-assets/grades/home/          Sách Grade 6–9 cho trang chủ
+assets/grades/home/          Biểu tượng vùng đất cho trang chủ (land-6.svg Xứ sở phù thủy, land-8.svg Thung lũng Ánh sáng, land-lala.svg LalaLand cho khối chưa có); grade-N.png cũ không còn dùng
 assets/grades/g6, g8/        Hình theo khối (WebP, nền trong suốt thật): unit-01…12, coming-soon, level-1…3, act-*, chest, lantern, card, card-2, banner, scroll, button, bg-*-p/l (ảnh nền dọc/ngang)
 assets/audio/uNN/            Tệp âm thanh mẫu (.wav)
 supabase/01…05-*.sql         Cấu trúc cơ sở dữ liệu (đã chạy hết trên Supabase)

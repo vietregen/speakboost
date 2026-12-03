@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <!-- Xứ sở phù thủy (Lớp 6): lâu đài dưới trăng, trời đêm tím. -->
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c9"/><stop offset=".45" stop-color="#f2c25a"/><stop offset="1" stop-color="#9c6a1e"/>
+    </linearGradient>
+    <radialGradient id="sky" cx=".65" cy=".3" r=".9">
+      <stop offset="0" stop-color="#7a4bd0"/><stop offset=".55" stop-color="#4a2596"/><stop offset="1" stop-color="#22104f"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff1c2" stop-opacity=".7"/><stop offset="1" stop-color="#fff1c2" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><circle cx="160" cy="160" r="128"/></clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="150" fill="url(#ring)"/>
+  <circle cx="160" cy="160" r="140" fill="#3a1d78"/>
+  <circle cx="160" cy="160" r="134" fill="none" stroke="#f2c25a" stroke-width="3"/>
+  <g clip-path="url(#c)">
+    <rect x="30" y="30" width="260" height="260" fill="url(#sky)"/>
+    <g fill="#fff6d8">
+      <circle cx="70" cy="90" r="2"/><circle cx="105" cy="62" r="1.6"/><circle cx="140" cy="80" r="2.2"/><circle cx="92" cy="128" r="1.4"/>
+      <circle cx="250" cy="150" r="1.6"/><circle cx="178" cy="58" r="1.4"/><circle cx="60" cy="160" r="1.6"/><circle cx="262" cy="110" r="1.4"/>
+    </g>
+    <circle cx="218" cy="96" r="52" fill="url(#glow)"/>
+    <circle cx="218" cy="96" r="27" fill="#fff1c2"/>
+    <circle cx="208" cy="90" r="5" fill="#f3dfa0" opacity=".7"/><circle cx="226" cy="106" r="4" fill="#f3dfa0" opacity=".7"/>
+    <path d="M30 215 L82 168 L118 196 L168 150 L222 200 L262 176 L290 196 V290 H30Z" fill="#3b2380"/>
+    <!-- lâu đài -->
+    <g fill="#1d0e45">
+      <rect x="114" y="168" width="92" height="62"/>
+      <rect x="104" y="146" width="22" height="84"/><path d="M100 148 L115 112 L130 148Z"/>
+      <rect x="194" y="146" width="22" height="84"/><path d="M190 148 L205 112 L220 148Z"/>
+      <rect x="146" y="126" width="28" height="104"/><path d="M141 128 L160 78 L179 128Z"/>
+      <path d="M114 168 h8 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h8 v8 h8 v-8 h4 v8"/>
+    </g>
+    <path d="M160 78 V62" stroke="#f2c25a" stroke-width="2.5"/><path d="M161 62 L178 67 L161 72Z" fill="#f2c25a"/>
+    <g fill="#ffd76a">
+      <rect x="111" y="160" width="8" height="12" rx="4"/><rect x="201" y="160" width="8" height="12" rx="4"/>
+      <rect x="155" y="140" width="10" height="15" rx="5"/><rect x="134" y="186" width="9" height="13" rx="4.5"/><rect x="177" y="186" width="9" height="13" rx="4.5"/>
+      <path d="M150 230 V212 a10 10 0 0 1 20 0 V230Z"/>
+    </g>
+    <path d="M30 248 Q100 214 160 226 Q226 238 290 222 V290 H30Z" fill="#2a1460"/>
+    <path d="M30 266 Q110 246 170 258 Q236 270 290 252 V290 H30Z" fill="#170a38"/>
+    <g fill="#ffd76a">
+      <circle cx="72" cy="236" r="2.4"/><circle cx="246" cy="244" r="2"/><circle cx="96" cy="252" r="1.8"/><circle cx="226" cy="262" r="2.2"/>
+    </g>
+  </g>
+  <g fill="#fff3c9">
+    <path d="M160 2 L165 12 L160 22 L155 12Z"/><path d="M160 298 L165 308 L160 318 L155 308Z"/>
+    <path d="M2 160 L12 155 L22 160 L12 165Z"/><path d="M298 160 L308 155 L318 160 L308 165Z"/>
+  </g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" width="320" height="320">
+  <!-- LalaLand (khối chưa có học liệu): đảo bay, cầu vồng, khinh khí cầu, mây. -->
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff3c9"/><stop offset=".45" stop-color="#f2c25a"/><stop offset="1" stop-color="#9c6a1e"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9a6ff"/><stop offset=".6" stop-color="#f5b8e0"/><stop offset="1" stop-color="#ffd9c2"/>
+    </linearGradient>
+    <linearGradient id="rock" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a77fd6"/><stop offset="1" stop-color="#6a4aa8"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="160" cy="160" r="128"/></clipPath>
+  </defs>
+  <circle cx="160" cy="160" r="150" fill="url(#ring)"/>
+  <circle cx="160" cy="160" r="140" fill="#7a4fa8"/>
+  <circle cx="160" cy="160" r="134" fill="none" stroke="#f2c25a" stroke-width="3"/>
+  <g clip-path="url(#c)">
+    <rect x="30" y="30" width="260" height="260" fill="url(#sky)"/>
+    <!-- cầu vồng -->
+    <g fill="none" stroke-width="9" opacity=".75">
+      <path d="M50 210 A110 110 0 0 1 270 210" stroke="#ff9db8"/>
+      <path d="M59 210 A101 101 0 0 1 261 210" stroke="#ffd27a"/>
+      <path d="M68 210 A92 92 0 0 1 252 210" stroke="#a6ecb0"/>
+      <path d="M77 210 A83 83 0 0 1 243 210" stroke="#9fd4ff"/>
+    </g>
+    <!-- đảo bay -->
+    <path d="M104 182 Q160 170 216 182 L184 222 Q160 250 136 222Z" fill="url(#rock)"/>
+    <ellipse cx="160" cy="182" rx="58" ry="12" fill="#86dca2"/>
+    <path d="M150 182 V160 L160 150 L170 160 V182Z" fill="#fff3f8"/><path d="M146 162 L160 146 L174 162Z" fill="#ff7fa8"/>
+    <rect x="156" y="168" width="8" height="14" rx="4" fill="#a77fd6"/>
+    <circle cx="124" cy="174" r="9" fill="#5fc488"/><circle cx="198" cy="174" r="8" fill="#5fc488"/>
+    <!-- khinh khí cầu -->
+    <g transform="translate(232 92)">
+      <path d="M0 -26 C20 -26 26 -6 14 10 L6 20 H-6 L-14 10 C-26 -6 -20 -26 0 -26Z" fill="#ff8fb3"/>
+      <path d="M0 -26 C8 -26 10 -6 5 10 L3 20 H-3 L-5 10 C-10 -6 -8 -26 0 -26Z" fill="#fff3c9"/>
+      <path d="M-6 20 L-5 28 M6 20 L5 28" stroke="#7a4fa8" stroke-width="1.6"/>
+      <rect x="-6" y="28" width="12" height="9" rx="2" fill="#b07a3a"/>
+    </g>
+    <!-- mây -->
+    <g fill="#fff">
+      <circle cx="60" cy="250" r="22"/><circle cx="88" cy="258" r="20"/><circle cx="40" cy="266" r="18"/><circle cx="118" cy="270" r="18"/>
+      <circle cx="262" cy="248" r="22"/><circle cx="234" cy="260" r="18"/><circle cx="284" cy="266" r="18"/><circle cx="206" cy="272" r="16"/>
+      <circle cx="150" cy="284" r="20"/><circle cx="176" cy="280" r="16"/>
+      <circle cx="80" cy="96" r="11"/><circle cx="96" cy="92" r="13"/><circle cx="112" cy="98" r="10"/>
+    </g>
+    <g fill="#fff">
+      <path d="M126 60 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3Z"/><path d="M196 128 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/>
+    </g>
+  </g>
+  <g fill="#fff3c9">
+    <path d="M160 2 L165 12 L160 22 L155 12Z"/><path d="M160 298 L165 308 L160 318 L155 308Z"/>
+    <path d="M2 160 L12 155 L22 160 L12 165Z"/><path d="M298 160 L308 155 L318 160 L308 165Z"/>
+  </g>
+</svg>

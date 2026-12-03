@@ -40,7 +40,7 @@ function kit(dir, { acts = ['vocabulary', 'patterns', 'dialogues', 'roleplays'],
 
 export const GRADES = {
   6: {
-    grade: 6, theme: 'g6', world: 'Thế giới phù thủy', book: 'assets/grades/home/grade-6.png',
+    grade: 6, theme: 'g6', world: 'Xứ sở phù thủy', book: 'assets/grades/home/land-6.svg',
     units: topics(['My New School', 'My House', 'My Friends', 'My Neighbourhood', 'Natural Wonders of Viet Nam', 'Our Tet Holiday',
       'Television', 'Sports and Games', 'Cities of the World', 'Our Houses in the Future', 'Our Greener World', 'Robots']),
     ...kit('assets/grades/g6', {
@@ -52,9 +52,9 @@ export const GRADES = {
       },
     }),
   },
-  7: { grade: 7, theme: 'g6', book: 'assets/grades/home/grade-7.png', soon: true },
+  7: { grade: 7, theme: 'g6', world: 'LalaLand', book: 'assets/grades/home/land-lala.svg', soon: true },
   8: {
-    grade: 8, theme: 'g8', world: 'Thung lũng ánh sáng', book: 'assets/grades/home/grade-8.png',
+    grade: 8, theme: 'g8', world: 'Thung lũng Ánh sáng', book: 'assets/grades/home/land-8.svg',
     units: topics(['Leisure Time', 'Life in the Countryside', 'Teenagers', 'Ethnic Groups of Viet Nam', 'Our Customs and Traditions', 'Lifestyles',
       'Environmental Protection', 'Shopping', 'Natural Disasters', 'Communication in the Future', 'Science and Technology', 'Life on Other Planets']),
     // Bộ Lớp 8 chưa có biểu tượng "Đóng vai": tạm dùng mặt nạ của Lớp 6.
@@ -67,5 +67,5 @@ export const GRADES = {
       },
     }),
   },
-  9: { grade: 9, theme: 'g6', book: 'assets/grades/home/grade-9.png', soon: true },
+  9: { grade: 9, theme: 'g6', world: 'LalaLand', book: 'assets/grades/home/land-lala.svg', soon: true },
 };
