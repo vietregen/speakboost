@@ -16,6 +16,8 @@ const SPELLING = [
   [/\bcenter(s?)\b/g, 'centre$1'], [/\btheater(s?)\b/g, 'theatre$1'], [/\bneighbor/g, 'neighbour'], [/\bcolored\b/g, 'coloured'],
   [/\bcolorful\b/g, 'colourful'], [/\bpractice(s|d)\b/g, 'practise$1'], [/\bpracticing\b/g, 'practising'], [/\bvietnam\b/g, 'viet nam'],
   [/\bgray\b/g, 'grey'], [/\blamppost/g, 'lamp post'], [/\bgreen grocer/g, 'greengrocer'],
+  // "Tết": máy hay viết thành Ted / Tat / Tets (không có trong bài nào với nghĩa khác).
+  [/\b(ted|tat|tets|teth|tett)\b/g, 'tet'],
 ];
 
 // Máy nhận diện hay viết số bằng chữ số ("7:00", "2", "7 a.m.") trong khi câu mẫu viết bằng chữ ("seven").
@@ -39,7 +41,8 @@ function spellNumbers(s) {
 }
 
 export function normalize(text) {
-  let s = String(text || '').toLowerCase().replace(/[’`]/g, "'");
+  // Bỏ dấu tiếng Việt trước khi lọc ký tự: máy có thể viết "Tết", "bánh chưng"; trước đây "Tết" bị cắt thành "t t".
+  let s = String(text || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/[’`]/g, "'");
   s = s.replace(/\b([ap])\.\s?m\.?/g, '$1m');   // 7 a.m. → 7 am
   s = spellNumbers(s);
   s = s.replace(/[^a-z0-9'\s-]/g, ' ').replace(/-/g, ' ');
@@ -103,6 +106,16 @@ const HOMOPHONES = { bin: ['been'], palace: ['pallas'], weave: ["we've"], cheap:
 const NEAR = {
   'stilt house': ['still', 'stills', 'stilts', 'stilted', 'steel', 'steal', 'silt', 'tilt', 'till', 'style', 'styled', 'stealth', 'skilled', 'stilt', 'stil']
     .flatMap((x) => [`${x} house`, `${x} houses`]),
+  // Lớp 8 Unit 5: giáo viên đọc nhiều lần vẫn không được 2 sao (03/12/2026). Các cách máy hay nghe nhầm.
+  carp: ['carb', 'carbs', 'cart', 'carts', 'card', 'cards', 'cop', 'cops', 'corp', 'cap', 'caps', 'cab', 'cup', 'harp', 'karp', 'car', 'cars', 'kaap', 'calp'],
+  gong: ['gang', 'gangs', 'going', 'gone', 'gun', 'guns', 'kong', 'cong', 'dong', 'gung', 'gon', 'gown', 'gum', 'bong', 'gonk'],
+  kumquat: ['come quat', 'come what', 'come quad', 'come squat', 'come quart', 'come cot', 'come watt', 'come wat', 'comquat', 'kamquat', 'kumkwat',
+    'come quiet', 'come quote', 'come kwat', 'cum what', 'come quats'],
+  'chung cake': ['chunk', 'chunky', 'junk', 'jung', 'june', 'chong', 'trunk', 'chum', 'young', 'john', 'chun', 'choong', 'jun', 'cheung']
+    .flatMap((x) => [`${x} cake`, `${x} cakes`]),
+  pagoda: ['pergola', 'pergolas', 'bogota', 'pakora', 'pakoda', 'pagota', 'bagoda', 'pagoder', 'pagado', 'the goda', 'a goda', 'pagodah', 'paguda'],
+  'bamboo pole': ['pool', 'pools', 'pull', 'pulls', 'paul', 'polls', 'ball', 'balls', 'bowl', 'bowls', 'pol', 'polo', 'pal', 'pals', 'pour', 'port', 'pore',
+    'pearl', 'bole', 'bull', 'poe', 'pope', 'post'].flatMap((x) => [`bamboo ${x}`]),
 };
 
 // Các cách viết khác của CÙNG một từ: số nhiều, tên cửa hàng có / không có 's, từ đồng âm.

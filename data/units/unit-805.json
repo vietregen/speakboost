@@ -552,7 +552,7 @@
       "audio": null,
       "example": "We buy a kumquat tree before Tet.",
       "level": 2,
-      "accepted_variants": []
+      "accepted_variants": ["cumquat"]
     },
     {
       "id": "g8-u5-v-40",
@@ -565,7 +565,7 @@
       "audio": null,
       "example": "We make Chung cakes together.",
       "level": 2,
-      "accepted_variants": []
+      "accepted_variants": ["banh chung"]
     },
     {
       "id": "g8-u5-v-41",
