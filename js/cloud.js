@@ -134,10 +134,18 @@ window.addEventListener('online', () => flush());
 // Lấy tiến độ đã lưu ở máy chủ (khi học sinh đổi máy).
 async function pull() {
   try {
-    const { data, error } = await (await sb()).from('attempts')
-      .select('unit, activity, item_id, level, source, stars, detail, created_at')
-      .order('created_at', { ascending: true }).limit(2000);
-    if (error || !data) return;
+    // Máy chủ trả tối đa 1000 dòng mỗi lần: tải từng trang cho đến hết (trước đây chỉ lấy được 1000 lượt CŨ NHẤT).
+    const c = await sb();
+    const data = [];
+    const PAGE = 1000;
+    while (data.length < 50000) {
+      const { data: rows, error } = await c.from('attempts')
+        .select('id, unit, activity, item_id, level, source, stars, detail, created_at')
+        .order('created_at', { ascending: true }).order('id', { ascending: true }).range(data.length, data.length + PAGE - 1);
+      if (error || !rows) return;
+      data.push(...rows);
+      if (!rows.length) break;
+    }
     P.mergeServer(data.map((r) => ({ t: r.created_at, unit: r.unit, activity: ACTIVITY_BACK[r.activity] || r.activity, item: r.item_id, level: r.level, source: r.source, stars: r.stars, detail: r.detail || '' })));
     window.dispatchEvent(new Event('sb-progress'));
   } catch (_) { /* bỏ qua */ }

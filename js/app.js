@@ -127,9 +127,15 @@ function lockReason(part, L = level()) {
   const b = g && g.blocker(L, part);
   if (!b) return '';
   const stars = '⭐'.repeat(g.pass);
-  if (!b.part) return `Hoàn thành hết ${GR.levelName(b.level)} để mở ${GR.levelName(L)}.`;
+  if (!b.part) return `Hoàn thành hết ${GR.levelName(b.level)} để mở ${GR.levelName(L)}.${missingText(g, b.level)}`;
   const s = g.status(L, b.part);
   return `Hoàn thành phần ${G.PART_VI[b.part]}: cần ${s.need}/${s.total} bài đạt ${stars} (bạn đang có ${s.done}) để mở.`;
+}
+// Mức L còn thiếu phần nào (để học sinh biết vì sao mức sau còn khóa, VD 40/41 bài nhưng chưa làm Thử thách).
+function missingText(g, L) {
+  const parts = G.PARTS.filter((p) => !g.status(L, p).complete);
+  if (!parts.length) return '';
+  return ' Còn thiếu: ' + parts.map((p) => { const s = g.status(L, p); return `${G.PART_VI[p]} (${s.done}/${s.total}, cần ${s.need})`; }).join(', ') + '.';
 }
 // Nếu mức đang chọn còn khóa (VD vừa đổi máy), đưa về mức cao nhất đã mở.
 function ensureLevelUnlocked() {
@@ -342,7 +348,7 @@ function renderLevels() {
       style: `--card:url("${abs(cfg.card2)}")`,
       'aria-label': `${info.name}: ${info.desc}. ${locked ? 'Đang khóa.' : `Đã đạt ${pg.done}/${pg.total} bài.`}`,
       onclick: () => {
-        if (locked) { say.textContent = `🔒 ${info.name} đang khóa. Hoàn thành hết ${GR.levelName(L - 1)} để mở nhé!`; say.hidden = false; return; }
+        if (locked) { say.textContent = `🔒 ${info.name} đang khóa. Hoàn thành hết ${GR.levelName(L - 1)} để mở nhé!${g ? missingText(g, L - 1) : ''}`; say.hidden = false; return; }
         btn.classList.add('picked');
         P.setLevel(L);
         setTimeout(() => { location.hash = '#/hub'; }, 180);

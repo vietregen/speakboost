@@ -50,7 +50,7 @@ js/
   speech.js           Nghe mẫu (ưu tiên tệp âm thanh), nhận diện lời nói (Web Speech API), ghi âm
   match.js            So khớp lời nói với từ/câu mẫu
   freetalk.js         Chấm câu trả lời TỰ DO (Đóng vai + Thử thách Chương 2): nhận xét theo từng câu, chạy trên máy
-  progress.js         Tiến độ trên máy (localStorage), tách theo học sinh
+  progress.js         Tiến độ trên máy (localStorage), tách theo học sinh; giữ đủ 1000 lượt gần nhất, lượt cũ hơn gọn lại (mỗi mục/mức/số sao giữ lượt sớm nhất) để không mất bài đã đạt
   notice.js           Đọc thông báo bảo trì (bảng site_notice) khi mở trang và mỗi phút; khóa làm bài khi Super Admin bật
   cloud.js            Học sinh ↔ Supabase: đăng nhập ẩn danh + student_join, gửi lượt luyện (có hàng chờ)
   grading.js          Nhiệm vụ, hoàn thành, điểm gợi ý, luật khóa/mở (dùng chung học sinh + Dashboard)

@@ -15,6 +15,24 @@ function load() {
 }
 
 let state = load();
+
+// Giữ tối đa MAX_ATTEMPTS lượt gần nhất cho đầy đủ. Lượt cũ hơn KHÔNG bị bỏ hẳn (trước đây bỏ hẳn nên bài đã đạt
+// bị tính lại là chưa làm, học sinh bị khóa lại mức): với mỗi (Unit, mục, mức, số sao) giữ lượt SỚM NHẤT,
+// đủ để tính mở khóa, hoàn thành và hạn chót đúng như khi còn đủ lượt. Ngày đã luyện của lượt bỏ đi được nhớ riêng.
+const byTime = (a, b) => (a.t < b.t ? -1 : a.t > b.t ? 1 : 0);
+function trim(list) {
+  if (list.length <= MAX_ATTEMPTS) return list;
+  const cut = list.length - MAX_ATTEMPTS;
+  const keep = new Map();
+  const days = new Set(state.oldDays || []);
+  for (const a of list.slice(0, cut)) {
+    const k = `${a.unit}|${a.item}|${a.level}|${a.stars}`;
+    if (!keep.has(k)) keep.set(k, a);
+    if (a.t) days.add(a.t.slice(0, 10));
+  }
+  state.oldDays = [...days].sort();
+  return [...keep.values(), ...list.slice(cut)].sort(byTime);
+}
 function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) { /* bỏ qua */ } }
 
 // Chuyển sang sổ tiến độ của một học sinh (null = khách / máy dùng riêng).
@@ -34,8 +52,8 @@ export function mergeServer(rows) {
     state.best[key] = Math.max(state.best[key] || 0, r.stars);
     if (!seen.has(`${r.t}|${r.item}`)) state.attempts.push(r);
   }
-  state.attempts.sort((a, b) => (a.t < b.t ? -1 : 1));
-  if (state.attempts.length > MAX_ATTEMPTS) state.attempts = state.attempts.slice(-MAX_ATTEMPTS);
+  state.attempts.sort(byTime);
+  state.attempts = trim(state.attempts);
   save();
 }
 
@@ -46,7 +64,7 @@ export function setLevel(level) { state.level = level; save(); }
 export function record({ unit, activity, item, level, source, stars, detail }) {
   const a = { t: new Date().toISOString(), unit, activity, item, level, source, stars, detail: detail || '' };
   state.attempts.push(a);
-  if (state.attempts.length > MAX_ATTEMPTS) state.attempts = state.attempts.slice(-MAX_ATTEMPTS);
+  state.attempts = trim(state.attempts);
   const key = `${unit}:${item}`;
   state.best[key] = Math.max(state.best[key] || 0, stars);
   save();
@@ -62,12 +80,12 @@ export function summary(unit, ids) {
 }
 
 export function daysPractised() {
-  return new Set(state.attempts.map((a) => a.t.slice(0, 10))).size;
+  return new Set([...(state.oldDays || []), ...state.attempts.map((a) => a.t.slice(0, 10))]).size;
 }
 
 export const attempts = () => state.attempts.slice();
 
-export function clearAll() { state = { level: state.level, attempts: [], best: {} }; save(); }
+export function clearAll() { state = { level: state.level, attempts: [], best: {}, oldDays: [] }; save(); }
 
 export function toCsv() {
   const head = ['thoi_gian', 'unit', 'hoat_dong', 'muc', 'muc_do', 'nguon_danh_gia', 'sao', 'chi_tiet', 'is_simulated'];
