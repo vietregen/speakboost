@@ -142,7 +142,8 @@ export function speakPanel({ text, audio, evaluate, meta, continuous = false, on
 // Hiển thị câu mục tiêu với từ máy đã nghe / chưa nghe.
 export function wordLine(words) {
   return h('p', { class: 'word-line' }, ...words.map((w) =>
-    h('span', { class: w.heard ? 'w-ok' : 'w-miss', title: w.heard ? 'máy đã nghe' : 'máy chưa nghe rõ' }, w.word)));
+    w.name ? h('span', { class: 'w-name', title: 'địa danh Việt Nam: không chấm chữ này' }, w.word)
+      : h('span', { class: w.heard ? 'w-ok' : 'w-miss', title: w.heard ? 'máy đã nghe' : 'máy chưa nghe rõ' }, w.word)));
 }
 
 export function heardLine(heard) {

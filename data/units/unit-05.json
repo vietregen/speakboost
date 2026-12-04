@@ -1,0 +1,2239 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "book": "Global Success 6",
+    "grade": 6,
+    "unit": 5,
+    "title": "Natural Wonders of Viet Nam",
+    "title_vi": "Những kỳ quan thiên nhiên Việt Nam",
+    "version": "1.0.0-draft",
+    "note": "Nguồn: Unit 5 - K6 Global Success_HS.pdf, trang 1–3, 7–14. Từ vựng chính; câu và hội thoại biên soạn mới. Không nói qua tranh.",
+    "display_label": "Lớp 6 · Unit 5"
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "Khởi động",
+      "description": "Từ và câu ngắn, hội thoại đơn giản."
+    },
+    {
+      "id": 2,
+      "name": "Vững vàng",
+      "description": "Cùng dạng bài, câu dài hơn và từ vựng mở rộng."
+    },
+    {
+      "id": 3,
+      "name": "Bứt phá",
+      "description": "Cùng dạng bài, câu phức tạp hơn và tình huống ít quen thuộc hơn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "g6-u5-v-01",
+      "review": "draft",
+      "word": "backpack",
+      "ipa": "/ˈbækpæk/",
+      "meaning_vi": "ba lô",
+      "emoji": "🎒",
+      "image": null,
+      "audio": null,
+      "example": "I carry my clothes in a backpack.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-02",
+      "review": "draft",
+      "word": "beach",
+      "ipa": "/biːtʃ/",
+      "meaning_vi": "bãi biển",
+      "emoji": "🏖️",
+      "image": null,
+      "audio": null,
+      "example": "We play on the beach.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-03",
+      "review": "draft",
+      "word": "cave",
+      "ipa": "/keɪv/",
+      "meaning_vi": "hang động",
+      "emoji": null,
+      "image": "assets/g6-u5-cave.webp",
+      "audio": null,
+      "example": "We can explore the cave with a guide.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-04",
+      "review": "draft",
+      "word": "compass",
+      "ipa": "/ˈkʌmpəs/",
+      "meaning_vi": "la bàn",
+      "emoji": null,
+      "image": "assets/g6-u5-compass.webp",
+      "audio": null,
+      "example": "A compass helps us find the right direction.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-05",
+      "review": "draft",
+      "word": "desert",
+      "ipa": "/ˈdezət/",
+      "meaning_vi": "sa mạc",
+      "emoji": "🏜️",
+      "image": null,
+      "audio": null,
+      "example": "A desert gets very little rain.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-06",
+      "review": "draft",
+      "word": "forest",
+      "ipa": "/ˈfɒrɪst/",
+      "meaning_vi": "rừng",
+      "emoji": "🌲🌲",
+      "image": null,
+      "audio": null,
+      "example": "We walk through the forest.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-07",
+      "review": "draft",
+      "word": "island",
+      "ipa": "/ˈaɪlənd/",
+      "meaning_vi": "hòn đảo",
+      "emoji": "🏝️",
+      "image": null,
+      "audio": null,
+      "example": "We can visit the island by boat.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-08",
+      "review": "draft",
+      "word": "lake",
+      "ipa": "/leɪk/",
+      "meaning_vi": "hồ",
+      "emoji": null,
+      "image": "assets/g6-u5-lake.webp",
+      "audio": null,
+      "example": "There is a beautiful lake near the village.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-09",
+      "review": "draft",
+      "word": "mountain",
+      "ipa": "/ˈmaʊntən/",
+      "meaning_vi": "núi",
+      "emoji": "⛰️",
+      "image": null,
+      "audio": null,
+      "example": "We can see a high mountain.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-10",
+      "review": "draft",
+      "word": "painkiller",
+      "ipa": "/ˈpeɪnkɪlə/",
+      "meaning_vi": "thuốc giảm đau",
+      "emoji": null,
+      "image": "assets/g6-u5-painkiller.webp",
+      "audio": null,
+      "example": "My mother packs some painkillers for the trip.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-11",
+      "review": "draft",
+      "word": "plaster",
+      "ipa": "/ˈplɑːstə/",
+      "meaning_vi": "băng dán cá nhân",
+      "emoji": null,
+      "image": "assets/g6-u5-plaster.webp",
+      "audio": null,
+      "example": "I need a plaster for this small cut.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-12",
+      "review": "draft",
+      "word": "river",
+      "ipa": "/ˈrɪvə/",
+      "meaning_vi": "sông",
+      "emoji": "🏞️",
+      "image": null,
+      "audio": null,
+      "example": "The river flows through the town.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-13",
+      "review": "draft",
+      "word": "scissors",
+      "ipa": "/ˈsɪzəz/",
+      "meaning_vi": "cái kéo",
+      "emoji": "✂️",
+      "image": null,
+      "audio": null,
+      "example": "We use scissors to cut paper.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-14",
+      "review": "draft",
+      "word": "sleeping bag",
+      "ipa": "/ˈsliːpɪŋ bæɡ/",
+      "meaning_vi": "túi ngủ",
+      "emoji": null,
+      "image": "assets/g6-u5-sleeping-bag.webp",
+      "audio": null,
+      "example": "I need a sleeping bag for camping.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-15",
+      "review": "draft",
+      "word": "sun cream",
+      "ipa": "/ˈsʌn kriːm/",
+      "meaning_vi": "kem chống nắng",
+      "emoji": null,
+      "image": "assets/g6-u5-sun-cream.webp",
+      "audio": null,
+      "example": "You must put on sun cream at the beach.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-16",
+      "review": "draft",
+      "word": "valley",
+      "ipa": "/ˈvæli/",
+      "meaning_vi": "thung lũng",
+      "emoji": null,
+      "image": "assets/g6-u5-valley.webp",
+      "audio": null,
+      "example": "We can see a green valley from the mountain.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-17",
+      "review": "draft",
+      "word": "walking boots",
+      "ipa": "/ˈwɔːkɪŋ buːts/",
+      "meaning_vi": "giày đi bộ đường dài, giày leo núi",
+      "emoji": null,
+      "image": "assets/g6-u5-walking-boots.webp",
+      "audio": null,
+      "example": "Wear walking boots on the mountain trail.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u5-v-18",
+      "review": "draft",
+      "word": "waterfall",
+      "ipa": "/ˈwɔːtəfɔːl/",
+      "meaning_vi": "thác nước",
+      "emoji": null,
+      "image": "assets/g6-u5-waterfall.webp",
+      "audio": null,
+      "example": "The waterfall is beautiful.",
+      "level": 1,
+      "accepted_variants": []
+    }
+  ],
+  "patterns": [
+    {
+      "id": "g6-u5-p-01",
+      "review": "draft",
+      "level": 1,
+      "text": "Ha Long Bay has many islands.",
+      "meaning_vi": "Vịnh Hạ Long có nhiều đảo.",
+      "audio": null,
+      "frame": "Ha Long Bay has many ___.",
+      "slot_options": [
+        "islands",
+        "caves"
+      ],
+      "free_prompt_vi": "Nói Vịnh Hạ Long có nhiều đảo hoặc hang động.",
+      "free_required": [
+        [
+          "ha long bay"
+        ],
+        [
+          "has"
+        ],
+        [
+          "many"
+        ],
+        [
+          "islands",
+          "caves"
+        ]
+      ],
+      "free_example": "Ha Long Bay has many islands."
+    },
+    {
+      "id": "g6-u5-p-02",
+      "review": "draft",
+      "level": 1,
+      "text": "The scenery in Ha Long Bay is wonderful.",
+      "meaning_vi": "Phong cảnh ở Vịnh Hạ Long thật tuyệt vời.",
+      "audio": null,
+      "frame": "The scenery in Ha Long Bay is ___.",
+      "slot_options": [
+        "wonderful",
+        "beautiful",
+        "amazing"
+      ],
+      "free_prompt_vi": "Miêu tả phong cảnh Vịnh Hạ Long.",
+      "free_required": [
+        [
+          "scenery"
+        ],
+        [
+          "ha long bay"
+        ],
+        [
+          "is"
+        ],
+        [
+          "wonderful",
+          "beautiful",
+          "amazing"
+        ]
+      ],
+      "free_example": "The scenery in Ha Long Bay is wonderful."
+    },
+    {
+      "id": "g6-u5-p-03",
+      "review": "draft",
+      "level": 1,
+      "text": "Ganh Da Dia is in Phu Yen.",
+      "meaning_vi": "Gành Đá Đĩa nằm ở Phú Yên.",
+      "audio": null,
+      "frame": "Ganh Da Dia is in ___.",
+      "slot_options": [
+        "Phu Yen"
+      ],
+      "free_prompt_vi": "Nói Gành Đá Đĩa ở đâu.",
+      "free_required": [
+        [
+          "ganh da dia"
+        ],
+        [
+          "is in"
+        ],
+        [
+          "phu yen"
+        ]
+      ],
+      "free_example": "Ganh Da Dia is in Phu Yen."
+    },
+    {
+      "id": "g6-u5-p-04",
+      "review": "draft",
+      "level": 2,
+      "text": "Ganh Da Dia has amazing rock columns.",
+      "meaning_vi": "Gành Đá Đĩa có những cột đá tuyệt đẹp.",
+      "audio": null,
+      "frame": "Ganh Da Dia has amazing rock ___.",
+      "slot_options": [
+        "columns"
+      ],
+      "free_prompt_vi": "Miêu tả các cột đá ở Gành Đá Đĩa.",
+      "free_required": [
+        [
+          "ganh da dia"
+        ],
+        [
+          "rock columns"
+        ]
+      ],
+      "free_example": "Ganh Da Dia has amazing rock columns."
+    },
+    {
+      "id": "g6-u5-p-05",
+      "review": "draft",
+      "level": 1,
+      "text": "Mount Fansipan is in Lao Cai.",
+      "meaning_vi": "Núi Fansipan nằm ở Lào Cai.",
+      "audio": null,
+      "frame": "Mount Fansipan is in ___.",
+      "slot_options": [
+        "Lao Cai"
+      ],
+      "free_prompt_vi": "Nói núi Fansipan ở đâu.",
+      "free_required": [
+        [
+          "fansipan"
+        ],
+        [
+          "is in"
+        ],
+        [
+          "lao cai"
+        ]
+      ],
+      "free_example": "Mount Fansipan is in Lao Cai."
+    },
+    {
+      "id": "g6-u5-p-06",
+      "review": "draft",
+      "level": 1,
+      "text": "Ban Gioc is a waterfall in Cao Bang.",
+      "meaning_vi": "Bản Giốc là một thác nước ở Cao Bằng.",
+      "audio": null,
+      "frame": "Ban Gioc is a ___ in Cao Bang.",
+      "slot_options": [
+        "waterfall"
+      ],
+      "free_prompt_vi": "Giới thiệu thác Bản Giốc.",
+      "free_required": [
+        [
+          "ban gioc"
+        ],
+        [
+          "waterfall"
+        ],
+        [
+          "cao bang"
+        ]
+      ],
+      "free_example": "Ban Gioc is a waterfall in Cao Bang."
+    },
+    {
+      "id": "g6-u5-p-07",
+      "review": "draft",
+      "level": 1,
+      "text": "Phong Nha is a famous cave.",
+      "meaning_vi": "Phong Nha là một hang động nổi tiếng.",
+      "audio": null,
+      "frame": "Phong Nha is a famous ___.",
+      "slot_options": [
+        "cave"
+      ],
+      "free_prompt_vi": "Giới thiệu hang Phong Nha.",
+      "free_required": [
+        [
+          "phong nha"
+        ],
+        [
+          "cave"
+        ]
+      ],
+      "free_example": "Phong Nha is a famous cave."
+    },
+    {
+      "id": "g6-u5-p-08",
+      "review": "draft",
+      "level": 1,
+      "text": "Please give me the compass.",
+      "meaning_vi": "Làm ơn đưa cho tôi chiếc la bàn.",
+      "audio": null,
+      "frame": "Please give me the ___.",
+      "slot_options": [
+        "compass",
+        "scissors"
+      ],
+      "free_prompt_vi": "Nhờ bạn đưa la bàn hoặc kéo.",
+      "free_required": [
+        [
+          "give me"
+        ],
+        [
+          "compass",
+          "scissors"
+        ]
+      ],
+      "free_example": "Please give me the compass."
+    },
+    {
+      "id": "g6-u5-p-09",
+      "review": "draft",
+      "level": 1,
+      "text": "I need some sun cream today.",
+      "meaning_vi": "Hôm nay tôi cần một ít kem chống nắng.",
+      "audio": null,
+      "frame": "I need some ___ today.",
+      "slot_options": [
+        "sun cream",
+        "water"
+      ],
+      "free_prompt_vi": "Nói em cần một ít kem chống nắng hoặc nước.",
+      "free_required": [
+        [
+          "need"
+        ],
+        [
+          "some"
+        ],
+        [
+          "sun cream",
+          "sunscreen",
+          "water"
+        ]
+      ],
+      "free_example": "I need some sun cream today."
+    },
+    {
+      "id": "g6-u5-p-10",
+      "review": "draft",
+      "level": 2,
+      "text": "A sleeping bag is useful for camping.",
+      "meaning_vi": "Túi ngủ hữu ích khi đi cắm trại.",
+      "audio": null,
+      "frame": "A sleeping bag is useful for ___.",
+      "slot_options": [
+        "camping"
+      ],
+      "free_prompt_vi": "Nói túi ngủ hữu ích khi cắm trại.",
+      "free_required": [
+        [
+          "sleeping bag"
+        ],
+        [
+          "useful"
+        ],
+        [
+          "camping"
+        ]
+      ],
+      "free_example": "A sleeping bag is useful for camping."
+    },
+    {
+      "id": "g6-u5-p-11",
+      "review": "draft",
+      "level": 1,
+      "text": "I put my things in my backpack.",
+      "meaning_vi": "Tôi bỏ đồ vào ba lô.",
+      "audio": null,
+      "frame": "I put my things in my ___.",
+      "slot_options": [
+        "backpack"
+      ],
+      "free_prompt_vi": "Nói em bỏ đồ vào ba lô.",
+      "free_required": [
+        [
+          "put"
+        ],
+        [
+          "things"
+        ],
+        [
+          "backpack"
+        ]
+      ],
+      "free_example": "I put my things in my backpack."
+    },
+    {
+      "id": "g6-u5-p-12",
+      "review": "draft",
+      "level": 1,
+      "text": "I need a plaster for my foot.",
+      "meaning_vi": "Tôi cần một miếng băng cá nhân cho bàn chân.",
+      "audio": null,
+      "frame": "I need a ___ for my foot.",
+      "slot_options": [
+        "plaster"
+      ],
+      "free_prompt_vi": "Nói em cần băng cá nhân cho bàn chân.",
+      "free_required": [
+        [
+          "need"
+        ],
+        [
+          "a plaster"
+        ],
+        [
+          "foot"
+        ]
+      ],
+      "free_example": "I need a plaster for my foot."
+    },
+    {
+      "id": "g6-u5-p-13",
+      "review": "draft",
+      "level": 1,
+      "text": "There is a big cave in this area.",
+      "meaning_vi": "Có một hang động lớn ở khu vực này.",
+      "audio": null,
+      "frame": "There is a big ___ in this area.",
+      "slot_options": [
+        "cave",
+        "lake"
+      ],
+      "free_prompt_vi": "Nói có một hang động hoặc hồ lớn ở khu vực này.",
+      "free_required": [
+        [
+          "there is"
+        ],
+        [
+          "a big"
+        ],
+        [
+          "cave",
+          "lake"
+        ]
+      ],
+      "free_example": "There is a big cave in this area."
+    },
+    {
+      "id": "g6-u5-p-14",
+      "review": "draft",
+      "level": 1,
+      "text": "I have a few questions for you.",
+      "meaning_vi": "Tôi có một vài câu hỏi dành cho bạn.",
+      "audio": null,
+      "frame": "I have a few ___ for you.",
+      "slot_options": [
+        "questions"
+      ],
+      "free_prompt_vi": "Nói em có một vài câu hỏi.",
+      "free_required": [
+        [
+          "have"
+        ],
+        [
+          "a few"
+        ],
+        [
+          "questions"
+        ]
+      ],
+      "free_example": "I have a few questions for you."
+    },
+    {
+      "id": "g6-u5-p-15",
+      "review": "draft",
+      "level": 2,
+      "text": "Australia has many natural wonders.",
+      "meaning_vi": "Úc có nhiều kỳ quan thiên nhiên.",
+      "audio": null,
+      "frame": "Australia has many natural ___.",
+      "slot_options": [
+        "wonders"
+      ],
+      "free_prompt_vi": "Nói Úc có nhiều kỳ quan thiên nhiên.",
+      "free_required": [
+        [
+          "australia"
+        ],
+        [
+          "many"
+        ],
+        [
+          "natural wonders"
+        ]
+      ],
+      "free_example": "Australia has many natural wonders."
+    },
+    {
+      "id": "g6-u5-p-16",
+      "review": "draft",
+      "level": 2,
+      "text": "There is not much rain in summer.",
+      "meaning_vi": "Không có nhiều mưa vào mùa hè.",
+      "audio": null,
+      "frame": "There is not much ___ in summer.",
+      "slot_options": [
+        "rain"
+      ],
+      "free_prompt_vi": "Nói không có nhiều mưa vào mùa hè.",
+      "free_required": [
+        [
+          "there is not",
+          "there isn't"
+        ],
+        [
+          "much"
+        ],
+        [
+          "rain"
+        ],
+        [
+          "summer"
+        ]
+      ],
+      "free_example": "There is not much rain in summer."
+    },
+    {
+      "id": "g6-u5-p-17",
+      "review": "draft",
+      "level": 2,
+      "text": "We have very little time before the train leaves.",
+      "meaning_vi": "Chúng ta còn rất ít thời gian trước khi tàu khởi hành.",
+      "audio": null,
+      "frame": "We have very little ___ before the train leaves.",
+      "slot_options": [
+        "time"
+      ],
+      "free_prompt_vi": "Nói còn rất ít thời gian trước khi tàu khởi hành.",
+      "free_required": [
+        [
+          "very little"
+        ],
+        [
+          "time"
+        ],
+        [
+          "train"
+        ]
+      ],
+      "free_example": "We have very little time before the train leaves."
+    },
+    {
+      "id": "g6-u5-p-18",
+      "review": "draft",
+      "level": 1,
+      "text": "How many books are there in your bag?",
+      "meaning_vi": "Có bao nhiêu quyển sách trong túi của bạn?",
+      "audio": null,
+      "frame": "How many ___ are there in your bag?",
+      "slot_options": [
+        "books",
+        "maps"
+      ],
+      "free_prompt_vi": "Hỏi có bao nhiêu sách hoặc bản đồ trong túi.",
+      "free_required": [
+        [
+          "how many"
+        ],
+        [
+          "books",
+          "maps"
+        ],
+        [
+          "your bag"
+        ]
+      ],
+      "free_example": "How many books are there in your bag?"
+    },
+    {
+      "id": "g6-u5-p-19",
+      "review": "draft",
+      "level": 2,
+      "text": "There isn't any milk in the fridge.",
+      "meaning_vi": "Không còn chút sữa nào trong tủ lạnh.",
+      "audio": null,
+      "frame": "There isn't any ___ in the fridge.",
+      "slot_options": [
+        "milk",
+        "water"
+      ],
+      "free_prompt_vi": "Nói không có sữa hoặc nước trong tủ lạnh.",
+      "free_required": [
+        [
+          "there is not",
+          "there isn't"
+        ],
+        [
+          "any"
+        ],
+        [
+          "milk",
+          "water"
+        ],
+        [
+          "fridge"
+        ]
+      ],
+      "free_example": "There isn't any milk in the fridge."
+    },
+    {
+      "id": "g6-u5-p-20",
+      "review": "draft",
+      "level": 2,
+      "text": "How much sugar do you need for your tea?",
+      "meaning_vi": "Bạn cần bao nhiêu đường cho trà?",
+      "audio": null,
+      "frame": "How much ___ do you need for your tea?",
+      "slot_options": [
+        "sugar"
+      ],
+      "free_prompt_vi": "Hỏi cần bao nhiêu đường cho trà.",
+      "free_required": [
+        [
+          "how much"
+        ],
+        [
+          "sugar"
+        ],
+        [
+          "tea"
+        ]
+      ],
+      "free_example": "How much sugar do you need for your tea?"
+    },
+    {
+      "id": "g6-u5-p-21",
+      "review": "draft",
+      "level": 2,
+      "text": "We need some new furniture for the house.",
+      "meaning_vi": "Chúng ta cần một số đồ nội thất mới cho ngôi nhà.",
+      "audio": null,
+      "frame": "We need some new ___ for the house.",
+      "slot_options": [
+        "furniture"
+      ],
+      "free_prompt_vi": "Nói cần một số đồ nội thất mới.",
+      "free_required": [
+        [
+          "need"
+        ],
+        [
+          "some"
+        ],
+        [
+          "furniture"
+        ]
+      ],
+      "free_example": "We need some new furniture for the house."
+    },
+    {
+      "id": "g6-u5-p-22",
+      "review": "draft",
+      "level": 2,
+      "text": "You must leave the hotel room before noon.",
+      "meaning_vi": "Bạn phải rời phòng khách sạn trước buổi trưa.",
+      "audio": null,
+      "frame": "You must leave the hotel room before ___.",
+      "slot_options": [
+        "noon"
+      ],
+      "free_prompt_vi": "Nói phải rời phòng khách sạn trước buổi trưa.",
+      "free_required": [
+        [
+          "must leave"
+        ],
+        [
+          "hotel room"
+        ],
+        [
+          "before noon"
+        ]
+      ],
+      "free_example": "You must leave the hotel room before noon."
+    },
+    {
+      "id": "g6-u5-p-23",
+      "review": "draft",
+      "level": 2,
+      "text": "You mustn't make noise in the museum.",
+      "meaning_vi": "Bạn không được làm ồn trong bảo tàng.",
+      "audio": null,
+      "frame": "You mustn't make noise in the ___.",
+      "slot_options": [
+        "museum",
+        "library"
+      ],
+      "free_prompt_vi": "Nói không được làm ồn trong bảo tàng hoặc thư viện.",
+      "free_required": [
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "make noise"
+        ],
+        [
+          "museum",
+          "library"
+        ]
+      ],
+      "free_example": "You mustn't make noise in the museum."
+    },
+    {
+      "id": "g6-u5-p-24",
+      "review": "draft",
+      "level": 1,
+      "text": "We must arrive on time.",
+      "meaning_vi": "Chúng ta phải đến đúng giờ.",
+      "audio": null,
+      "frame": "We must arrive on ___.",
+      "slot_options": [
+        "time"
+      ],
+      "free_prompt_vi": "Nói chúng ta phải đến đúng giờ.",
+      "free_required": [
+        [
+          "must arrive"
+        ],
+        [
+          "on time"
+        ]
+      ],
+      "free_example": "We must arrive on time."
+    },
+    {
+      "id": "g6-u5-p-25",
+      "review": "draft",
+      "level": 2,
+      "text": "We mustn't pick flowers in the school garden.",
+      "meaning_vi": "Chúng ta không được hái hoa trong vườn trường.",
+      "audio": null,
+      "frame": "We mustn't pick ___ in the school garden.",
+      "slot_options": [
+        "flowers"
+      ],
+      "free_prompt_vi": "Nói không được hái hoa trong vườn trường.",
+      "free_required": [
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "pick flowers"
+        ],
+        [
+          "school garden"
+        ]
+      ],
+      "free_example": "We mustn't pick flowers in the school garden."
+    },
+    {
+      "id": "g6-u5-p-26",
+      "review": "draft",
+      "level": 1,
+      "text": "Let's go for a picnic this Sunday.",
+      "meaning_vi": "Chủ nhật này chúng ta đi dã ngoại nhé.",
+      "audio": null,
+      "frame": "Let's go for a ___ this Sunday.",
+      "slot_options": [
+        "picnic"
+      ],
+      "free_prompt_vi": "Rủ bạn đi dã ngoại vào Chủ nhật.",
+      "free_required": [
+        [
+          "let's",
+          "let us"
+        ],
+        [
+          "picnic"
+        ],
+        [
+          "sunday"
+        ]
+      ],
+      "free_example": "Let's go for a picnic this Sunday."
+    },
+    {
+      "id": "g6-u5-p-27",
+      "review": "draft",
+      "level": 1,
+      "text": "What time can we meet?",
+      "meaning_vi": "Chúng ta có thể gặp nhau lúc mấy giờ?",
+      "audio": null,
+      "frame": "What time can we ___?",
+      "slot_options": [
+        "meet"
+      ],
+      "free_prompt_vi": "Hỏi giờ gặp nhau.",
+      "free_required": [
+        [
+          "what time"
+        ],
+        [
+          "can we meet"
+        ]
+      ],
+      "free_example": "What time can we meet?"
+    },
+    {
+      "id": "g6-u5-p-28",
+      "review": "draft",
+      "level": 1,
+      "text": "How about nine o'clock?",
+      "meaning_vi": "Chín giờ thì sao?",
+      "audio": null,
+      "frame": "How about ___ o'clock?",
+      "slot_options": [
+        "nine",
+        "eight"
+      ],
+      "free_prompt_vi": "Đề xuất gặp lúc 8 hoặc 9 giờ.",
+      "free_required": [
+        [
+          "how about"
+        ],
+        [
+          "nine",
+          "eight",
+          "9",
+          "8"
+        ],
+        [
+          "o'clock"
+        ]
+      ],
+      "free_example": "How about nine o'clock?"
+    },
+    {
+      "id": "g6-u5-p-29",
+      "review": "draft",
+      "level": 2,
+      "text": "You must travel in a group in the Himalayas.",
+      "meaning_vi": "Bạn phải đi theo nhóm ở dãy Himalaya.",
+      "audio": null,
+      "frame": "You must travel in a ___ in the Himalayas.",
+      "slot_options": [
+        "group"
+      ],
+      "free_prompt_vi": "Nói phải đi theo nhóm ở Himalaya.",
+      "free_required": [
+        [
+          "must travel"
+        ],
+        [
+          "group"
+        ],
+        [
+          "himalayas"
+        ]
+      ],
+      "free_example": "You must travel in a group in the Himalayas."
+    },
+    {
+      "id": "g6-u5-p-30",
+      "review": "draft",
+      "level": 2,
+      "text": "You must bring only necessary things.",
+      "meaning_vi": "Bạn chỉ được mang những đồ cần thiết.",
+      "audio": null,
+      "frame": "You must bring only necessary ___.",
+      "slot_options": [
+        "things"
+      ],
+      "free_prompt_vi": "Nói chỉ mang những đồ cần thiết.",
+      "free_required": [
+        [
+          "must bring"
+        ],
+        [
+          "only"
+        ],
+        [
+          "necessary things"
+        ]
+      ],
+      "free_example": "You must bring only necessary things."
+    },
+    {
+      "id": "g6-u5-p-31",
+      "review": "draft",
+      "level": 2,
+      "text": "You mustn't litter in the mountains.",
+      "meaning_vi": "Bạn không được xả rác trên núi.",
+      "audio": null,
+      "frame": "You mustn't ___ in the mountains.",
+      "slot_options": [
+        "litter"
+      ],
+      "free_prompt_vi": "Nói không được xả rác trên núi.",
+      "free_required": [
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "litter"
+        ],
+        [
+          "mountains"
+        ]
+      ],
+      "free_example": "You mustn't litter in the mountains."
+    },
+    {
+      "id": "g6-u5-p-32",
+      "review": "draft",
+      "level": 2,
+      "text": "Ha Long Bay is famous for its beautiful islands.",
+      "meaning_vi": "Vịnh Hạ Long nổi tiếng với những hòn đảo đẹp.",
+      "audio": null,
+      "frame": "Ha Long Bay is famous for its beautiful ___.",
+      "slot_options": [
+        "islands"
+      ],
+      "free_prompt_vi": "Nói Vịnh Hạ Long nổi tiếng với các đảo đẹp.",
+      "free_required": [
+        [
+          "ha long bay"
+        ],
+        [
+          "famous for"
+        ],
+        [
+          "islands"
+        ]
+      ],
+      "free_example": "Ha Long Bay is famous for its beautiful islands."
+    },
+    {
+      "id": "g6-u5-p-33",
+      "review": "draft",
+      "level": 2,
+      "text": "Tuan Chau attracts tourists with its beautiful beaches.",
+      "meaning_vi": "Tuần Châu thu hút du khách nhờ những bãi biển đẹp.",
+      "audio": null,
+      "frame": "Tuan Chau attracts tourists with its beautiful ___.",
+      "slot_options": [
+        "beaches"
+      ],
+      "free_prompt_vi": "Nói Tuần Châu thu hút khách nhờ bãi biển.",
+      "free_required": [
+        [
+          "tuan chau"
+        ],
+        [
+          "tourists"
+        ],
+        [
+          "beaches"
+        ]
+      ],
+      "free_example": "Tuan Chau attracts tourists with its beautiful beaches."
+    },
+    {
+      "id": "g6-u5-p-34",
+      "review": "draft",
+      "level": 2,
+      "text": "You can enjoy seafood in Ha Long Bay.",
+      "meaning_vi": "Bạn có thể thưởng thức hải sản ở Vịnh Hạ Long.",
+      "audio": null,
+      "frame": "You can enjoy ___ in Ha Long Bay.",
+      "slot_options": [
+        "seafood"
+      ],
+      "free_prompt_vi": "Nói có thể thưởng thức hải sản ở Hạ Long.",
+      "free_required": [
+        [
+          "can enjoy"
+        ],
+        [
+          "seafood"
+        ],
+        [
+          "ha long bay"
+        ]
+      ],
+      "free_example": "You can enjoy seafood in Ha Long Bay."
+    },
+    {
+      "id": "g6-u5-p-35",
+      "review": "draft",
+      "level": 3,
+      "text": "Mui Ne is popular for its amazing landscapes.",
+      "meaning_vi": "Mũi Né nổi tiếng với cảnh quan tuyệt đẹp.",
+      "audio": null,
+      "frame": "Mui Ne is popular for its amazing ___.",
+      "slot_options": [
+        "landscapes"
+      ],
+      "free_prompt_vi": "Giới thiệu Mũi Né nổi tiếng vì cảnh quan.",
+      "free_required": [
+        [
+          "mui ne"
+        ],
+        [
+          "popular for"
+        ],
+        [
+          "landscapes"
+        ]
+      ],
+      "free_example": "Mui Ne is popular for its amazing landscapes."
+    },
+    {
+      "id": "g6-u5-p-36",
+      "review": "draft",
+      "level": 3,
+      "text": "The sand in Mui Ne has different colours.",
+      "meaning_vi": "Cát ở Mũi Né có nhiều màu khác nhau.",
+      "audio": null,
+      "frame": "The sand in Mui Ne has different ___.",
+      "slot_options": [
+        "colours",
+        "colors"
+      ],
+      "free_prompt_vi": "Miêu tả màu sắc của cát ở Mũi Né.",
+      "free_required": [
+        [
+          "sand"
+        ],
+        [
+          "mui ne"
+        ],
+        [
+          "different"
+        ],
+        [
+          "colours",
+          "colors"
+        ]
+      ],
+      "free_example": "The sand in Mui Ne has different colours."
+    },
+    {
+      "id": "g6-u5-p-37",
+      "review": "draft",
+      "level": 2,
+      "text": "You can ride a bike down the slopes in Mui Ne.",
+      "meaning_vi": "Bạn có thể đạp xe xuống các sườn dốc ở Mũi Né.",
+      "audio": null,
+      "frame": "You can ride a bike down the ___ in Mui Ne.",
+      "slot_options": [
+        "slopes"
+      ],
+      "free_prompt_vi": "Nói có thể đạp xe xuống dốc ở Mũi Né.",
+      "free_required": [
+        [
+          "ride a bike",
+          "ride a bicycle"
+        ],
+        [
+          "slopes"
+        ],
+        [
+          "mui ne"
+        ]
+      ],
+      "free_example": "You can ride a bike down the slopes in Mui Ne."
+    },
+    {
+      "id": "g6-u5-p-38",
+      "review": "draft",
+      "level": 3,
+      "text": "The best time to visit the sand dunes is early in the morning.",
+      "meaning_vi": "Thời điểm tốt nhất để thăm đồi cát là sáng sớm.",
+      "audio": null,
+      "frame": "The best time to visit the sand dunes is early in the ___.",
+      "slot_options": [
+        "morning"
+      ],
+      "free_prompt_vi": "Nói thời điểm tốt nhất để thăm đồi cát là sáng sớm.",
+      "free_required": [
+        [
+          "best time"
+        ],
+        [
+          "sand dunes"
+        ],
+        [
+          "early"
+        ],
+        [
+          "morning"
+        ]
+      ],
+      "free_example": "The best time to visit the sand dunes is early in the morning."
+    },
+    {
+      "id": "g6-u5-p-39",
+      "review": "draft",
+      "level": 1,
+      "text": "What do you know about Phu Quoc Island?",
+      "meaning_vi": "Bạn biết gì về đảo Phú Quốc?",
+      "audio": null,
+      "frame": "What do you know about Phu Quoc ___?",
+      "slot_options": [
+        "Island"
+      ],
+      "free_prompt_vi": "Hỏi bạn biết gì về đảo Phú Quốc.",
+      "free_required": [
+        [
+          "what do you know about"
+        ],
+        [
+          "phu quoc"
+        ]
+      ],
+      "free_example": "What do you know about Phu Quoc Island?"
+    },
+    {
+      "id": "g6-u5-p-40",
+      "review": "draft",
+      "level": 2,
+      "text": "Can tourists visit fishing villages in Phu Quoc?",
+      "meaning_vi": "Du khách có thể thăm làng chài ở Phú Quốc không?",
+      "audio": null,
+      "frame": "Can tourists visit fishing ___ in Phu Quoc?",
+      "slot_options": [
+        "villages"
+      ],
+      "free_prompt_vi": "Hỏi về việc thăm làng chài ở Phú Quốc.",
+      "free_required": [
+        [
+          "can tourists visit"
+        ],
+        [
+          "fishing villages"
+        ],
+        [
+          "phu quoc"
+        ]
+      ],
+      "free_example": "Can tourists visit fishing villages in Phu Quoc?"
+    },
+    {
+      "id": "g6-u5-p-41",
+      "review": "draft",
+      "level": 2,
+      "text": "Can you play water sports in Phu Quoc?",
+      "meaning_vi": "Bạn có thể chơi thể thao dưới nước ở Phú Quốc không?",
+      "audio": null,
+      "frame": "Can you play water ___ in Phu Quoc?",
+      "slot_options": [
+        "sports"
+      ],
+      "free_prompt_vi": "Hỏi về thể thao dưới nước ở Phú Quốc.",
+      "free_required": [
+        [
+          "can you play"
+        ],
+        [
+          "water sports"
+        ],
+        [
+          "phu quoc"
+        ]
+      ],
+      "free_example": "Can you play water sports in Phu Quoc?"
+    },
+    {
+      "id": "g6-u5-p-42",
+      "review": "draft",
+      "level": 2,
+      "text": "There isn't much milk left in the fridge.",
+      "meaning_vi": "Không còn nhiều sữa trong tủ lạnh.",
+      "audio": null,
+      "frame": "There isn't much ___ left in the fridge.",
+      "slot_options": [
+        "milk",
+        "water"
+      ],
+      "free_prompt_vi": "Nói không còn nhiều sữa hoặc nước trong tủ lạnh.",
+      "free_required": [
+        [
+          "there isn't",
+          "there is not"
+        ],
+        [
+          "much"
+        ],
+        [
+          "milk",
+          "water"
+        ],
+        [
+          "fridge"
+        ]
+      ],
+      "free_example": "There isn't much milk left in the fridge."
+    },
+    {
+      "id": "g6-u5-p-43",
+      "review": "draft",
+      "level": 3,
+      "text": "You mustn't take too much luggage on your trip.",
+      "meaning_vi": "Bạn không được mang quá nhiều hành lý trong chuyến đi.",
+      "audio": null,
+      "frame": "You mustn't take too much ___ on your trip.",
+      "slot_options": [
+        "luggage"
+      ],
+      "free_prompt_vi": "Nói không được mang quá nhiều hành lý.",
+      "free_required": [
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "too much"
+        ],
+        [
+          "luggage"
+        ]
+      ],
+      "free_example": "You mustn't take too much luggage on your trip."
+    },
+    {
+      "id": "g6-u5-p-44",
+      "review": "draft",
+      "level": 2,
+      "text": "Take some plasters with you in case you get hurt.",
+      "meaning_vi": "Hãy mang theo vài miếng băng cá nhân phòng khi bị thương.",
+      "audio": null,
+      "frame": "Take some ___ with you in case you get hurt.",
+      "slot_options": [
+        "plasters"
+      ],
+      "free_prompt_vi": "Khuyên bạn mang theo băng cá nhân phòng khi bị thương.",
+      "free_required": [
+        [
+          "take"
+        ],
+        [
+          "some"
+        ],
+        [
+          "plasters"
+        ],
+        [
+          "get hurt"
+        ]
+      ],
+      "free_example": "Take some plasters with you in case you get hurt."
+    },
+    {
+      "id": "g6-u5-p-45",
+      "review": "draft",
+      "level": 2,
+      "text": "Could you pass me some salt, please?",
+      "meaning_vi": "Bạn có thể đưa cho tôi một ít muối được không?",
+      "audio": null,
+      "frame": "Could you pass me some ___, please?",
+      "slot_options": [
+        "salt",
+        "sugar"
+      ],
+      "free_prompt_vi": "Nhờ bạn đưa một ít muối hoặc đường.",
+      "free_required": [
+        [
+          "could you pass me"
+        ],
+        [
+          "some"
+        ],
+        [
+          "salt",
+          "sugar"
+        ]
+      ],
+      "free_example": "Could you pass me some salt, please?"
+    },
+    {
+      "id": "g6-u5-p-46",
+      "review": "draft",
+      "level": 2,
+      "text": "You must fasten your seat belt in a car.",
+      "meaning_vi": "Bạn phải thắt dây an toàn khi đi ô tô.",
+      "audio": null,
+      "frame": "You must fasten your seat ___ in a car.",
+      "slot_options": [
+        "belt"
+      ],
+      "free_prompt_vi": "Nói phải thắt dây an toàn trong ô tô.",
+      "free_required": [
+        [
+          "must fasten"
+        ],
+        [
+          "seat belt"
+        ],
+        [
+          "car"
+        ]
+      ],
+      "free_example": "You must fasten your seat belt in a car."
+    },
+    {
+      "id": "g6-u5-p-47",
+      "review": "draft",
+      "level": 3,
+      "text": "Angel Falls is the highest waterfall in the world.",
+      "meaning_vi": "Angel Falls là thác nước cao nhất thế giới.",
+      "audio": null,
+      "frame": "Angel Falls is the highest ___ in the world.",
+      "slot_options": [
+        "waterfall"
+      ],
+      "free_prompt_vi": "Giới thiệu Angel Falls là thác nước cao nhất thế giới.",
+      "free_required": [
+        [
+          "angel falls"
+        ],
+        [
+          "highest waterfall"
+        ],
+        [
+          "world"
+        ]
+      ],
+      "free_example": "Angel Falls is the highest waterfall in the world."
+    },
+    {
+      "id": "g6-u5-p-48",
+      "review": "draft",
+      "level": 3,
+      "text": "Trang An has limestone mountains, forests and rice fields.",
+      "meaning_vi": "Tràng An có núi đá vôi, rừng và những cánh đồng lúa.",
+      "audio": null,
+      "frame": "Trang An has limestone mountains, forests and rice ___.",
+      "slot_options": [
+        "fields"
+      ],
+      "free_prompt_vi": "Miêu tả cảnh quan Tràng An gồm núi đá vôi, rừng và đồng lúa.",
+      "free_required": [
+        [
+          "trang an"
+        ],
+        [
+          "limestone mountains"
+        ],
+        [
+          "forests"
+        ],
+        [
+          "rice fields"
+        ]
+      ],
+      "free_example": "Trang An has limestone mountains, forests and rice fields."
+    },
+    {
+      "id": "g6-u5-p-49",
+      "review": "draft",
+      "level": 2,
+      "text": "I would like a little tea.",
+      "meaning_vi": "Tôi muốn một ít trà.",
+      "audio": null,
+      "frame": "I would like a little ___.",
+      "slot_options": [
+        "tea",
+        "water"
+      ],
+      "free_prompt_vi": "Nói em muốn một ít trà hoặc nước.",
+      "free_required": [
+        [
+          "would like",
+          "i'd like"
+        ],
+        [
+          "a little"
+        ],
+        [
+          "tea",
+          "water"
+        ]
+      ],
+      "free_example": "I would like a little tea."
+    },
+    {
+      "id": "g6-u5-p-50",
+      "review": "draft",
+      "level": 2,
+      "text": "A lot of people visit Ly Son Island in summer.",
+      "meaning_vi": "Nhiều người đến đảo Lý Sơn vào mùa hè.",
+      "audio": null,
+      "frame": "A lot of people visit Ly Son Island in ___.",
+      "slot_options": [
+        "summer"
+      ],
+      "free_prompt_vi": "Nói nhiều người đến đảo Lý Sơn vào mùa hè.",
+      "free_required": [
+        [
+          "a lot of",
+          "lots of"
+        ],
+        [
+          "people"
+        ],
+        [
+          "ly son"
+        ],
+        [
+          "summer"
+        ]
+      ],
+      "free_example": "A lot of people visit Ly Son Island in summer."
+    },
+    {
+      "id": "g6-u5-p-51",
+      "review": "draft",
+      "level": 2,
+      "text": "There are some wonderful camping sites in our area.",
+      "meaning_vi": "Có một số địa điểm cắm trại tuyệt vời ở khu vực chúng tôi.",
+      "audio": null,
+      "frame": "There are some wonderful camping ___ in our area.",
+      "slot_options": [
+        "sites"
+      ],
+      "free_prompt_vi": "Nói có một số địa điểm cắm trại tuyệt vời ở khu vực mình.",
+      "free_required": [
+        [
+          "there are"
+        ],
+        [
+          "some"
+        ],
+        [
+          "camping sites"
+        ]
+      ],
+      "free_example": "There are some wonderful camping sites in our area."
+    },
+    {
+      "id": "g6-u5-p-52",
+      "review": "draft",
+      "level": 2,
+      "text": "How many candles are on the birthday cake?",
+      "meaning_vi": "Có bao nhiêu cây nến trên bánh sinh nhật?",
+      "audio": null,
+      "frame": "How many ___ are on the birthday cake?",
+      "slot_options": [
+        "candles"
+      ],
+      "free_prompt_vi": "Hỏi số nến trên bánh sinh nhật.",
+      "free_required": [
+        [
+          "how many"
+        ],
+        [
+          "candles"
+        ],
+        [
+          "birthday cake"
+        ]
+      ],
+      "free_example": "How many candles are on the birthday cake?"
+    },
+    {
+      "id": "g6-u5-p-53",
+      "review": "draft",
+      "level": 2,
+      "text": "There is so much snow on the road.",
+      "meaning_vi": "Có rất nhiều tuyết trên đường.",
+      "audio": null,
+      "frame": "There is so much ___ on the road.",
+      "slot_options": [
+        "snow"
+      ],
+      "free_prompt_vi": "Nói có rất nhiều tuyết trên đường.",
+      "free_required": [
+        [
+          "there is"
+        ],
+        [
+          "so much"
+        ],
+        [
+          "snow"
+        ],
+        [
+          "road"
+        ]
+      ],
+      "free_example": "There is so much snow on the road."
+    },
+    {
+      "id": "g6-u5-p-54",
+      "review": "draft",
+      "level": 2,
+      "text": "You must take a warm coat when you go hiking.",
+      "meaning_vi": "Bạn phải mang áo khoác ấm khi đi bộ đường dài.",
+      "audio": null,
+      "frame": "You must take a warm ___ when you go hiking.",
+      "slot_options": [
+        "coat"
+      ],
+      "free_prompt_vi": "Nói phải mang áo khoác ấm khi đi bộ đường dài.",
+      "free_required": [
+        [
+          "must take"
+        ],
+        [
+          "warm coat"
+        ],
+        [
+          "hiking"
+        ]
+      ],
+      "free_example": "You must take a warm coat when you go hiking."
+    },
+    {
+      "id": "g6-u5-p-55",
+      "review": "draft",
+      "level": 2,
+      "text": "You mustn't forget to bring a compass.",
+      "meaning_vi": "Bạn không được quên mang theo la bàn.",
+      "audio": null,
+      "frame": "You mustn't forget to bring a ___.",
+      "slot_options": [
+        "compass"
+      ],
+      "free_prompt_vi": "Nhắc bạn không được quên mang la bàn.",
+      "free_required": [
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "forget"
+        ],
+        [
+          "bring"
+        ],
+        [
+          "compass"
+        ]
+      ],
+      "free_example": "You mustn't forget to bring a compass."
+    },
+    {
+      "id": "g6-u5-p-56",
+      "review": "draft",
+      "level": 2,
+      "text": "You mustn't talk loudly in the library.",
+      "meaning_vi": "Bạn không được nói to trong thư viện.",
+      "audio": null,
+      "frame": "You mustn't talk loudly in the ___.",
+      "slot_options": [
+        "library"
+      ],
+      "free_prompt_vi": "Nói không được nói to trong thư viện.",
+      "free_required": [
+        [
+          "mustn't",
+          "must not"
+        ],
+        [
+          "talk loudly"
+        ],
+        [
+          "library"
+        ]
+      ],
+      "free_example": "You mustn't talk loudly in the library."
+    },
+    {
+      "id": "g6-u5-p-57",
+      "review": "draft",
+      "level": 2,
+      "text": "You must follow the rules of the Geography Club.",
+      "meaning_vi": "Bạn phải tuân theo nội quy câu lạc bộ Địa lý.",
+      "audio": null,
+      "frame": "You must follow the ___ of the Geography Club.",
+      "slot_options": [
+        "rules"
+      ],
+      "free_prompt_vi": "Nói phải tuân theo nội quy câu lạc bộ Địa lý.",
+      "free_required": [
+        [
+          "must follow"
+        ],
+        [
+          "rules"
+        ],
+        [
+          "geography club"
+        ]
+      ],
+      "free_example": "You must follow the rules of the Geography Club."
+    },
+    {
+      "id": "g6-u5-p-58",
+      "review": "draft",
+      "level": 3,
+      "text": "The best way to reach Angel Falls is by air.",
+      "meaning_vi": "Cách tốt nhất để đến Angel Falls là bằng đường hàng không.",
+      "audio": null,
+      "frame": "The best way to reach Angel Falls is by ___.",
+      "slot_options": [
+        "air"
+      ],
+      "free_prompt_vi": "Nói cách tốt nhất để đến Angel Falls là bằng đường hàng không.",
+      "free_required": [
+        [
+          "best way"
+        ],
+        [
+          "angel falls"
+        ],
+        [
+          "by air"
+        ]
+      ],
+      "free_example": "The best way to reach Angel Falls is by air."
+    },
+    {
+      "id": "g6-u5-p-59",
+      "review": "draft",
+      "level": 3,
+      "text": "You can explore natural caves in Trang An on foot.",
+      "meaning_vi": "Bạn có thể đi bộ khám phá các hang động tự nhiên ở Tràng An.",
+      "audio": null,
+      "frame": "You can explore natural ___ in Trang An on foot.",
+      "slot_options": [
+        "caves"
+      ],
+      "free_prompt_vi": "Nói có thể đi bộ khám phá hang động Tràng An.",
+      "free_required": [
+        [
+          "can explore"
+        ],
+        [
+          "caves"
+        ],
+        [
+          "trang an"
+        ],
+        [
+          "on foot"
+        ]
+      ],
+      "free_example": "You can explore natural caves in Trang An on foot."
+    },
+    {
+      "id": "g6-u5-p-60",
+      "review": "draft",
+      "level": 2,
+      "text": "I need some information about train times.",
+      "meaning_vi": "Tôi cần một số thông tin về giờ tàu.",
+      "audio": null,
+      "frame": "I need some information about train ___.",
+      "slot_options": [
+        "times"
+      ],
+      "free_prompt_vi": "Nói cần thông tin về giờ tàu.",
+      "free_required": [
+        [
+          "need"
+        ],
+        [
+          "some information"
+        ],
+        [
+          "train times"
+        ]
+      ],
+      "free_example": "I need some information about train times."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "g6-u5-d-1",
+      "review": "draft",
+      "level": 1,
+      "title": "Planning a trip",
+      "title_vi": "Lên kế hoạch chuyến đi",
+      "roles": [
+        "Mai",
+        "Nam"
+      ],
+      "turns": [
+        {
+          "speaker": "Mai",
+          "text": "Let's go to the beach this Sunday.",
+          "hint_vi": "Chủ nhật này chúng ta hãy đi biển nhé.",
+          "audio": null
+        },
+        {
+          "speaker": "Nam",
+          "text": "That's a good idea.",
+          "hint_vi": "Ý hay đấy.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "What time can we meet?",
+          "hint_vi": "Chúng ta có thể gặp nhau lúc mấy giờ?",
+          "audio": null
+        },
+        {
+          "speaker": "Nam",
+          "text": "How about eight o'clock?",
+          "hint_vi": "Tám giờ thì sao?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Where shall we meet?",
+          "hint_vi": "Chúng ta sẽ gặp nhau ở đâu?",
+          "audio": null
+        },
+        {
+          "speaker": "Nam",
+          "text": "Let's meet at the school gate.",
+          "hint_vi": "Hãy gặp nhau ở cổng trường.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g6-u5-d-2",
+      "review": "draft",
+      "level": 2,
+      "title": "Packing for a hike",
+      "title_vi": "Chuẩn bị đồ leo núi",
+      "roles": [
+        "Lucy",
+        "Minh"
+      ],
+      "turns": [
+        {
+          "speaker": "Lucy",
+          "text": "What should we bring for the hike?",
+          "hint_vi": "Chúng ta nên mang gì cho chuyến đi bộ đường dài?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "We need some water and a map.",
+          "hint_vi": "Chúng ta cần một ít nước và một bản đồ.",
+          "audio": null
+        },
+        {
+          "speaker": "Lucy",
+          "text": "Do you have any plasters?",
+          "hint_vi": "Bạn có băng cá nhân không?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "Yes, I have a few in my backpack.",
+          "hint_vi": "Có, tôi có vài miếng trong ba lô.",
+          "audio": null
+        },
+        {
+          "speaker": "Lucy",
+          "text": "How much water do we need?",
+          "hint_vi": "Chúng ta cần bao nhiêu nước?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "Let's bring two bottles each.",
+          "hint_vi": "Mỗi người hãy mang hai chai nhé.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g6-u5-d-3",
+      "review": "draft",
+      "level": 2,
+      "title": "At the national park",
+      "title_vi": "Ở vườn quốc gia",
+      "roles": [
+        "Guide",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Guide",
+          "text": "You must stay on the path.",
+          "hint_vi": "Các em phải đi trên lối đi.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Can we pick flowers here?",
+          "hint_vi": "Chúng em có thể hái hoa ở đây không?",
+          "audio": null
+        },
+        {
+          "speaker": "Guide",
+          "text": "No, you mustn't pick flowers.",
+          "hint_vi": "Không, các em không được hái hoa.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Can we take photos?",
+          "hint_vi": "Chúng em có thể chụp ảnh không?",
+          "audio": null
+        },
+        {
+          "speaker": "Guide",
+          "text": "Yes, but you mustn't feed wild animals.",
+          "hint_vi": "Có, nhưng các em không được cho động vật hoang dã ăn.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "OK. We'll follow the rules.",
+          "hint_vi": "Vâng. Chúng em sẽ tuân thủ các quy định.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g6-u5-d-4",
+      "review": "draft",
+      "level": 3,
+      "title": "A place to visit",
+      "title_vi": "Một địa điểm tham quan",
+      "roles": [
+        "Alex",
+        "Lan"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "Where do you want to go next summer?",
+          "hint_vi": "Bạn muốn đi đâu vào mùa hè tới?",
+          "audio": null
+        },
+        {
+          "speaker": "Lan",
+          "text": "I want to visit Ha Long Bay.",
+          "hint_vi": "Tôi muốn thăm Vịnh Hạ Long.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What can we see there?",
+          "hint_vi": "Chúng ta có thể thấy gì ở đó?",
+          "audio": null
+        },
+        {
+          "speaker": "Lan",
+          "text": "We can see many islands and beautiful caves.",
+          "hint_vi": "Chúng ta có thể thấy nhiều hòn đảo và hang động đẹp.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What should we bring for the trip?",
+          "hint_vi": "Chúng ta nên mang gì cho chuyến đi?",
+          "audio": null
+        },
+        {
+          "speaker": "Lan",
+          "text": "We should bring sun cream and some water.",
+          "hint_vi": "Chúng ta nên mang kem chống nắng và một ít nước.",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "g6-u5-r-1",
+      "review": "draft",
+      "level": 1,
+      "title": "Weekend plans",
+      "situation_vi": "Cùng bạn lên kế hoạch đi chơi cuối tuần.",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Make a plan for a trip.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Where shall we go this weekend?",
+          "expect_any": [
+            "beach",
+            "lake",
+            "park",
+            "forest"
+          ],
+          "hint": "Let's go to the beach."
+        },
+        {
+          "bot": "What day shall we go?",
+          "expect_any": [
+            "saturday",
+            "sunday"
+          ],
+          "hint": "Let's go on Sunday."
+        },
+        {
+          "bot": "What time can we meet?",
+          "expect_any": [
+            "eight",
+            "nine",
+            "seven",
+            "ten"
+          ],
+          "hint": "We can meet at eight o'clock."
+        },
+        {
+          "bot": "Where shall we meet?",
+          "expect_any": [
+            "school gate",
+            "bus stop",
+            "park entrance"
+          ],
+          "hint": "Let's meet at the school gate."
+        }
+      ],
+      "closing": "Great! See you on Sunday."
+    },
+    {
+      "id": "g6-u5-r-2",
+      "review": "draft",
+      "level": 2,
+      "title": "Pack your backpack",
+      "situation_vi": "Chuẩn bị hành lý cùng bạn trước chuyến đi.",
+      "bot_name": "Lucy",
+      "ai_role": "friend",
+      "goal": "Talk about travel items and quantities.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What should we bring to find our way?",
+          "expect_any": [
+            "compass",
+            "map"
+          ],
+          "hint": "We should bring a map."
+        },
+        {
+          "bot": "How many bottles of water do you need?",
+          "expect_any": [
+            "one",
+            "two",
+            "three",
+            "four"
+          ],
+          "hint": "I need two bottles of water."
+        },
+        {
+          "bot": "What can we use for a small cut?",
+          "expect_any": [
+            "plaster",
+            "plasters"
+          ],
+          "hint": "We can use a plaster."
+        },
+        {
+          "bot": "What should we wear for a long walk?",
+          "expect_any": [
+            "walking boots",
+            "boots",
+            "shoes"
+          ],
+          "hint": "We should wear walking boots."
+        }
+      ],
+      "closing": "Thanks! Now we are ready for our trip."
+    },
+    {
+      "id": "g6-u5-r-3",
+      "review": "draft",
+      "level": 2,
+      "title": "Park rules",
+      "situation_vi": "Hỏi và trả lời về quy định ở vườn quốc gia.",
+      "bot_name": "Guide",
+      "ai_role": "park guide",
+      "goal": "Use must and mustn't to talk about rules.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What must we do to stay safe?",
+          "expect_any": [
+            "follow the guide",
+            "follow the rules",
+            "stay on the path"
+          ],
+          "hint": "We must stay on the path."
+        },
+        {
+          "bot": "Can we start a fire in the forest?",
+          "expect_any": [
+            "mustn't start a fire",
+            "must not start a fire"
+          ],
+          "hint": "No, we mustn't start a fire."
+        },
+        {
+          "bot": "What mustn't we do to the flowers?",
+          "expect_any": [
+            "pick flowers",
+            "pick the flowers"
+          ],
+          "hint": "We mustn't pick flowers."
+        },
+        {
+          "bot": "What must we do with our rubbish?",
+          "expect_any": [
+            "take it home",
+            "use a bin",
+            "put it in a bin"
+          ],
+          "hint": "We must put it in a bin."
+        }
+      ],
+      "closing": "Thank you for following the park rules."
+    },
+    {
+      "id": "g6-u5-r-4",
+      "review": "draft",
+      "level": 3,
+      "title": "Travel interview",
+      "situation_vi": "Giới thiệu một danh lam thắng cảnh và chuẩn bị chuyến đi.",
+      "bot_name": "Alex",
+      "ai_role": "visitor",
+      "goal": "Describe a destination and give travel advice.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Which place in Viet Nam do you want to visit?",
+          "expect_any": [
+            "ha long bay",
+            "phu quoc",
+            "sa pa",
+            "nha trang"
+          ],
+          "hint": "I want to visit Ha Long Bay."
+        },
+        {
+          "bot": "What can we see there?",
+          "expect_any": [
+            "islands",
+            "caves",
+            "beaches",
+            "mountains",
+            "waterfalls"
+          ],
+          "hint": "We can see many islands and caves."
+        },
+        {
+          "bot": "What should we bring on a sunny day?",
+          "expect_any": [
+            "sun cream",
+            "water",
+            "a hat",
+            "sunscreen"
+          ],
+          "hint": "We should bring sun cream and water."
+        },
+        {
+          "bot": "What must visitors do to protect the place?",
+          "expect_any": [
+            "keep it clean",
+            "follow the rules",
+            "use a bin",
+            "take rubbish home"
+          ],
+          "hint": "Visitors must keep it clean."
+        }
+      ],
+      "closing": "That sounds like a lovely trip. Thank you!"
+    }
+  ]
+}

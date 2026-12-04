@@ -115,6 +115,7 @@ h2 { font-size: 19px; margin: 24px 0 10px; }
 .w-ok::before { content: "✓ "; }
 .w-miss { background: var(--miss-soft); color: var(--miss); padding: 2px 8px; border-radius: 8px; text-decoration: underline dotted; }
 .w-miss::before { content: "? "; }
+.w-name { padding: 2px 8px; border-radius: 8px; border: 1px dashed currentColor; opacity: .75; font-style: italic; }
 .heard { color: var(--muted); font-size: 15px; }
 .warn { color: var(--miss); font-weight: 600; }
 .self-check { background: var(--brand-soft); border-radius: 12px; padding: 8px 12px; }

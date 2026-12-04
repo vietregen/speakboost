@@ -18,6 +18,9 @@ const SPELLING = [
   [/\bgray\b/g, 'grey'], [/\blamppost/g, 'lamp post'], [/\bgreen grocer/g, 'greengrocer'],
   // "Tết": máy hay viết thành Ted / Tat / Tets (không có trong bài nào với nghĩa khác).
   [/\b(ted|tat|tets|teth|tett)\b/g, 'tet'],
+  // Địa danh máy hay viết liền: Halong → ha long (để khớp với câu mẫu viết rời).
+  [/\bhalong\b/g, 'ha long'], [/\bphuquoc\b/g, 'phu quoc'], [/\bsapa\b/g, 'sa pa'], [/\bnhatrang\b/g, 'nha trang'], [/\bhanoi\b/g, 'ha noi'],
+  [/\bdanang\b/g, 'da nang'], [/\bhoian\b/g, 'hoi an'], [/\bdalat\b/g, 'da lat'], [/\bcatba\b/g, 'cat ba'], [/\bphongnha\b/g, 'phong nha'],
 ];
 
 // Máy nhận diện hay viết số bằng chữ số ("7:00", "2", "7 a.m.") trong khi câu mẫu viết bằng chữ ("seven").
@@ -58,10 +61,39 @@ const hasPhrase = (hay, phrase) => {
   return p.length > 0 && (' ' + hay + ' ').includes(' ' + p + ' ');
 };
 
-// Dóng hàng LCS giữa từ mục tiêu và từ nghe được.
+// ĐỊA DANH VIỆT NAM (04/12/2026, Lớp 6 Unit 5): máy nhận diện tiếng Anh gần như không ghi đúng các tên này
+// ("Ganh Da Dia is in Phu Yen" có 5/6 chữ là tên riêng), học sinh đọc đúng vẫn bị chấm thấp và kẹt.
+// Quy tắc: chữ thuộc địa danh trong câu mẫu KHÔNG bị tính là thiếu; chỉ chấm các chữ tiếng Anh còn lại.
+// Chữ tiếng Anh đi kèm (Bay, Island, Mount) vẫn được chấm. Viết dạng không dấu, thường, cách chữ như normalize().
+export const VN_NAMES = ['ha long', 'ganh da dia', 'phu yen', 'fansipan', 'lao cai', 'ban gioc', 'cao bang', 'phong nha', 'tuan chau',
+  'mui ne', 'phu quoc', 'ly son', 'trang an', 'sa pa', 'nha trang', 'da nang', 'hoi an', 'ha noi', 'ha giang', 'ninh binh', 'quang ninh',
+  'quang binh', 'con dao', 'cat ba', 'bai tu long', 'tam coc', 'ba be', 'cuc phuong', 'phu tho', 'da lat'];
+const NAME_TOKENS = VN_NAMES.map((n) => n.split(' '));
+// Vị trí các chữ thuộc địa danh trong một dãy chữ.
+function nameMask(t) {
+  const mask = new Array(t.length).fill(false);
+  for (const n of NAME_TOKENS) {
+    for (let i = 0; i + n.length <= t.length; i++) {
+      if (n.every((w, k) => t[i + k] === w)) for (let k = 0; k < n.length; k++) mask[i + k] = true;
+    }
+  }
+  return mask;
+}
+const isNamePhrase = (phrase) => { const p = tokens(phrase); return p.length > 0 && nameMask(p).some(Boolean); };
+
+// Dóng hàng LCS giữa từ mục tiêu và từ nghe được. Chữ thuộc địa danh Việt Nam được bỏ qua khi chấm (xem VN_NAMES).
 export function compareSentence(target, heard) {
-  const t = tokens(target);
-  const h = tokens(heard);
+  const all = tokens(target);
+  const mask = nameMask(all);
+  const scored = all.filter((_, k) => !mask[k]);
+  const r = compareTokens(scored.length ? scored : all, tokens(heard));
+  if (!scored.length || scored.length === all.length) return r;
+  let j = 0;
+  const words = all.map((w, k) => (mask[k] ? { word: w, heard: true, name: true } : r.words[j++]));
+  return { words, missing: r.missing, ratio: r.ratio };
+}
+
+function compareTokens(t, h) {
   const dp = Array.from({ length: t.length + 1 }, () => new Array(h.length + 1).fill(0));
   for (let i = t.length - 1; i >= 0; i--) {
     for (let j = h.length - 1; j >= 0; j--) {
@@ -163,6 +195,7 @@ export function checkRequired(groups, alternatives) {
     const hay = normalize(alt);
     const words = hay.split(' ');
     const result = groups.map((group) =>
+      group.some((term) => isNamePhrase(term)) ||   // nhóm là địa danh Việt Nam: không bắt buộc (xem VN_NAMES)
       group.some((term) =>
         term.startsWith('*')
           ? words.some((w) => w.length > term.length + 1 && w.endsWith(term.slice(1)))
