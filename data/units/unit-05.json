@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema_version": 1,
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null,
+    "status": "approved",
+    "reviewed_by": "Giáo viên (điền tên khi lưu trữ)",
+    "reviewed_at": "2026-12-05",
     "book": "Global Success 6",
     "grade": 6,
     "unit": 5,
     "title": "Natural Wonders of Viet Nam",
     "title_vi": "Những kỳ quan thiên nhiên Việt Nam",
-    "version": "1.0.0-draft",
+    "version": "1.0.0",
     "note": "Nguồn: Unit 5 - K6 Global Success_HS.pdf, trang 1–3, 7–14. Từ vựng chính; câu và hội thoại biên soạn mới. Không nói qua tranh.",
     "display_label": "Lớp 6 · Unit 5"
   },
@@ -33,7 +33,7 @@
   "vocabulary": [
     {
       "id": "g6-u5-v-01",
-      "review": "draft",
+      "review": "approved",
       "word": "backpack",
       "ipa": "/ˈbækpæk/",
       "meaning_vi": "ba lô",
@@ -46,7 +46,7 @@
     },
     {
       "id": "g6-u5-v-02",
-      "review": "draft",
+      "review": "approved",
       "word": "beach",
       "ipa": "/biːtʃ/",
       "meaning_vi": "bãi biển",
@@ -59,7 +59,7 @@
     },
     {
       "id": "g6-u5-v-03",
-      "review": "draft",
+      "review": "approved",
       "word": "cave",
       "ipa": "/keɪv/",
       "meaning_vi": "hang động",
@@ -72,7 +72,7 @@
     },
     {
       "id": "g6-u5-v-04",
-      "review": "draft",
+      "review": "approved",
       "word": "compass",
       "ipa": "/ˈkʌmpəs/",
       "meaning_vi": "la bàn",
@@ -85,7 +85,7 @@
     },
     {
       "id": "g6-u5-v-05",
-      "review": "draft",
+      "review": "approved",
       "word": "desert",
       "ipa": "/ˈdezət/",
       "meaning_vi": "sa mạc",
@@ -98,7 +98,7 @@
     },
     {
       "id": "g6-u5-v-06",
-      "review": "draft",
+      "review": "approved",
       "word": "forest",
       "ipa": "/ˈfɒrɪst/",
       "meaning_vi": "rừng",
@@ -111,7 +111,7 @@
     },
     {
       "id": "g6-u5-v-07",
-      "review": "draft",
+      "review": "approved",
       "word": "island",
       "ipa": "/ˈaɪlənd/",
       "meaning_vi": "hòn đảo",
@@ -124,7 +124,7 @@
     },
     {
       "id": "g6-u5-v-08",
-      "review": "draft",
+      "review": "approved",
       "word": "lake",
       "ipa": "/leɪk/",
       "meaning_vi": "hồ",
@@ -137,7 +137,7 @@
     },
     {
       "id": "g6-u5-v-09",
-      "review": "draft",
+      "review": "approved",
       "word": "mountain",
       "ipa": "/ˈmaʊntən/",
       "meaning_vi": "núi",
@@ -150,7 +150,7 @@
     },
     {
       "id": "g6-u5-v-10",
-      "review": "draft",
+      "review": "approved",
       "word": "painkiller",
       "ipa": "/ˈpeɪnkɪlə/",
       "meaning_vi": "thuốc giảm đau",
@@ -163,7 +163,7 @@
     },
     {
       "id": "g6-u5-v-11",
-      "review": "draft",
+      "review": "approved",
       "word": "plaster",
       "ipa": "/ˈplɑːstə/",
       "meaning_vi": "băng dán cá nhân",
@@ -176,7 +176,7 @@
     },
     {
       "id": "g6-u5-v-12",
-      "review": "draft",
+      "review": "approved",
       "word": "river",
       "ipa": "/ˈrɪvə/",
       "meaning_vi": "sông",
@@ -189,7 +189,7 @@
     },
     {
       "id": "g6-u5-v-13",
-      "review": "draft",
+      "review": "approved",
       "word": "scissors",
       "ipa": "/ˈsɪzəz/",
       "meaning_vi": "cái kéo",
@@ -202,7 +202,7 @@
     },
     {
       "id": "g6-u5-v-14",
-      "review": "draft",
+      "review": "approved",
       "word": "sleeping bag",
       "ipa": "/ˈsliːpɪŋ bæɡ/",
       "meaning_vi": "túi ngủ",
@@ -215,7 +215,7 @@
     },
     {
       "id": "g6-u5-v-15",
-      "review": "draft",
+      "review": "approved",
       "word": "sun cream",
       "ipa": "/ˈsʌn kriːm/",
       "meaning_vi": "kem chống nắng",
@@ -228,7 +228,7 @@
     },
     {
       "id": "g6-u5-v-16",
-      "review": "draft",
+      "review": "approved",
       "word": "valley",
       "ipa": "/ˈvæli/",
       "meaning_vi": "thung lũng",
@@ -241,7 +241,7 @@
     },
     {
       "id": "g6-u5-v-17",
-      "review": "draft",
+      "review": "approved",
       "word": "walking boots",
       "ipa": "/ˈwɔːkɪŋ buːts/",
       "meaning_vi": "giày đi bộ đường dài, giày leo núi",
@@ -254,7 +254,7 @@
     },
     {
       "id": "g6-u5-v-18",
-      "review": "draft",
+      "review": "approved",
       "word": "waterfall",
       "ipa": "/ˈwɔːtəfɔːl/",
       "meaning_vi": "thác nước",
@@ -269,7 +269,7 @@
   "patterns": [
     {
       "id": "g6-u5-p-01",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Ha Long Bay has many islands.",
       "meaning_vi": "Vịnh Hạ Long có nhiều đảo.",
@@ -299,7 +299,7 @@
     },
     {
       "id": "g6-u5-p-02",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "The scenery in Ha Long Bay is wonderful.",
       "meaning_vi": "Phong cảnh ở Vịnh Hạ Long thật tuyệt vời.",
@@ -331,7 +331,7 @@
     },
     {
       "id": "g6-u5-p-03",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Ganh Da Dia is in Phu Yen.",
       "meaning_vi": "Gành Đá Đĩa nằm ở Phú Yên.",
@@ -356,7 +356,7 @@
     },
     {
       "id": "g6-u5-p-04",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Ganh Da Dia has amazing rock columns.",
       "meaning_vi": "Gành Đá Đĩa có những cột đá tuyệt đẹp.",
@@ -378,7 +378,7 @@
     },
     {
       "id": "g6-u5-p-05",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Mount Fansipan is in Lao Cai.",
       "meaning_vi": "Núi Fansipan nằm ở Lào Cai.",
@@ -403,7 +403,7 @@
     },
     {
       "id": "g6-u5-p-06",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Ban Gioc is a waterfall in Cao Bang.",
       "meaning_vi": "Bản Giốc là một thác nước ở Cao Bằng.",
@@ -428,7 +428,7 @@
     },
     {
       "id": "g6-u5-p-07",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Phong Nha is a famous cave.",
       "meaning_vi": "Phong Nha là một hang động nổi tiếng.",
@@ -450,7 +450,7 @@
     },
     {
       "id": "g6-u5-p-08",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Please give me the compass.",
       "meaning_vi": "Làm ơn đưa cho tôi chiếc la bàn.",
@@ -474,7 +474,7 @@
     },
     {
       "id": "g6-u5-p-09",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I need some sun cream today.",
       "meaning_vi": "Hôm nay tôi cần một ít kem chống nắng.",
@@ -502,7 +502,7 @@
     },
     {
       "id": "g6-u5-p-10",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "A sleeping bag is useful for camping.",
       "meaning_vi": "Túi ngủ hữu ích khi đi cắm trại.",
@@ -527,7 +527,7 @@
     },
     {
       "id": "g6-u5-p-11",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I put my things in my backpack.",
       "meaning_vi": "Tôi bỏ đồ vào ba lô.",
@@ -552,7 +552,7 @@
     },
     {
       "id": "g6-u5-p-12",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I need a plaster for my foot.",
       "meaning_vi": "Tôi cần một miếng băng cá nhân cho bàn chân.",
@@ -577,7 +577,7 @@
     },
     {
       "id": "g6-u5-p-13",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "There is a big cave in this area.",
       "meaning_vi": "Có một hang động lớn ở khu vực này.",
@@ -604,7 +604,7 @@
     },
     {
       "id": "g6-u5-p-14",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I have a few questions for you.",
       "meaning_vi": "Tôi có một vài câu hỏi dành cho bạn.",
@@ -629,7 +629,7 @@
     },
     {
       "id": "g6-u5-p-15",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Australia has many natural wonders.",
       "meaning_vi": "Úc có nhiều kỳ quan thiên nhiên.",
@@ -654,7 +654,7 @@
     },
     {
       "id": "g6-u5-p-16",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "There is not much rain in summer.",
       "meaning_vi": "Không có nhiều mưa vào mùa hè.",
@@ -683,7 +683,7 @@
     },
     {
       "id": "g6-u5-p-17",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We have very little time before the train leaves.",
       "meaning_vi": "Chúng ta còn rất ít thời gian trước khi tàu khởi hành.",
@@ -708,7 +708,7 @@
     },
     {
       "id": "g6-u5-p-18",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "How many books are there in your bag?",
       "meaning_vi": "Có bao nhiêu quyển sách trong túi của bạn?",
@@ -735,7 +735,7 @@
     },
     {
       "id": "g6-u5-p-19",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "There isn't any milk in the fridge.",
       "meaning_vi": "Không còn chút sữa nào trong tủ lạnh.",
@@ -766,7 +766,7 @@
     },
     {
       "id": "g6-u5-p-20",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "How much sugar do you need for your tea?",
       "meaning_vi": "Bạn cần bao nhiêu đường cho trà?",
@@ -791,7 +791,7 @@
     },
     {
       "id": "g6-u5-p-21",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We need some new furniture for the house.",
       "meaning_vi": "Chúng ta cần một số đồ nội thất mới cho ngôi nhà.",
@@ -816,7 +816,7 @@
     },
     {
       "id": "g6-u5-p-22",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You must leave the hotel room before noon.",
       "meaning_vi": "Bạn phải rời phòng khách sạn trước buổi trưa.",
@@ -841,7 +841,7 @@
     },
     {
       "id": "g6-u5-p-23",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You mustn't make noise in the museum.",
       "meaning_vi": "Bạn không được làm ồn trong bảo tàng.",
@@ -869,7 +869,7 @@
     },
     {
       "id": "g6-u5-p-24",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We must arrive on time.",
       "meaning_vi": "Chúng ta phải đến đúng giờ.",
@@ -891,7 +891,7 @@
     },
     {
       "id": "g6-u5-p-25",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We mustn't pick flowers in the school garden.",
       "meaning_vi": "Chúng ta không được hái hoa trong vườn trường.",
@@ -917,7 +917,7 @@
     },
     {
       "id": "g6-u5-p-26",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Let's go for a picnic this Sunday.",
       "meaning_vi": "Chủ nhật này chúng ta đi dã ngoại nhé.",
@@ -943,7 +943,7 @@
     },
     {
       "id": "g6-u5-p-27",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What time can we meet?",
       "meaning_vi": "Chúng ta có thể gặp nhau lúc mấy giờ?",
@@ -965,7 +965,7 @@
     },
     {
       "id": "g6-u5-p-28",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "How about nine o'clock?",
       "meaning_vi": "Chín giờ thì sao?",
@@ -994,7 +994,7 @@
     },
     {
       "id": "g6-u5-p-29",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You must travel in a group in the Himalayas.",
       "meaning_vi": "Bạn phải đi theo nhóm ở dãy Himalaya.",
@@ -1019,7 +1019,7 @@
     },
     {
       "id": "g6-u5-p-30",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You must bring only necessary things.",
       "meaning_vi": "Bạn chỉ được mang những đồ cần thiết.",
@@ -1044,7 +1044,7 @@
     },
     {
       "id": "g6-u5-p-31",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You mustn't litter in the mountains.",
       "meaning_vi": "Bạn không được xả rác trên núi.",
@@ -1070,7 +1070,7 @@
     },
     {
       "id": "g6-u5-p-32",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Ha Long Bay is famous for its beautiful islands.",
       "meaning_vi": "Vịnh Hạ Long nổi tiếng với những hòn đảo đẹp.",
@@ -1095,7 +1095,7 @@
     },
     {
       "id": "g6-u5-p-33",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Tuan Chau attracts tourists with its beautiful beaches.",
       "meaning_vi": "Tuần Châu thu hút du khách nhờ những bãi biển đẹp.",
@@ -1120,7 +1120,7 @@
     },
     {
       "id": "g6-u5-p-34",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You can enjoy seafood in Ha Long Bay.",
       "meaning_vi": "Bạn có thể thưởng thức hải sản ở Vịnh Hạ Long.",
@@ -1145,7 +1145,7 @@
     },
     {
       "id": "g6-u5-p-35",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Mui Ne is popular for its amazing landscapes.",
       "meaning_vi": "Mũi Né nổi tiếng với cảnh quan tuyệt đẹp.",
@@ -1170,7 +1170,7 @@
     },
     {
       "id": "g6-u5-p-36",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The sand in Mui Ne has different colours.",
       "meaning_vi": "Cát ở Mũi Né có nhiều màu khác nhau.",
@@ -1200,7 +1200,7 @@
     },
     {
       "id": "g6-u5-p-37",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You can ride a bike down the slopes in Mui Ne.",
       "meaning_vi": "Bạn có thể đạp xe xuống các sườn dốc ở Mũi Né.",
@@ -1226,7 +1226,7 @@
     },
     {
       "id": "g6-u5-p-38",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The best time to visit the sand dunes is early in the morning.",
       "meaning_vi": "Thời điểm tốt nhất để thăm đồi cát là sáng sớm.",
@@ -1254,7 +1254,7 @@
     },
     {
       "id": "g6-u5-p-39",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What do you know about Phu Quoc Island?",
       "meaning_vi": "Bạn biết gì về đảo Phú Quốc?",
@@ -1276,7 +1276,7 @@
     },
     {
       "id": "g6-u5-p-40",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Can tourists visit fishing villages in Phu Quoc?",
       "meaning_vi": "Du khách có thể thăm làng chài ở Phú Quốc không?",
@@ -1301,7 +1301,7 @@
     },
     {
       "id": "g6-u5-p-41",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Can you play water sports in Phu Quoc?",
       "meaning_vi": "Bạn có thể chơi thể thao dưới nước ở Phú Quốc không?",
@@ -1326,7 +1326,7 @@
     },
     {
       "id": "g6-u5-p-42",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "There isn't much milk left in the fridge.",
       "meaning_vi": "Không còn nhiều sữa trong tủ lạnh.",
@@ -1357,7 +1357,7 @@
     },
     {
       "id": "g6-u5-p-43",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "You mustn't take too much luggage on your trip.",
       "meaning_vi": "Bạn không được mang quá nhiều hành lý trong chuyến đi.",
@@ -1383,7 +1383,7 @@
     },
     {
       "id": "g6-u5-p-44",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Take some plasters with you in case you get hurt.",
       "meaning_vi": "Hãy mang theo vài miếng băng cá nhân phòng khi bị thương.",
@@ -1411,7 +1411,7 @@
     },
     {
       "id": "g6-u5-p-45",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Could you pass me some salt, please?",
       "meaning_vi": "Bạn có thể đưa cho tôi một ít muối được không?",
@@ -1438,7 +1438,7 @@
     },
     {
       "id": "g6-u5-p-46",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You must fasten your seat belt in a car.",
       "meaning_vi": "Bạn phải thắt dây an toàn khi đi ô tô.",
@@ -1463,7 +1463,7 @@
     },
     {
       "id": "g6-u5-p-47",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Angel Falls is the highest waterfall in the world.",
       "meaning_vi": "Angel Falls là thác nước cao nhất thế giới.",
@@ -1488,7 +1488,7 @@
     },
     {
       "id": "g6-u5-p-48",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Trang An has limestone mountains, forests and rice fields.",
       "meaning_vi": "Tràng An có núi đá vôi, rừng và những cánh đồng lúa.",
@@ -1516,7 +1516,7 @@
     },
     {
       "id": "g6-u5-p-49",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I would like a little tea.",
       "meaning_vi": "Tôi muốn một ít trà.",
@@ -1544,7 +1544,7 @@
     },
     {
       "id": "g6-u5-p-50",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "A lot of people visit Ly Son Island in summer.",
       "meaning_vi": "Nhiều người đến đảo Lý Sơn vào mùa hè.",
@@ -1573,7 +1573,7 @@
     },
     {
       "id": "g6-u5-p-51",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "There are some wonderful camping sites in our area.",
       "meaning_vi": "Có một số địa điểm cắm trại tuyệt vời ở khu vực chúng tôi.",
@@ -1598,7 +1598,7 @@
     },
     {
       "id": "g6-u5-p-52",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "How many candles are on the birthday cake?",
       "meaning_vi": "Có bao nhiêu cây nến trên bánh sinh nhật?",
@@ -1623,7 +1623,7 @@
     },
     {
       "id": "g6-u5-p-53",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "There is so much snow on the road.",
       "meaning_vi": "Có rất nhiều tuyết trên đường.",
@@ -1651,7 +1651,7 @@
     },
     {
       "id": "g6-u5-p-54",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You must take a warm coat when you go hiking.",
       "meaning_vi": "Bạn phải mang áo khoác ấm khi đi bộ đường dài.",
@@ -1676,7 +1676,7 @@
     },
     {
       "id": "g6-u5-p-55",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You mustn't forget to bring a compass.",
       "meaning_vi": "Bạn không được quên mang theo la bàn.",
@@ -1705,7 +1705,7 @@
     },
     {
       "id": "g6-u5-p-56",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You mustn't talk loudly in the library.",
       "meaning_vi": "Bạn không được nói to trong thư viện.",
@@ -1731,7 +1731,7 @@
     },
     {
       "id": "g6-u5-p-57",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You must follow the rules of the Geography Club.",
       "meaning_vi": "Bạn phải tuân theo nội quy câu lạc bộ Địa lý.",
@@ -1756,7 +1756,7 @@
     },
     {
       "id": "g6-u5-p-58",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The best way to reach Angel Falls is by air.",
       "meaning_vi": "Cách tốt nhất để đến Angel Falls là bằng đường hàng không.",
@@ -1781,7 +1781,7 @@
     },
     {
       "id": "g6-u5-p-59",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "You can explore natural caves in Trang An on foot.",
       "meaning_vi": "Bạn có thể đi bộ khám phá các hang động tự nhiên ở Tràng An.",
@@ -1809,7 +1809,7 @@
     },
     {
       "id": "g6-u5-p-60",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I need some information about train times.",
       "meaning_vi": "Tôi cần một số thông tin về giờ tàu.",
@@ -1836,7 +1836,7 @@
   "dialogues": [
     {
       "id": "g6-u5-d-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "Planning a trip",
       "title_vi": "Lên kế hoạch chuyến đi",
@@ -1885,7 +1885,7 @@
     },
     {
       "id": "g6-u5-d-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Packing for a hike",
       "title_vi": "Chuẩn bị đồ leo núi",
@@ -1934,7 +1934,7 @@
     },
     {
       "id": "g6-u5-d-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "At the national park",
       "title_vi": "Ở vườn quốc gia",
@@ -1983,7 +1983,7 @@
     },
     {
       "id": "g6-u5-d-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "A place to visit",
       "title_vi": "Một địa điểm tham quan",
@@ -2034,7 +2034,7 @@
   "roleplays": [
     {
       "id": "g6-u5-r-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "Weekend plans",
       "situation_vi": "Cùng bạn lên kế hoạch đi chơi cuối tuần.",
@@ -2085,7 +2085,7 @@
     },
     {
       "id": "g6-u5-r-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Pack your backpack",
       "situation_vi": "Chuẩn bị hành lý cùng bạn trước chuyến đi.",
@@ -2134,7 +2134,7 @@
     },
     {
       "id": "g6-u5-r-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Park rules",
       "situation_vi": "Hỏi và trả lời về quy định ở vườn quốc gia.",
@@ -2182,7 +2182,7 @@
     },
     {
       "id": "g6-u5-r-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "Travel interview",
       "situation_vi": "Giới thiệu một danh lam thắng cảnh và chuẩn bị chuyến đi.",

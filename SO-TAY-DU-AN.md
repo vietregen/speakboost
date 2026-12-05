@@ -89,7 +89,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 |---|---|---|---|---|
 | 1 | Lớp 6 · Unit 1 · My New School | unit-01.json | 60 mục (38 từ, 14 mẫu câu, 4 hội thoại, 4 đóng vai), 5 ảnh | 148 câu |
 | 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 12 ảnh | 223 câu |
-| 5 | Lớp 6 · Unit 5 · Natural Wonders of Viet Nam | unit-05.json | 86 mục (18/60/4/4), 10 ảnh; bản nháp chờ duyệt (04/12/2026) | 150 câu |
+| 5 | Lớp 6 · Unit 5 · Natural Wonders of Viet Nam | unit-05.json | 86 mục (18/60/4/4), 10 ảnh; đã duyệt cả bài (05/12/2026) | 150 câu |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), 14 ảnh (13 hình SVG) | 223 câu |
 | 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 15 ảnh | 220 câu |
 
