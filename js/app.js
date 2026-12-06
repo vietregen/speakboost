@@ -29,6 +29,8 @@ const ACTIVITIES = [
 
 const level = () => P.getLevel();
 const U = () => unit.meta.unit;
+// Sao của mục khi luyện ở mức đang học (đúng như bài giao và mở khóa tính), không lấy sao của mức khác.
+const lvStars = (id) => P.levelStars(U(), id, level());
 const meta = (activity, item) => ({ unit: U(), activity, item, level: level() });
 const items = (section) => C.visibleItems(unit, section, { preview });
 const byLevel = (list) => list.filter((x) => (x.level || 1) <= level());
@@ -477,6 +479,26 @@ function renderLocked(part) {
 }
 
 const SECTION_ROUTE = { vocabulary: '#/vocab', patterns: '#/patterns', dialogues: '#/dialogues', roleplays: '#/roleplays', challenge: '#/challenge', challenge2: '#/challenge2' };
+// Đường dẫn mở thẳng một bài (mục `id` của phần `section`, luyện ở mức L).
+function taskHref(section, id, L) {
+  let href = SECTION_ROUTE[section];
+  if (section === 'vocabulary' || section === 'patterns') {
+    const i = items(section).filter((x) => (x.level || 1) <= L).findIndex((x) => x.id === id);
+    if (i > 0) href += `/${i}`;
+  } else if ((section === 'dialogues' || section === 'roleplays') && id) href += `/${encodeURIComponent(id)}`;
+  return href;
+}
+// Các bài thầy cô giao (Unit đang mở) còn chưa đạt. Lớp tự luyện, xem trước hoặc Unit khác: không có.
+function assignmentMissing() {
+  const st = Cloud.student();
+  if (!st || preview || G.isFree(st.assignment)) return [];
+  const a = G.normAssignment(st.assignment);
+  if (a.unit !== U()) return [];
+  if (a.due && new Date() > new Date(`${a.due}T23:59:59.999+07:00`)) return [];   // quá hạn: luyện thêm không tính nữa
+  return G.completion(unit, st.assignment, P.attempts()).missing;
+}
+const taskName = (m) => (m.section.startsWith('challenge') ? m.label
+  : `${G.PART_VI[m.section]}: ${m.label.length > 36 ? `${m.label.slice(0, 34)}…` : m.label}`);
 
 // ---- Bước tiếp theo ----
 // Phụ huynh phản ánh học sinh không biết làm gì tiếp (nhất là xong Chương 2 của SpeakUp không biết sang SpeakBoost).
@@ -488,15 +510,18 @@ function nextStep(L = level()) {
   for (const p of G.PARTS) {
     const s = g.status(L, p);
     if (!s.total || s.complete) continue;
-    const id = g.firstUndone(L, p);
-    let href = SECTION_ROUTE[p];
-    if (p === 'vocabulary' || p === 'patterns') {
-      const i = items(p).filter((x) => (x.level || 1) <= L).findIndex((x) => x.id === id);
-      if (i > 0) href += `/${i}`;
-    } else if ((p === 'dialogues' || p === 'roleplays') && id) href += `/${encodeURIComponent(id)}`;
     const name = G.PART_VI[p];
-    return { level: L, href, label: `${name} ›`,
+    return { level: L, href: taskHref(p, g.firstUndone(L, p), L), label: `${name} ›`,
       note: s.done ? `Phần ${name} còn ${s.need - s.done} bài cần đạt ${stars}.` : `Tiếp theo là phần ${name}.` };
+  }
+  // 06/12/2026: mở mức sau chỉ cần 90% mỗi phần, còn bài thầy cô giao cần ĐỦ mọi bài. Trước đây app báo
+  // "Bạn đã hoàn thành SpeakBoost!" trong khi bài giao còn 124/125 → học sinh không biết còn thiếu bài nào.
+  // Nay: mức này thuộc bài giao mà còn bài chưa đạt → nút dẫn thẳng tới bài đó.
+  const miss = assignmentMissing().filter((m) => m.level === L);
+  if (miss.length) {
+    const m = miss[0];
+    return { level: L, href: taskHref(m.section, m.item, L), label: `${taskName(m)} ›`,
+      note: `Bài thầy cô giao ở ${GR.levelName(L)} còn ${miss.length} bài chưa đạt ${stars}.` };
   }
   const L2 = g.levels[g.levels.indexOf(L) + 1];
   if (L2 && GR.LEVELS[L2]) return { level: L2, href: '#/hub', label: `Sang ${GR.levelName(L2)} ›`, note: `🎉 Bạn đã hoàn thành ${GR.levelName(L)}!` };
@@ -529,15 +554,17 @@ function taskCard() {
   const list = h('div', { hidden: true },
     h('p', { class: 'muted' }, `Mỗi bài cần đạt từ ${stars} khi luyện ở đúng mức. Bạn chọn cấp độ ở trang Unit (nút ‹ trên cùng).`),
     ...a.levels.map((L) => {
+      // 06/12/2026: liệt kê TỪNG bài còn thiếu (kể cả Hội thoại, Đóng vai) kèm số sao đang có ở mức này,
+      // bấm là mở đúng bài đó ở đúng mức. Trước đây chỉ ghi "1 bài Hội thoại" nên học sinh không biết bài nào.
       const miss = c.missing.filter((m) => m.level === L);
-      const groups = {};
-      for (const m of miss) (groups[m.section] = groups[m.section] || []).push(m);
+      const go = (m) => (e) => { e.preventDefault(); goNext({ level: L, href: taskHref(m.section, m.item, L) }); };
       return h('div', {}, h('b', {}, `${GR.levelName(L)}: `), miss.length ? `còn ${miss.length} bài` : h('span', { class: 'task-done' }, 'xong rồi ✓'),
-        miss.length ? h('ul', { class: 'task-list' }, ...Object.entries(groups).map(([s, ms]) =>
-          h('li', {}, h('a', { href: SECTION_ROUTE[s], onclick: () => { if (level() !== L) P.setLevel(L); } }, ms[0].section.startsWith('challenge') ? ms[0].label : `${ms.length} bài ${({ vocabulary: 'Từ vựng', patterns: 'Mẫu câu', dialogues: 'Hội thoại', roleplays: 'Đóng vai' })[s]}`),
-            s === 'vocabulary' || s === 'patterns' ? h('span', { class: 'muted' }, `: ${ms.slice(0, 6).map((m) => m.label).join(', ')}${ms.length > 6 ? '…' : ''}`) : null))) : null);
+        miss.length ? h('ul', { class: 'task-list' }, ...miss.slice(0, 12).map((m) =>
+          h('li', {}, h('a', { href: taskHref(m.section, m.item, L), onclick: go(m) }, taskName(m)),
+            h('span', { class: 'muted' }, m.best ? ` · đang có ${starsText(m.best)} ở ${GR.levelName(L)}` : ` · chưa luyện ở ${GR.levelName(L)}`))),
+          miss.length > 12 ? h('li', { class: 'muted' }, `… và ${miss.length - 12} bài nữa`) : null) : null);
     }));
-  const toggle = h('button', { class: 'link-btn', onclick: () => { list.hidden = !list.hidden; toggle.textContent = list.hidden ? 'Xem bài còn thiếu' : 'Ẩn'; } }, 'Xem bài còn thiếu');
+  const toggle = h('button', { class: 'link-btn', onclick: () => { list.hidden = !list.hidden; toggle.textContent = list.hidden ? 'Xem bài còn thiếu' : 'Ẩn'; if (!list.hidden) list.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } }, 'Xem bài còn thiếu');
   const done = c.done === c.total;
   return h('section', { class: 'card task-card' },
     h('div', { class: 'task-head' },
@@ -662,7 +689,7 @@ function renderVocab(i) {
         : v.emoji ? h('div', { class: 'pic-emoji', role: 'img', 'aria-label': lv === 2 ? 'tranh minh họa' : v.word }, v.emoji) : null,
       wordBox,
       lv < 3 ? h('p', { class: 'example muted' }, '📖 ', v.example) : null,
-      h('p', { class: 'item-stars' }, starsText(P.bestStars(U(), v.id))),
+      h('p', { class: 'item-stars' }, starsText(lvStars(v.id))),
       speakPanel({ text: target, audio: lv === 3 ? null : v.audio, evaluate, meta: meta('vocabulary', v.id) }),
     ),
     pager(k, list.length, (n) => `#/vocab/${n}`),
@@ -718,7 +745,7 @@ function renderPatterns(i) {
 
   root.replaceChildren(shell('Mẫu câu',
     h('div', { class: 'card' }, draftBadge(p), ...body,
-      h('p', { class: 'item-stars' }, starsText(P.bestStars(U(), p.id))),
+      h('p', { class: 'item-stars' }, starsText(lvStars(p.id))),
       speakPanel({ text, audio: p.audio, evaluate, meta: meta('patterns', p.id) })),
     pager(k, list.length, (n) => `#/patterns/${n}`),
   ));
@@ -731,7 +758,7 @@ function renderList(section, title, route, describe) {
     list.length ? h('div', { class: 'list' }, ...list.map((x) =>
       h('a', { class: 'card list-item', href: `#/${route}/${x.id}` },
         h('div', {}, h('b', {}, x.title), draftBadge(x), h('p', { class: 'muted' }, describe(x))),
-        h('span', { class: 'item-stars' }, starsText(P.bestStars(U(), x.id))))))
+        h('span', { class: 'item-stars' }, starsText(lvStars(x.id))))))
       : emptyState('Chưa có nội dung đã duyệt.')));
 }
 

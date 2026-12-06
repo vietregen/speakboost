@@ -73,6 +73,17 @@ export function record({ unit, activity, item, level, source, stars, detail }) {
 
 export const bestStars = (unit, item) => state.best[`${unit}:${item}`] || 0;
 
+// Sao tốt nhất của một mục khi luyện ở ĐÚNG mức `level` (bài thầy cô giao và mở khóa tính theo mức).
+// 06/12/2026: trước đây trang bài hiện sao tốt nhất ở MỌI mức → bài đạt 3 sao ở SpeakUp vẫn hiện 3 sao ở SpeakBoost
+// dù chưa luyện ở SpeakBoost; học sinh thấy toàn 3 sao mà app vẫn báo còn thiếu bài.
+export function levelStars(unit, item, level) {
+  let s = 0;
+  for (const a of state.attempts) {
+    if (a.item === item && Number(a.level) === Number(level) && Number(a.unit) === Number(unit) && a.stars > s) s = a.stars;
+  }
+  return s;
+}
+
 export function summary(unit, ids) {
   const done = ids.filter((id) => bestStars(unit, id) > 0).length;
   const stars = ids.reduce((s, id) => s + bestStars(unit, id), 0);
