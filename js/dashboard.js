@@ -287,20 +287,31 @@ function practiceView(cls, students, realAll, byAll) {
 
 const G_SECTION = { vocabulary: 'Từ vựng', patterns: 'Mẫu câu', dialogues: 'Hội thoại', roleplays: 'Đóng vai', challenge: 'Thử thách Ch.1', challenge2: 'Thử thách Ch.2' };
 
-// Từ máy hay chưa nghe rõ: tỉ lệ lượt nhận diện < 3 sao trên từng từ.
+// Từ máy hay chưa nghe rõ.
+// 08/12/2026: trước đây xếp theo "% lượt chưa được 3 sao" nên các từ máy nghe gần đúng (2 sao, ĐÃ ĐẠT, VD carp, gong,
+// stilt house) luôn đứng đầu với 100%, và từ của Unit khác chỉ hiện mã (g8-u4-v-20). Nay tách 3 sao / 2 sao / dưới 2 sao,
+// xếp theo tỉ lệ CHƯA ĐẠT (dưới 2 sao) và hiện đúng tên từ ở mọi Unit.
 function hardWords(real) {
-  const vocab = new Map((unit?.vocabulary || []).map((v) => [v.id, v]));
   const stats = new Map();
   for (const a of real) if (a.activity === 'vocab' && a.source === 'asr_match') {
-    const w = stats.get(a.item_id) || { n: 0, miss: 0 };
-    w.n++; if (a.stars < 3) w.miss++;
+    const w = stats.get(a.item_id) || { id: a.item_id, unit: Number(a.unit), n: 0, s3: 0, s2: 0, low: 0 };
+    w.n++; if (a.stars >= 3) w.s3++; else if (a.stars === 2) w.s2++; else w.low++;
     stats.set(a.item_id, w);
   }
-  const hard = [...stats.entries()].filter(([, w]) => w.n >= 3).map(([id, w]) => ({ id, ...w, rate: w.miss / w.n }))
-    .sort((a, b) => b.rate - a.rate).slice(0, 8).filter((w) => w.rate > 0);
+  const pct = (x, n) => `${Math.round((x / n) * 100)}%`;
+  const hard = [...stats.values()].filter((w) => w.n >= 3 && w.s3 < w.n)
+    .sort((a, b) => b.low / b.n - a.low / a.n || b.s2 / b.n - a.s2 / a.n).slice(0, 10);
+  const name = (w) => {
+    const b = h('b', {}, w.id);
+    getUnit(w.unit).then((u) => { const v = (u?.vocabulary || []).find((x) => x.id === w.id); if (v) b.textContent = `${v.word} ${v.ipa || ''}`.trim(); }).catch(() => {});
+    return b;
+  };
   return h('section', { class: 'card' }, h('h2', {}, 'Từ máy hay chưa nghe rõ'),
-    hard.length ? h('ol', { class: 'hard-list' }, ...hard.map((w) => h('li', {}, h('b', {}, vocab.get(w.id)?.word || w.id), ` ${vocab.get(w.id)?.ipa || ''} · ${Math.round(w.rate * 100)}% lượt chưa được 3 sao (${w.n} lượt)`)))
-      : h('p', { class: 'muted' }, 'Chưa đủ dữ liệu (cần ít nhất 3 lượt nói cho mỗi từ).'));
+    hard.length ? h('ol', { class: 'hard-list' }, ...hard.map((w) => h('li', {}, name(w),
+      ` · ${w.n} lượt: `, h('span', { class: w.low / w.n >= 0.5 ? 'bad' : '' }, `chưa đạt (dưới 2★) ${pct(w.low, w.n)}`),
+      ` · gần đúng 2★ ${pct(w.s2, w.n)} · 3★ ${pct(w.s3, w.n)}`)))
+      : h('p', { class: 'muted' }, 'Chưa đủ dữ liệu (cần ít nhất 3 lượt nói cho mỗi từ).'),
+    h('p', { class: 'muted small' }, '2★ là đã đạt: máy nghe gần đúng từ (từ hiếm, máy hay viết thành từ quen hơn) hoặc nghe được gần hết câu ví dụ. Từ có nhiều lượt "chưa đạt" mới là từ cần xem lại cách chấm.'));
 }
 
 const stat = (n, label) => h('div', { class: 'card stat' }, h('b', {}, n), h('span', {}, label));

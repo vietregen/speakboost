@@ -148,6 +148,15 @@ const NEAR = {
   pagoda: ['pergola', 'pergolas', 'bogota', 'pakora', 'pakoda', 'pagota', 'bagoda', 'pagoder', 'pagado', 'the goda', 'a goda', 'pagodah', 'paguda'],
   'bamboo pole': ['pool', 'pools', 'pull', 'pulls', 'paul', 'polls', 'ball', 'balls', 'bowl', 'bowls', 'pol', 'polo', 'pal', 'pals', 'pour', 'port', 'pore',
     'pearl', 'bole', 'bull', 'poe', 'pope', 'post'].flatMap((x) => [`bamboo ${x}`]),
+  // 08/12/2026: các từ đứng đầu bảng "Từ máy hay chưa nghe rõ" của trang giáo viên. Chỉ ghi cách nghe nhầm
+  // KHÔNG trùng một từ khác trong cùng bài (VD Unit 4 Lớp 6 có "grocery" nên không nhận "grocery" cho greengrocer's).
+  soil: ['soy', 'soya', 'soul', 'souls', 'sole', 'soles', 'sol', 'saul', 'soi', 'soyl', 'spoil', 'toil', 'foil', 'oil', 'soiled', 'sail', 'sale'],
+  weave: ['wave', 'waves', 'weaves', 'weaving', 'wove', 'woven', 'weaver', 'weed', 'weeds', 'wheel', 'wheels', 'weep', 'leave', 'weev', 'wiv', 'wheeve'],
+  bin: ['ben', 'bean', 'beans', 'bing', 'binh', 'bim', 'vin', 'bins'],
+  "greengrocer's": ['greengrocery', 'greengroceries', 'green grosser', 'green grossers', 'green grower', 'green growers', 'green closer', 'green closers',
+    'green crosser', 'green crossers', 'green procer', 'green rosa', 'greengrocer shop'],
+  'coloured pencils': ['colour pencil', 'colour pencils', 'colouring pencil', 'colouring pencils', 'coloring pencil', 'coloring pencils',
+    'colourful pencil', 'colourful pencils', 'collared pencil', 'collared pencils', 'colour pens', 'coloured pens'],
 };
 
 // Các cách viết khác của CÙNG một từ: số nhiều, tên cửa hàng có / không có 's, từ đồng âm.

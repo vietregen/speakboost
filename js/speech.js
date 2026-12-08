@@ -146,12 +146,16 @@ const ERROR_VI = {
   aborted: 'Đã dừng nghe.',
 };
 
-const IOS_NO_SPEECH = 'Máy chưa nghe thấy tiếng. Trên iPhone/iPad cần bật Đọc chính tả: Cài đặt → Cài đặt chung → Bàn phím → bật “Bật Đọc chính tả”, và trong Cài đặt → Safari → Micrô chọn Cho phép. Sau đó tải lại trang, bấm 🎤 rồi nói to, gần máy.';
+// iPhone/iPad: Safari từ chối mở phiên nghe (service-not-allowed / audio-capture). "Thử Chrome hoặc Edge" vô ích vì
+// trên iPhone mọi trình duyệt đều dùng Safari bên trong.
+const IOS_SERVICE = 'Máy chưa mở được phần nghe lời nói. Bạn thử lần lượt: (1) tắt quay màn hình, cuộc gọi hoặc ứng dụng khác đang dùng micro; (2) Cài đặt → Cài đặt chung → Bàn phím → bật “Bật Đọc chính tả”; (3) tải lại trang rồi bấm 🎤 lại.';
+
+const IOS_NO_SPEECH ='Máy chưa nghe thấy tiếng. Trên iPhone/iPad cần bật Đọc chính tả: Cài đặt → Cài đặt chung → Bàn phím → bật “Bật Đọc chính tả”, và trong Cài đặt → Safari → Micrô chọn Cho phép. Sau đó tải lại trang, bấm 🎤 rồi nói to, gần máy.';
 
 let activeRec = null;
 
 // ---- Nhật ký chẩn đoán: mở trang với ?debug=1 để xem máy nhận diện báo gì (dùng khi thử trên iPhone) ----
-export const VERSION = 'speech-2026-11-30a';
+export const VERSION = 'speech-2026-12-08a';
 const DEBUG = /[?&]debug=1/.test(location.search);
 let logBox = null;
 function dlog(msg) {
@@ -193,7 +197,7 @@ export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
     const pieces = [];       // các đoạn đã chốt
     const pieceAlts = [];    // các phương án nhận diện của từng đoạn (cùng thứ tự với pieces)
     let interim = [];        // kết quả tạm mới nhất
-    let done = false, userStop = false, restarts = 0;
+    let done = false, userStop = false, restarts = 0, iosRetried = false;
     let silenceTimer = null, maxTimer = null, endTimer = null;
     let lastText = '', lastChange = 0;
     let rec = null;
@@ -281,7 +285,24 @@ export function listen({ lang = 'en-GB', onStart, continuous = false } = {}) {
         dlog(`error ${e.error}`);
         if (e.error === 'no-speech' || e.error === 'aborted') return;   // để onend quyết định nghe tiếp hay chốt
         if ((pieces.length || interim.length) && e.error !== 'not-allowed') return;
-        const msg = ERROR_VI[e.error] === 'MIC_HELP' ? micHelp() : ERROR_VI[e.error];
+        // 07/12/2026 (video học sinh dùng iPhone): bấm 🎤, nút vừa chuyển "Máy đang nghe…" đã tắt ngay, báo
+        // "Trình duyệt chưa cho phép nhận diện lời nói". Safari hay từ chối khi phần âm thanh vừa phát mẫu / vừa nghe
+        // xong chưa kịp nhả micro. Tự thử lại MỘT lần: trả âm thanh về chế độ tự động, chờ một nhịp rồi mở lại.
+        if (IS_IOS && !iosRetried && !userStop && (e.error === 'service-not-allowed' || e.error === 'audio-capture')) {
+          iosRetried = true;
+          dlog('iOS từ chối → thử lại');
+          const old = rec;
+          old.onend = old.onresult = old.onerror = null;
+          try { old.abort(); } catch (_) { /* bỏ qua */ }
+          try { if (navigator.audioSession) navigator.audioSession.type = 'auto'; } catch (_) { /* bỏ qua */ }
+          setTimeout(() => {
+            if (done) return;
+            try { startRec(); } catch (_) { finish({ alternatives: [], error: e.error, message: IOS_SERVICE }); }
+          }, 450);
+          return;
+        }
+        const msg = IS_IOS && (e.error === 'service-not-allowed' || e.error === 'audio-capture') ? IOS_SERVICE
+          : ERROR_VI[e.error] === 'MIC_HELP' ? micHelp() : ERROR_VI[e.error];
         finish({ alternatives: [], error: e.error, message: msg || 'Có lỗi khi nghe, bạn thử lại nhé.' });
       };
       rec.onend = () => {
