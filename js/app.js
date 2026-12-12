@@ -640,6 +640,8 @@ function supportNotice() {
 }
 
 // ---------------- Từ vựng ----------------
+// Các từ khác trong bài: nói nhầm sang từ khác thì không tính "nghe gần đúng".
+const otherWords = (v) => (unit.vocabulary || []).filter((x) => x.id !== v.id).map((x) => x.word);
 function renderVocab(i) {
   const list = byLevel(items('vocabulary'));
   if (!list.length) return root.replaceChildren(shell('Từ vựng', emptyState('Chưa có từ vựng đã duyệt.')));
@@ -651,7 +653,7 @@ function renderVocab(i) {
   let target = v.word;
   let misses = 0;
   let evaluate = (alts) => {
-    const r = M.matchWord(v.word, v.accepted_variants, alts);
+    const r = M.matchWord(v.word, v.accepted_variants, alts, otherWords(v));
     // Chưa khớp từ, nhưng máy nghe gần đúng, hoặc nghe được gần hết câu ví dụ (từ 4 chữ, khớp 75%): 2 sao, đủ để đi tiếp.
     if (!r.ok) {
       const s = v.example ? M.bestSentenceMatch(v.example, alts) : null;

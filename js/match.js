@@ -182,8 +182,54 @@ function hasForm(hay, form) {
   return false;
 }
 
+// ---- Nghe GẦN ĐÚNG theo âm (12/12/2026) ----
+// CHỈ dùng cho các từ trong SOUND_NEAR: từ mà máy gần như KHÔNG BAO GIỜ nghe đúng (bảng "Từ máy hay chưa nghe rõ":
+// 0% lượt đạt 3 sao, VD terraced field 923 lượt, 97% dưới 2 sao). Giáo viên quyết định không nới cho mọi từ, vì học sinh
+// đọc sai cũng có thể qua. Thêm từ mới vào SOUND_NEAR chỉ khi bảng cho thấy 3★ = 0% với nhiều lượt.
+// Cách so: "khung phụ âm" của từ cần nói với chữ máy nghe được. Các phụ âm dễ lẫn được coi là một (b/p, d/t, g/k/c, v/f, s/z),
+// bỏ nguyên âm, bỏ s cuối (số nhiều). Từ dài lệch tối đa 1–2 phụ âm, từ ngắn phải trùng hẳn → 2 sao "gần đúng".
+// VD terraced field ≈ "terrace field", "the race field", "terrorist field".
+// Không bao giờ cho 3 sao. Chữ nghe được là MỘT TỪ KHÁC trong cùng bài thì không tính.
+const SOUND_NEAR = new Set(['terraced field']);
+export function soundKey(text) {
+  return normalize(text).split(' ').filter(Boolean).map((w) => {
+    let x = w.replace(/s$/, '').replace(/^x/, 'z').replace(/sch/g, 'sk').replace(/ph/g, 'f').replace(/ck/g, 'k').replace(/qu/g, 'kw')
+      .replace(/x/g, 'ks').replace(/(tch|dg|sh|ch|j)/g, 'j').replace(/th/g, 't').replace(/wh/g, 'w').replace(/gh/g, '')
+      .replace(/c(?=[eiy])/g, 's').replace(/ng$/, 'n');
+    x = x.replace(/[bp]/g, 'p').replace(/[dt]/g, 't').replace(/[gkcq]/g, 'k').replace(/[vf]/g, 'f').replace(/[zs]/g, 's');
+    const head = /^[aeiouy]/.test(x) ? 'a' : '';
+    return head + x.replace(/[aeiouyhw]/g, '');
+  }).join('').replace(/(.)\1+/g, '$1');
+}
+function editDistance(a, b) {
+  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
+  for (let j = 1; j <= b.length; j++) d[0][j] = j;
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
+    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  }
+  return d[a.length][b.length];
+}
+// Có đoạn nào trong câu máy nghe được "nghe gần giống" từ cần nói không. Trả về đoạn đó hoặc null.
+function soundsNear(word, hay, exclude) {
+  const key = soundKey(word);
+  if (key.length < 2) return null;
+  const allow = key.length >= 7 ? 2 : key.length >= 4 ? 1 : 0;
+  const n = normalize(word).split(' ').length;
+  const toks = hay.split(' ').filter(Boolean);
+  for (let len = Math.max(1, n - 1); len <= n + 1; len++) {
+    for (let i = 0; i + len <= toks.length; i++) {
+      const seg = toks.slice(i, i + len).join(' ');
+      if (exclude.some((e) => hasForm(seg, e))) continue;
+      const k = soundKey(seg);
+      if (k && Math.abs(k.length - key.length) <= allow && editDistance(k, key) <= allow) return seg;
+    }
+  }
+  return null;
+}
+
 // Một từ / cụm từ: đúng nếu bất kỳ phương án nào chứa từ đó (hoặc cách viết khác của nó).
-export function matchWord(word, variants, alternatives) {
+// others: các từ KHÁC trong cùng bài (để không tính "gần đúng" khi học sinh nói nhầm sang từ khác).
+export function matchWord(word, variants, alternatives, others = []) {
   const forms = wordForms(word, variants);
   for (const alt of alternatives) {
     const hay = normalize(alt);
@@ -193,6 +239,13 @@ export function matchWord(word, variants, alternatives) {
   for (const alt of alternatives) {
     const hay = normalize(alt);
     if (near.some((f) => hasForm(hay, f))) return { ok: false, near: true, heard: alt };
+  }
+  if (!SOUND_NEAR.has(String(word).toLowerCase())) return { ok: false, heard: alternatives[0] || '' };
+  // Từ khác trong bài, trừ những từ nằm trong chính từ cần nói (VD "terraced" trong "terraced field").
+  const self = normalize(word).replace(/ /g, '');
+  const exclude = (others || []).map((o) => normalize(o)).filter((o) => o && !self.includes(o.replace(/ /g, '')) && !o.replace(/ /g, '').includes(self));
+  for (const alt of alternatives) {
+    if (soundsNear(word, normalize(alt), exclude)) return { ok: false, near: true, heard: alt };
   }
   return { ok: false, heard: alternatives[0] || '' };
 }

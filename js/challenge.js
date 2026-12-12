@@ -217,7 +217,7 @@ export function render(ctx) {
         sayBtn.textContent = '🎤 Nói lại';
         hintBtn.disabled = hintLevel >= 2 || (told && hintLevel >= 1); skipBtn.disabled = false;
         if (res.error) { feedback.replaceChildren(h('p', { class: 'warn' }, res.message || 'Máy chưa nghe được, bạn bấm 🎤 nói lại nhé.')); return; }
-        const m = M.matchWord(v.word, v.accepted_variants, res.alternatives);
+        const m = M.matchWord(v.word, v.accepted_variants, res.alternatives, words.filter((o) => o.id !== v.id).map((o) => o.word));
         if (m.ok) return win(m.heard);
         for (const o of synonymsOf(v, words)) {
           const mo = M.matchWord(o.word, o.accepted_variants, res.alternatives);
