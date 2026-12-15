@@ -61,7 +61,7 @@ js/
   content.js          Nạp/kiểm tra dữ liệu bài, lọc nội dung đã duyệt
   excel.js            Excel ↔ JSON (SheetJS từ CDN)
   teacher.js          Trang duyệt nội dung
-  dashboard.js        Dashboard giáo viên
+  dashboard.js        Dashboard giáo viên. Mở lớp nhanh (15/12/2026): tải lượt luyện theo mã dòng (id), chia 6 khoảng tải song song, nhớ lượt đã tải trong lúc trang mở nên chuyển thẻ / mở lại lớp chỉ tải lượt mới; thông tin lớp + học sinh vẫn tải lại mỗi lần. supabase/08-teacher-speed.sql: quy tắc đọc attempts / students tính danh sách lớp được xem MỘT lần (my_class_ids) thay vì gọi can_manage_class từng dòng; quyền xem không đổi. CẦN chạy trong Supabase → SQL Editor
   report.js           Báo cáo Excel (.xlsx, ExcelJS 4.4.0 từ cdnjs): kiểm tra dữ liệu rồi tạo 4 sheet; dùng grading.js nên số khớp Dashboard
   config.js           Địa chỉ + khóa CÔNG KHAI Supabase (không bao giờ đặt khóa secret ở đây)
 css/  app.css (nền), magic.css (giao diện học sinh + hiệu ứng), worlds.css (trang chủ / bản đồ / cấp độ, màu theo khối), dashboard.css, teacher.css

@@ -165,16 +165,70 @@ async function renderClasses() {
 }
 
 // ---------- Một lớp ----------
+// ---- Tải lượt luyện của lớp (15/12/2026: trước đây bấm vào lớp phải chờ rất lâu) ----
+// Trước: mỗi lần mở lớp HOẶC chuyển thẻ đều tải lại toàn bộ lượt luyện, 1000 dòng một lần, lần lượt, kiểu "bỏ qua N dòng
+// đầu" (trang càng về sau máy chủ càng phải đọc lướt lại các dòng trước). Nay:
+//  - tải theo mã dòng (id > mã cuối đã có), chia khoảng mã ra nhiều phần tải song song;
+//  - nhớ lượt luyện từng lớp trong lúc trang đang mở: chuyển thẻ / mở lại lớp chỉ tải lượt MỚI (thường là vài dòng).
+//    Thông tin lớp và danh sách học sinh (ít dòng) vẫn tải lại mỗi lần, để thêm / xóa học sinh, đổi PIN hiện đúng ngay.
+const ATT_COLS = 'id, student_id, unit, activity, item_id, level, source, stars, detail, is_simulated, created_at';
+const classCache = new Map();   // id lớp → { attempts, lastId }
+async function attemptsRange(classId, fromId, toId) {        // fromId < id ≤ toId, theo từng trang 1000 dòng
+  const out = [];
+  let after = fromId;
+  for (;;) {
+    let q = sb.from('attempts').select(ATT_COLS).eq('class_id', classId).gt('id', after).order('id').limit(1000);
+    if (toId != null) q = q.lte('id', toId);
+    const { data, error } = await q;
+    if (error) throw error;
+    out.push(...data);
+    if (data.length < 1000) return out;
+    after = data[data.length - 1].id;
+  }
+}
+async function fetchAttempts(classId, afterId = 0) {
+  const { data: top, error } = await sb.from('attempts').select('id').eq('class_id', classId).gt('id', afterId).order('id', { ascending: false }).limit(1);
+  if (error) throw error;
+  if (!top.length) return [];
+  const maxId = top[0].id;
+  const { data: low } = await sb.from('attempts').select('id').eq('class_id', classId).gt('id', afterId).order('id').limit(1);
+  const minId = (low && low.length ? low[0].id : afterId + 1) - 1;
+  const parts = maxId - minId > 20000 ? 6 : 1;                // nhiều dòng: chia 6 khoảng tải cùng lúc
+  const step = Math.ceil((maxId - minId) / parts);
+  const chunks = await Promise.all(Array.from({ length: parts }, (_, i) =>
+    attemptsRange(classId, minId + i * step, i === parts - 1 ? maxId : minId + (i + 1) * step)));
+  return chunks.flat();
+}
+const byTimeId = (a, b) => (a.created_at < b.created_at ? -1 : a.created_at > b.created_at ? 1 : a.id - b.id);
+
+async function loadClass(id) {
+  const c = classCache.get(id);
+  const [{ data: cls, error }, { data: students, error: e2 }, newRows] = await Promise.all([
+    sb.from('classes').select('id, name, code, study_group, active, assignment').eq('id', id).maybeSingle(),
+    sb.from('students').select('id, roster_no, nickname, failed_attempts, locked_until').eq('class_id', id).order('roster_no'),
+    // Lùi lại 500 mã: phòng lượt ghi cùng lúc được máy chủ chốt muộn hơn lượt có mã lớn hơn.
+    fetchAttempts(id, c ? Math.max(0, c.lastId - 500) : 0).catch(() => null),
+  ]);
+  if (error || !cls) throw new Error(error ? errText(error) : 'Không tìm thấy lớp, hoặc bạn không có quyền xem lớp này.');
+  if (e2) throw new Error(errText(e2));
+  let all = c ? c.attempts : [];
+  if (newRows && newRows.length) {
+    const have = new Set(all.map((a) => a.id));
+    const add = newRows.filter((a) => !have.has(a.id));
+    if (add.length) all = [...all, ...add].sort(byTimeId);
+  }
+  const lastId = all.reduce((m, a) => Math.max(m, a.id), c ? c.lastId : 0);
+  classCache.set(id, { attempts: all, lastId });
+  // Học sinh đã bị xóa khỏi lớp: lượt luyện của bạn đó cũng đã bị xóa trên máy chủ, bỏ khỏi bản nhớ.
+  const ids = new Set(students.map((s) => s.id));
+  return { cls, students, attempts: all.filter((a) => ids.has(a.student_id)), failed: newRows === null };
+}
+
 async function renderClass(id) {
-  show('Lớp', note('muted', 'Đang tải…'));
-  const { data: cls, error } = await sb.from('classes').select('id, name, code, study_group, active, assignment').eq('id', id).maybeSingle();
-  if (error || !cls) return show('Lớp', note('warn', error ? errText(error) : 'Không tìm thấy lớp, hoặc bạn không có quyền xem lớp này.'));
-  const { data: students, error: e2 } = await sb.from('students').select('id, roster_no, nickname, failed_attempts, locked_until').eq('class_id', id).order('roster_no');
-  if (e2) return show(cls.name, note('warn', errText(e2)));
-  let attempts = [];
-  try {
-    attempts = await allRows(() => sb.from('attempts').select('student_id, unit, activity, item_id, level, source, stars, detail, is_simulated, created_at').eq('class_id', id).order('created_at'));
-  } catch (e) { attempts = []; }
+  if (!classCache.has(id)) show('Lớp', note('muted', 'Đang tải…'));
+  let data;
+  try { data = await loadClass(id); } catch (e) { return show('Lớp', note('warn', e.message)); }
+  const { cls, students, attempts, failed } = data;
 
   try { unit = await getUnit(G.normAssignment(cls.assignment).unit); } catch (_) { /* giữ Unit đang có */ }
   const link = `${STUDENT_URL}?lop=${encodeURIComponent(cls.code)}`;
@@ -188,6 +242,7 @@ async function renderClass(id) {
         h('p', { class: 'muted' }, 'Mã lớp ', h('b', { class: 'code-tag' }, cls.code), ` · ${students.length} học sinh`, cls.study_group ? ` · ${GROUP_VI[cls.study_group]}` : '')),
     ),
     h('nav', { class: 'tabs' }, ...Object.entries(tabs).map(([k, v]) => h('a', { href: `#/class/${id}/${k}`, class: k === current ? 'on' : '' }, v))),
+    failed ? note('warn', 'Chưa tải được lượt luyện mới nhất từ máy chủ; số liệu dưới đây có thể thiếu. Tải lại trang để thử lại.') : null,
     body());
 }
 
