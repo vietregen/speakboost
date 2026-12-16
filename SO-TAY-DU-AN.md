@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 02/12/2026 (báo cáo Excel .xlsx 3 sheet cho từng lớp và tất cả lớp).
+Cập nhật lần cuối: 16/12/2026 (thêm Lớp 6 · Unit 3 · My Friends; máy đã có Node + Git, Claude tự đẩy lên GitHub).
 
 ---
 
@@ -79,7 +79,7 @@ tools/make-audio.ps1         Tạo âm thanh mẫu bằng giọng Windows
 serve.ps1, start.bat         Máy chủ nhỏ chạy trên máy (không cần Node/Python)
 ```
 
-Không có bước build. Máy của thầy **không có Node, Python, Git**.
+Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và Git** (Git đã đăng nhập GitHub `vietregen`): Claude tự `git clone` → chép tệp → commit → push, không cần kéo thả trên trang GitHub. Đọc Excel bằng Node: tải `xlsx@0.18.5` (cùng bản trang dùng), đặt `globalThis.window = { XLSX }` rồi gọi `workbookToUnit` của `js/excel.js`.
 
 ---
 
@@ -88,6 +88,7 @@ Không có bước build. Máy của thầy **không có Node, Python, Git**.
 | Mã nội bộ | Tên hiển thị | Tệp | Nội dung | Âm thanh |
 |---|---|---|---|---|
 | 1 | Lớp 6 · Unit 1 · My New School | unit-01.json | 60 mục (38 từ, 14 mẫu câu, 4 hội thoại, 4 đóng vai), 5 ảnh | 148 câu |
+| 3 | Lớp 6 · Unit 3 · My Friends | unit-03.json | 131 mục (45/78/4/4), 45 ảnh; bản nháp, chờ duyệt (16/12/2026) | 198 câu |
 | 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 12 ảnh | 223 câu |
 | 5 | Lớp 6 · Unit 5 · Natural Wonders of Viet Nam | unit-05.json | 86 mục (18/60/4/4), 10 ảnh; đã duyệt cả bài (05/12/2026) | 150 câu |
 | 803 | Lớp 8 · Unit 3 · Teenagers | unit-803.json | 125 mục (45/72/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 217 câu (16/12/2026) |
@@ -219,7 +220,8 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 - **iPhone**: Safari nhận diện từ đơn kém, chưa tự dừng nghe ổn định. Có sẵn `?debug=1` để chụp nhật ký và sửa tiếp. Âm thanh mẫu đã ổn nhờ tệp .wav.
 - Lớp 8 · Unit 4: 14 từ trừu tượng chưa có hình (ethnic, minority, culture…); Thử thách Chương 1 hiện nghĩa tiếng Việt thay hình.
 - Khi thêm từ vựng: tránh emoji quá mới (Unicode 13 trở lên, VD 🪴 🪈 🫂 🛝), vì thành ô vuông trên Windows 10 và máy cũ. Đã thay hết bằng hình (01/12/2026).
-- Lớp 6 Unit 2, 3, 5, 6 chưa có nội dung.
+- Lớp 6 Unit 2, 6 chưa có nội dung.
+- Lớp 6 Unit 3 (16/12/2026): Excel ghi mã 603, đã đổi thành mã 3 theo quy ước lớp 6. Đang là bản nháp: thầy xem trước ở `?preview=1&unit=3`, đồng ý thì đổi cả bài sang "approved". Nói "curly hair" / "blonde hair" cũng được tính là từ "hair" (chấp nhận được).
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
 - Giao diện 3 tầng làm lại (29/11/2026) bằng ảnh nền vẽ nguyên cảnh + biểu tượng/khung nền trong suốt thật (tách từ các tấm ảnh ChatGPT bằng trình duyệt, xuất WebP). Bộ Lớp 8 chưa có biểu tượng "Đóng vai" (tạm dùng mặt nạ Lớp 6). Lớp 7, 9 chưa có ảnh.

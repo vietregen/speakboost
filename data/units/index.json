@@ -3,7 +3,7 @@
   "units": [
     { "unit": 1, "grade": 6, "label": "Lớp 6 · Unit 1", "title": "My New School", "file": "unit-01.json" },
     { "unit": 2, "title": "My House", "file": null },
-    { "unit": 3, "title": "My Friends", "file": null },
+    { "unit": 3, "grade": 6, "label": "Lớp 6 · Unit 3", "title": "My Friends", "file": "unit-03.json" },
     { "unit": 4, "grade": 6, "label": "Lớp 6 · Unit 4", "title": "My Neighbourhood", "file": "unit-04.json" },
     { "unit": 5, "grade": 6, "label": "Lớp 6 · Unit 5", "title": "Natural Wonders of Viet Nam", "file": "unit-05.json" },
     { "unit": 6, "title": "Our Tet Holiday", "file": null },

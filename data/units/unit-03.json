@@ -1,0 +1,2775 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "book": "Global Success 6",
+    "grade": 6,
+    "unit": 3,
+    "title": "My Friends",
+    "title_vi": "Bạn bè của tôi",
+    "version": "1.0.0-draft",
+    "note": "SGK tr. 26–34, SBT tr. 17–19, lời bài nghe GV tr. 19. Xem bảng nguồn kèm theo.",
+    "display_label": "Lớp 6 · Unit 3"
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "Khởi động",
+      "description": "Từ và câu ngắn, hội thoại đơn giản."
+    },
+    {
+      "id": 2,
+      "name": "Vững vàng",
+      "description": "Cùng dạng bài, câu dài hơn và từ vựng mở rộng."
+    },
+    {
+      "id": 3,
+      "name": "Bứt phá",
+      "description": "Cùng dạng bài, câu phức tạp hơn và tình huống ít quen thuộc hơn."
+    }
+  ],
+  "vocabulary": [
+    {
+      "id": "g6-u3-v-01",
+      "review": "draft",
+      "word": "eyes",
+      "ipa": "/aɪz/",
+      "meaning_vi": "đôi mắt",
+      "emoji": "",
+      "image": "assets/g6-u3-v-01.webp",
+      "audio": null,
+      "example": "She has big brown eyes.",
+      "level": 1,
+      "accepted_variants": [
+        "eye"
+      ]
+    },
+    {
+      "id": "g6-u3-v-02",
+      "review": "draft",
+      "word": "ear",
+      "ipa": "/ɪə/",
+      "meaning_vi": "tai",
+      "emoji": "",
+      "image": "assets/g6-u3-v-02.webp",
+      "audio": null,
+      "example": "My left ear hurts.",
+      "level": 1,
+      "accepted_variants": [
+        "ears"
+      ]
+    },
+    {
+      "id": "g6-u3-v-03",
+      "review": "draft",
+      "word": "nose",
+      "ipa": "/nəʊz/",
+      "meaning_vi": "mũi",
+      "emoji": "",
+      "image": "assets/g6-u3-v-03.webp",
+      "audio": null,
+      "example": "Chi has a big nose.",
+      "level": 1,
+      "accepted_variants": [
+        "noses"
+      ]
+    },
+    {
+      "id": "g6-u3-v-04",
+      "review": "draft",
+      "word": "mouth",
+      "ipa": "/maʊθ/",
+      "meaning_vi": "miệng",
+      "emoji": "",
+      "image": "assets/g6-u3-v-04.webp",
+      "audio": null,
+      "example": "Lan has a small mouth.",
+      "level": 1,
+      "accepted_variants": [
+        "mouths"
+      ]
+    },
+    {
+      "id": "g6-u3-v-05",
+      "review": "draft",
+      "word": "hand",
+      "ipa": "/hænd/",
+      "meaning_vi": "bàn tay",
+      "emoji": "✋",
+      "image": "assets/g6-u3-v-05.webp",
+      "audio": null,
+      "example": "Raise your hand, please.",
+      "level": 1,
+      "accepted_variants": [
+        "hands"
+      ]
+    },
+    {
+      "id": "g6-u3-v-06",
+      "review": "draft",
+      "word": "arm",
+      "ipa": "/ɑːm/",
+      "meaning_vi": "cánh tay",
+      "emoji": "",
+      "image": "assets/g6-u3-v-06.webp",
+      "audio": null,
+      "example": "He has strong arms.",
+      "level": 1,
+      "accepted_variants": [
+        "arms"
+      ]
+    },
+    {
+      "id": "g6-u3-v-07",
+      "review": "draft",
+      "word": "leg",
+      "ipa": "/leɡ/",
+      "meaning_vi": "chân",
+      "emoji": "例",
+      "image": "assets/g6-u3-v-07.webp",
+      "audio": null,
+      "example": "His legs are long.",
+      "level": 1,
+      "accepted_variants": [
+        "legs"
+      ]
+    },
+    {
+      "id": "g6-u3-v-08",
+      "review": "draft",
+      "word": "foot",
+      "ipa": "/fʊt/",
+      "meaning_vi": "bàn chân",
+      "emoji": "禮",
+      "image": "assets/g6-u3-v-08.webp",
+      "audio": null,
+      "example": "My right foot hurts.",
+      "level": 1,
+      "accepted_variants": [
+        "feet"
+      ]
+    },
+    {
+      "id": "g6-u3-v-09",
+      "review": "draft",
+      "word": "glasses",
+      "ipa": "/ˈɡlɑːsɪz/",
+      "meaning_vi": "kính đeo mắt",
+      "emoji": "",
+      "image": "assets/g6-u3-v-09.webp",
+      "audio": null,
+      "example": "Chau wears glasses.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-10",
+      "review": "draft",
+      "word": "hair",
+      "ipa": "/heə/",
+      "meaning_vi": "tóc",
+      "emoji": "",
+      "image": "assets/g6-u3-v-10.webp",
+      "audio": null,
+      "example": "Her hair is black.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-11",
+      "review": "draft",
+      "word": "short",
+      "ipa": "/ʃɔːt/",
+      "meaning_vi": "ngắn, thấp",
+      "emoji": "",
+      "image": "assets/g6-u3-v-11.webp",
+      "audio": null,
+      "example": "Lan has short hair.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-12",
+      "review": "draft",
+      "word": "tall",
+      "ipa": "/tɔːl/",
+      "meaning_vi": "cao",
+      "emoji": "漣",
+      "image": "assets/g6-u3-v-12.webp",
+      "audio": null,
+      "example": "Phong is tall.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-13",
+      "review": "draft",
+      "word": "strong",
+      "ipa": "/strɒŋ/",
+      "meaning_vi": "khỏe, mạnh",
+      "emoji": "️",
+      "image": "assets/g6-u3-v-13.webp",
+      "audio": null,
+      "example": "My brother is strong.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-14",
+      "review": "draft",
+      "word": "funny",
+      "ipa": "/ˈfʌni/",
+      "meaning_vi": "hài hước",
+      "emoji": "",
+      "image": "assets/g6-u3-v-14.webp",
+      "audio": null,
+      "example": "Nick is funny.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-15",
+      "review": "draft",
+      "word": "shy",
+      "ipa": "/ʃaɪ/",
+      "meaning_vi": "nhút nhát",
+      "emoji": "",
+      "image": "assets/g6-u3-v-15.webp",
+      "audio": null,
+      "example": "I'm shy around new people.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-16",
+      "review": "draft",
+      "word": "friendly",
+      "ipa": "/ˈfrendli/",
+      "meaning_vi": "thân thiện",
+      "emoji": "",
+      "image": "assets/g6-u3-v-16.webp",
+      "audio": null,
+      "example": "Our new classmate is friendly.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-17",
+      "review": "draft",
+      "word": "kind",
+      "ipa": "/kaɪnd/",
+      "meaning_vi": "tốt bụng",
+      "emoji": "",
+      "image": "assets/g6-u3-v-17.webp",
+      "audio": null,
+      "example": "Chi is kind to Minh.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-18",
+      "review": "draft",
+      "word": "friend",
+      "ipa": "/frend/",
+      "meaning_vi": "người bạn",
+      "emoji": "",
+      "image": "assets/g6-u3-v-18.webp",
+      "audio": null,
+      "example": "This is my friend Chau.",
+      "level": 1,
+      "accepted_variants": [
+        "friends"
+      ]
+    },
+    {
+      "id": "g6-u3-v-19",
+      "review": "draft",
+      "word": "picnic",
+      "ipa": "/ˈpɪknɪk/",
+      "meaning_vi": "buổi dã ngoại",
+      "emoji": "狀",
+      "image": "assets/g6-u3-v-19.webp",
+      "audio": null,
+      "example": "We're having a picnic.",
+      "level": 1,
+      "accepted_variants": [
+        "picnics"
+      ]
+    },
+    {
+      "id": "g6-u3-v-20",
+      "review": "draft",
+      "word": "biscuit",
+      "ipa": "/ˈbɪskɪt/",
+      "meaning_vi": "bánh quy",
+      "emoji": "",
+      "image": "assets/g6-u3-v-20.webp",
+      "audio": null,
+      "example": "Would you like a biscuit?",
+      "level": 1,
+      "accepted_variants": [
+        "biscuits"
+      ]
+    },
+    {
+      "id": "g6-u3-v-21",
+      "review": "draft",
+      "word": "curly hair",
+      "ipa": "/ˈkɜːli heə/",
+      "meaning_vi": "tóc xoăn",
+      "emoji": "‍鈴",
+      "image": "assets/g6-u3-v-21.webp",
+      "audio": null,
+      "example": "Nhung has curly hair.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-22",
+      "review": "draft",
+      "word": "blonde hair",
+      "ipa": "/blɒnd heə/",
+      "meaning_vi": "tóc vàng",
+      "emoji": "",
+      "image": "assets/g6-u3-v-22.webp",
+      "audio": null,
+      "example": "Jimmy has blonde hair.",
+      "level": 2,
+      "accepted_variants": [
+        "blond hair"
+      ]
+    },
+    {
+      "id": "g6-u3-v-23",
+      "review": "draft",
+      "word": "round face",
+      "ipa": "/raʊnd feɪs/",
+      "meaning_vi": "khuôn mặt tròn",
+      "emoji": "",
+      "image": "assets/g6-u3-v-23.webp",
+      "audio": null,
+      "example": "My grandma has a round face.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-24",
+      "review": "draft",
+      "word": "active",
+      "ipa": "/ˈæktɪv/",
+      "meaning_vi": "năng động",
+      "emoji": "",
+      "image": "assets/g6-u3-v-24.webp",
+      "audio": null,
+      "example": "Lan is very active.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-25",
+      "review": "draft",
+      "word": "sporty",
+      "ipa": "/ˈspɔːti/",
+      "meaning_vi": "yêu thể thao",
+      "emoji": "⚽",
+      "image": "assets/g6-u3-v-25.webp",
+      "audio": null,
+      "example": "My sporty friend plays football.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-26",
+      "review": "draft",
+      "word": "clever",
+      "ipa": "/ˈklevə/",
+      "meaning_vi": "thông minh",
+      "emoji": "易",
+      "image": "assets/g6-u3-v-26.webp",
+      "audio": null,
+      "example": "Jimmy is clever.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-27",
+      "review": "draft",
+      "word": "creative",
+      "ipa": "/kriˈeɪtɪv/",
+      "meaning_vi": "sáng tạo",
+      "emoji": "",
+      "image": "assets/g6-u3-v-27.webp",
+      "audio": null,
+      "example": "Mi is creative and writes stories.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-28",
+      "review": "draft",
+      "word": "caring",
+      "ipa": "/ˈkeərɪŋ/",
+      "meaning_vi": "biết quan tâm",
+      "emoji": "珞",
+      "image": "assets/g6-u3-v-28.webp",
+      "audio": null,
+      "example": "My brother is very caring.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-29",
+      "review": "draft",
+      "word": "careful",
+      "ipa": "/ˈkeəfl/",
+      "meaning_vi": "cẩn thận",
+      "emoji": "",
+      "image": "assets/g6-u3-v-29.webp",
+      "audio": null,
+      "example": "Peter is careful with his work.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-30",
+      "review": "draft",
+      "word": "hard-working",
+      "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
+      "meaning_vi": "chăm chỉ",
+      "emoji": "",
+      "image": "assets/g6-u3-v-30.webp",
+      "audio": null,
+      "example": "Chi is a hard-working student.",
+      "level": 2,
+      "accepted_variants": [
+        "hardworking",
+        "hard working"
+      ]
+    },
+    {
+      "id": "g6-u3-v-31",
+      "review": "draft",
+      "word": "confident",
+      "ipa": "/ˈkɒnfɪdənt/",
+      "meaning_vi": "tự tin",
+      "emoji": "",
+      "image": "assets/g6-u3-v-31.webp",
+      "audio": null,
+      "example": "She feels confident on stage.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-32",
+      "review": "draft",
+      "word": "loving",
+      "ipa": "/ˈlʌvɪŋ/",
+      "meaning_vi": "giàu tình yêu thương",
+      "emoji": "❤️",
+      "image": "assets/g6-u3-v-32.webp",
+      "audio": null,
+      "example": "He is a loving child.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-33",
+      "review": "draft",
+      "word": "patient",
+      "ipa": "/ˈpeɪʃnt/",
+      "meaning_vi": "kiên nhẫn",
+      "emoji": "⏳",
+      "image": "assets/g6-u3-v-33.webp",
+      "audio": null,
+      "example": "My brother is patient with me.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-34",
+      "review": "draft",
+      "word": "magazine",
+      "ipa": "/ˌmæɡəˈziːn/",
+      "meaning_vi": "tạp chí",
+      "emoji": "",
+      "image": "assets/g6-u3-v-34.webp",
+      "audio": null,
+      "example": "Phong is reading a magazine.",
+      "level": 2,
+      "accepted_variants": [
+        "magazines"
+      ]
+    },
+    {
+      "id": "g6-u3-v-35",
+      "review": "draft",
+      "word": "summer camp",
+      "ipa": "/ˈsʌmə kæmp/",
+      "meaning_vi": "trại hè",
+      "emoji": "⛺",
+      "image": "assets/g6-u3-v-35.webp",
+      "audio": null,
+      "example": "We make friends at summer camp.",
+      "level": 2,
+      "accepted_variants": [
+        "summer camps"
+      ]
+    },
+    {
+      "id": "g6-u3-v-36",
+      "review": "draft",
+      "word": "take photos",
+      "ipa": "/teɪk ˈfəʊtəʊz/",
+      "meaning_vi": "chụp ảnh",
+      "emoji": "",
+      "image": "assets/g6-u3-v-36.webp",
+      "audio": null,
+      "example": "I like to take photos of my friends.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-37",
+      "review": "draft",
+      "word": "play the violin",
+      "ipa": "/pleɪ ðə ˌvaɪəˈlɪn/",
+      "meaning_vi": "chơi đàn vĩ cầm",
+      "emoji": "",
+      "image": "assets/g6-u3-v-37.webp",
+      "audio": null,
+      "example": "Can Nhung play the violin?",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-38",
+      "review": "draft",
+      "word": "play basketball",
+      "ipa": "/pleɪ ˈbɑːskɪtbɔːl/",
+      "meaning_vi": "chơi bóng rổ",
+      "emoji": "",
+      "image": "assets/g6-u3-v-38.webp",
+      "audio": null,
+      "example": "We play basketball after school.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-39",
+      "review": "draft",
+      "word": "cycle to school",
+      "ipa": "/ˈsaɪkl tə skuːl/",
+      "meaning_vi": "đạp xe đến trường",
+      "emoji": "",
+      "image": "assets/g6-u3-v-39.webp",
+      "audio": null,
+      "example": "I cycle to school every day.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-40",
+      "review": "draft",
+      "word": "reliable",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning_vi": "đáng tin cậy",
+      "emoji": "欄",
+      "image": "assets/g6-u3-v-40.webp",
+      "audio": null,
+      "example": "Good friends are reliable.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-41",
+      "review": "draft",
+      "word": "similar",
+      "ipa": "/ˈsɪmələ/",
+      "meaning_vi": "tương tự",
+      "emoji": "",
+      "image": "assets/g6-u3-v-41.webp",
+      "audio": null,
+      "example": "We have similar interests.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-42",
+      "review": "draft",
+      "word": "listen to music",
+      "ipa": "/ˈlɪsn tə ˈmjuːzɪk/",
+      "meaning_vi": "nghe nhạc",
+      "emoji": "",
+      "image": "assets/g6-u3-v-42.webp",
+      "audio": null,
+      "example": "We often listen to music together.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-43",
+      "review": "draft",
+      "word": "write a poem",
+      "ipa": "/raɪt ə ˈpəʊɪm/",
+      "meaning_vi": "viết một bài thơ",
+      "emoji": "",
+      "image": "assets/g6-u3-v-43.webp",
+      "audio": null,
+      "example": "Let's write a poem about friendship.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-44",
+      "review": "draft",
+      "word": "share lunch",
+      "ipa": "/ʃeə lʌntʃ/",
+      "meaning_vi": "chia sẻ bữa trưa",
+      "emoji": "",
+      "image": "assets/g6-u3-v-44.webp",
+      "audio": null,
+      "example": "We often share lunch at school.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g6-u3-v-45",
+      "review": "draft",
+      "word": "go swimming",
+      "ipa": "/ɡəʊ ˈswɪmɪŋ/",
+      "meaning_vi": "đi bơi",
+      "emoji": "",
+      "image": "assets/g6-u3-v-45.webp",
+      "audio": null,
+      "example": "We go swimming on Sundays.",
+      "level": 3,
+      "accepted_variants": []
+    }
+  ],
+  "patterns": [
+    {
+      "id": "g6-u3-p-01",
+      "review": "draft",
+      "level": 1,
+      "text": "I love picnics!",
+      "meaning_vi": "Mình thích đi dã ngoại!",
+      "audio": null,
+      "frame": "I ___ picnics!",
+      "slot_options": [
+        "love"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích đi dã ngoại!",
+      "free_required": [
+        [
+          "love"
+        ],
+        [
+          "picnics"
+        ]
+      ],
+      "free_example": "I love picnics!"
+    },
+    {
+      "id": "g6-u3-p-02",
+      "review": "draft",
+      "level": 1,
+      "text": "Please pass me the biscuits.",
+      "meaning_vi": "Làm ơn chuyển bánh quy cho mình.",
+      "audio": null,
+      "frame": "Please ___ me the biscuits.",
+      "slot_options": [
+        "pass"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Làm ơn chuyển bánh quy cho mình.",
+      "free_required": [
+        [
+          "pass"
+        ],
+        [
+          "biscuits"
+        ]
+      ],
+      "free_example": "Please pass me the biscuits."
+    },
+    {
+      "id": "g6-u3-p-03",
+      "review": "draft",
+      "level": 1,
+      "text": "What are you reading, Phong?",
+      "meaning_vi": "Phong ơi, bạn đang đọc gì vậy?",
+      "audio": null,
+      "frame": "What are you ___, Phong?",
+      "slot_options": [
+        "reading"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phong ơi, bạn đang đọc gì vậy?",
+      "free_required": [
+        [
+          "reading"
+        ],
+        [
+          "what"
+        ]
+      ],
+      "free_example": "What are you reading, Phong?"
+    },
+    {
+      "id": "g6-u3-p-04",
+      "review": "draft",
+      "level": 1,
+      "text": "It's my favourite magazine!",
+      "meaning_vi": "Đó là tạp chí mình thích nhất!",
+      "audio": null,
+      "frame": "It's my ___ magazine!",
+      "slot_options": [
+        "favourite"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đó là tạp chí mình thích nhất!",
+      "free_required": [
+        [
+          "favourite",
+          "favorite"
+        ],
+        [
+          "magazine"
+        ]
+      ],
+      "free_example": "It's my favourite magazine!"
+    },
+    {
+      "id": "g6-u3-p-05",
+      "review": "draft",
+      "level": 2,
+      "text": "She has glasses and long black hair.",
+      "meaning_vi": "Bạn ấy đeo kính và có mái tóc đen dài.",
+      "audio": null,
+      "frame": "She has glasses and ___.",
+      "slot_options": [
+        "long black hair"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy đeo kính và có mái tóc đen dài.",
+      "free_required": [
+        [
+          "long black hair"
+        ],
+        [
+          "glasses"
+        ]
+      ],
+      "free_example": "She has glasses and long black hair."
+    },
+    {
+      "id": "g6-u3-p-06",
+      "review": "draft",
+      "level": 1,
+      "text": "We're going to the bookshop.",
+      "meaning_vi": "Chúng mình đang đến hiệu sách.",
+      "audio": null,
+      "frame": "We're ___ to the bookshop.",
+      "slot_options": [
+        "going"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình đang đến hiệu sách.",
+      "free_required": [
+        [
+          "going"
+        ],
+        [
+          "bookshop"
+        ]
+      ],
+      "free_example": "We're going to the bookshop."
+    },
+    {
+      "id": "g6-u3-p-07",
+      "review": "draft",
+      "level": 1,
+      "text": "We're having a picnic.",
+      "meaning_vi": "Chúng mình đang đi dã ngoại.",
+      "audio": null,
+      "frame": "We're ___ a picnic.",
+      "slot_options": [
+        "having"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình đang đi dã ngoại.",
+      "free_required": [
+        [
+          "having"
+        ],
+        [
+          "picnic"
+        ]
+      ],
+      "free_example": "We're having a picnic."
+    },
+    {
+      "id": "g6-u3-p-08",
+      "review": "draft",
+      "level": 1,
+      "text": "We're bringing some biscuits.",
+      "meaning_vi": "Chúng mình đang mang theo ít bánh quy.",
+      "audio": null,
+      "frame": "We're ___ some biscuits.",
+      "slot_options": [
+        "bringing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình đang mang theo ít bánh quy.",
+      "free_required": [
+        [
+          "bringing"
+        ],
+        [
+          "biscuits"
+        ]
+      ],
+      "free_example": "We're bringing some biscuits."
+    },
+    {
+      "id": "g6-u3-p-09",
+      "review": "draft",
+      "level": 1,
+      "text": "We're playing together.",
+      "meaning_vi": "Chúng mình đang chơi cùng nhau.",
+      "audio": null,
+      "frame": "We're ___ together.",
+      "slot_options": [
+        "playing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình đang chơi cùng nhau.",
+      "free_required": [
+        [
+          "playing"
+        ],
+        [
+          "together"
+        ]
+      ],
+      "free_example": "We're playing together."
+    },
+    {
+      "id": "g6-u3-p-10",
+      "review": "draft",
+      "level": 2,
+      "text": "Nam is reading a book now.",
+      "meaning_vi": "Nam đang đọc sách.",
+      "audio": null,
+      "frame": "Nam ___ a book now.",
+      "slot_options": [
+        "is reading"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nam đang đọc sách.",
+      "free_required": [
+        [
+          "is reading"
+        ],
+        [
+          "now"
+        ]
+      ],
+      "free_example": "Nam is reading a book now."
+    },
+    {
+      "id": "g6-u3-p-11",
+      "review": "draft",
+      "level": 2,
+      "text": "They are playing football at the moment.",
+      "meaning_vi": "Lúc này họ đang chơi bóng đá.",
+      "audio": null,
+      "frame": "They ___ football at the moment.",
+      "slot_options": [
+        "are playing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lúc này họ đang chơi bóng đá.",
+      "free_required": [
+        [
+          "are playing"
+        ],
+        [
+          "football"
+        ]
+      ],
+      "free_example": "They are playing football at the moment."
+    },
+    {
+      "id": "g6-u3-p-12",
+      "review": "draft",
+      "level": 3,
+      "text": "My sister is not making a sandwich at present.",
+      "meaning_vi": "Hiện giờ chị mình không làm bánh mì kẹp.",
+      "audio": null,
+      "frame": "My sister ___ a sandwich at present.",
+      "slot_options": [
+        "is not making"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hiện giờ chị mình không làm bánh mì kẹp.",
+      "free_required": [
+        [
+          "is not making",
+          "isn't making"
+        ],
+        [
+          "sandwich"
+        ]
+      ],
+      "free_example": "My sister is not making a sandwich at present."
+    },
+    {
+      "id": "g6-u3-p-13",
+      "review": "draft",
+      "level": 3,
+      "text": "I am going to the supermarket at the moment.",
+      "meaning_vi": "Lúc này mình đang đến siêu thị.",
+      "audio": null,
+      "frame": "I ___ to the supermarket at the moment.",
+      "slot_options": [
+        "am going"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lúc này mình đang đến siêu thị.",
+      "free_required": [
+        [
+          "am going"
+        ],
+        [
+          "supermarket"
+        ]
+      ],
+      "free_example": "I am going to the supermarket at the moment."
+    },
+    {
+      "id": "g6-u3-p-14",
+      "review": "draft",
+      "level": 2,
+      "text": "Are they talking about their new friends?",
+      "meaning_vi": "Họ có đang nói về những người bạn mới không?",
+      "audio": null,
+      "frame": "Are they ___ about their new friends?",
+      "slot_options": [
+        "talking"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Họ có đang nói về những người bạn mới không?",
+      "free_required": [
+        [
+          "talking"
+        ],
+        [
+          "new friends"
+        ]
+      ],
+      "free_example": "Are they talking about their new friends?"
+    },
+    {
+      "id": "g6-u3-p-15",
+      "review": "draft",
+      "level": 2,
+      "text": "Is your sister making a cake?",
+      "meaning_vi": "Chị bạn đang làm bánh à?",
+      "audio": null,
+      "frame": "Is your sister ___ a cake?",
+      "slot_options": [
+        "making"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chị bạn đang làm bánh à?",
+      "free_required": [
+        [
+          "making"
+        ],
+        [
+          "cake"
+        ]
+      ],
+      "free_example": "Is your sister making a cake?"
+    },
+    {
+      "id": "g6-u3-p-16",
+      "review": "draft",
+      "level": 1,
+      "text": "Is your friend swimming?",
+      "meaning_vi": "Bạn của bạn đang bơi à?",
+      "audio": null,
+      "frame": "Is your friend ___?",
+      "slot_options": [
+        "swimming"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn của bạn đang bơi à?",
+      "free_required": [
+        [
+          "swimming"
+        ],
+        [
+          "friend"
+        ]
+      ],
+      "free_example": "Is your friend swimming?"
+    },
+    {
+      "id": "g6-u3-p-17",
+      "review": "draft",
+      "level": 2,
+      "text": "Are your friends cycling to school?",
+      "meaning_vi": "Các bạn của bạn đang đạp xe đến trường à?",
+      "audio": null,
+      "frame": "Are your friends ___ to school?",
+      "slot_options": [
+        "cycling"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các bạn của bạn đang đạp xe đến trường à?",
+      "free_required": [
+        [
+          "cycling"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "free_example": "Are your friends cycling to school?"
+    },
+    {
+      "id": "g6-u3-p-18",
+      "review": "draft",
+      "level": 3,
+      "text": "My best friend doesn't walk to school every day.",
+      "meaning_vi": "Bạn thân của mình không đi bộ đến trường hằng ngày.",
+      "audio": null,
+      "frame": "My best friend ___ to school every day.",
+      "slot_options": [
+        "doesn't walk"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn thân của mình không đi bộ đến trường hằng ngày.",
+      "free_required": [
+        [
+          "doesn't walk",
+          "does not walk"
+        ],
+        [
+          "school"
+        ]
+      ],
+      "free_example": "My best friend doesn't walk to school every day."
+    },
+    {
+      "id": "g6-u3-p-19",
+      "review": "draft",
+      "level": 1,
+      "text": "Sometimes she cycles.",
+      "meaning_vi": "Đôi khi bạn ấy đi xe đạp.",
+      "audio": null,
+      "frame": "Sometimes she ___.",
+      "slot_options": [
+        "cycles"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đôi khi bạn ấy đi xe đạp.",
+      "free_required": [
+        [
+          "cycles"
+        ],
+        [
+          "sometimes"
+        ]
+      ],
+      "free_example": "Sometimes she cycles."
+    },
+    {
+      "id": "g6-u3-p-20",
+      "review": "draft",
+      "level": 1,
+      "text": "Look! What is she playing?",
+      "meaning_vi": "Nhìn kìa! Bạn ấy đang chơi gì vậy?",
+      "audio": null,
+      "frame": "Look! What ___?",
+      "slot_options": [
+        "is she playing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhìn kìa! Bạn ấy đang chơi gì vậy?",
+      "free_required": [
+        [
+          "is she playing"
+        ],
+        [
+          "what"
+        ]
+      ],
+      "free_example": "Look! What is she playing?"
+    },
+    {
+      "id": "g6-u3-p-21",
+      "review": "draft",
+      "level": 3,
+      "text": "Do your friends study in the library every afternoon?",
+      "meaning_vi": "Các bạn của bạn có học ở thư viện mỗi chiều không?",
+      "audio": null,
+      "frame": "Do your friends ___ in the library every afternoon?",
+      "slot_options": [
+        "study"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các bạn của bạn có học ở thư viện mỗi chiều không?",
+      "free_required": [
+        [
+          "study"
+        ],
+        [
+          "every afternoon"
+        ]
+      ],
+      "free_example": "Do your friends study in the library every afternoon?"
+    },
+    {
+      "id": "g6-u3-p-22",
+      "review": "draft",
+      "level": 2,
+      "text": "I'm writing an email to my friend now.",
+      "meaning_vi": "Mình đang viết thư điện tử cho bạn.",
+      "audio": null,
+      "frame": "I'm ___ an email to my friend now.",
+      "slot_options": [
+        "writing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình đang viết thư điện tử cho bạn.",
+      "free_required": [
+        [
+          "writing"
+        ],
+        [
+          "email"
+        ]
+      ],
+      "free_example": "I'm writing an email to my friend now."
+    },
+    {
+      "id": "g6-u3-p-23",
+      "review": "draft",
+      "level": 2,
+      "text": "He isn't doing his homework now.",
+      "meaning_vi": "Bây giờ bạn ấy không làm bài tập về nhà.",
+      "audio": null,
+      "frame": "He ___ his homework now.",
+      "slot_options": [
+        "isn't doing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bây giờ bạn ấy không làm bài tập về nhà.",
+      "free_required": [
+        [
+          "isn't doing",
+          "is not doing"
+        ],
+        [
+          "homework"
+        ]
+      ],
+      "free_example": "He isn't doing his homework now."
+    },
+    {
+      "id": "g6-u3-p-24",
+      "review": "draft",
+      "level": 2,
+      "text": "What does your best friend look like?",
+      "meaning_vi": "Bạn thân của bạn trông như thế nào?",
+      "audio": null,
+      "frame": "What does your best friend ___?",
+      "slot_options": [
+        "look like"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn thân của bạn trông như thế nào?",
+      "free_required": [
+        [
+          "look like"
+        ],
+        [
+          "best friend"
+        ]
+      ],
+      "free_example": "What does your best friend look like?"
+    },
+    {
+      "id": "g6-u3-p-25",
+      "review": "draft",
+      "level": 2,
+      "text": "She's short with long black hair.",
+      "meaning_vi": "Bạn ấy thấp và có mái tóc đen dài.",
+      "audio": null,
+      "frame": "She's ___ with long black hair.",
+      "slot_options": [
+        "short"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy thấp và có mái tóc đen dài.",
+      "free_required": [
+        [
+          "short"
+        ],
+        [
+          "long black hair"
+        ]
+      ],
+      "free_example": "She's short with long black hair."
+    },
+    {
+      "id": "g6-u3-p-26",
+      "review": "draft",
+      "level": 1,
+      "text": "She has bright brown eyes.",
+      "meaning_vi": "Bạn ấy có đôi mắt nâu sáng.",
+      "audio": null,
+      "frame": "She has ___.",
+      "slot_options": [
+        "bright brown eyes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy có đôi mắt nâu sáng.",
+      "free_required": [
+        [
+          "bright brown eyes"
+        ],
+        [
+          "has"
+        ]
+      ],
+      "free_example": "She has bright brown eyes."
+    },
+    {
+      "id": "g6-u3-p-27",
+      "review": "draft",
+      "level": 1,
+      "text": "What's she like?",
+      "meaning_vi": "Tính tình bạn ấy thế nào?",
+      "audio": null,
+      "frame": "What's she ___?",
+      "slot_options": [
+        "like"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tính tình bạn ấy thế nào?",
+      "free_required": [
+        [
+          "like"
+        ],
+        [
+          "she"
+        ]
+      ],
+      "free_example": "What's she like?"
+    },
+    {
+      "id": "g6-u3-p-28",
+      "review": "draft",
+      "level": 1,
+      "text": "She's very kind and creative.",
+      "meaning_vi": "Bạn ấy rất tốt bụng và sáng tạo.",
+      "audio": null,
+      "frame": "She's very kind and ___.",
+      "slot_options": [
+        "creative"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy rất tốt bụng và sáng tạo.",
+      "free_required": [
+        [
+          "creative"
+        ],
+        [
+          "kind"
+        ]
+      ],
+      "free_example": "She's very kind and creative."
+    },
+    {
+      "id": "g6-u3-p-29",
+      "review": "draft",
+      "level": 1,
+      "text": "Everything here is in English!",
+      "meaning_vi": "Ở đây mọi thứ đều bằng tiếng Anh!",
+      "audio": null,
+      "frame": "Everything here is ___!",
+      "slot_options": [
+        "in English"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ở đây mọi thứ đều bằng tiếng Anh!",
+      "free_required": [
+        [
+          "in english"
+        ],
+        [
+          "everything"
+        ]
+      ],
+      "free_example": "Everything here is in English!"
+    },
+    {
+      "id": "g6-u3-p-30",
+      "review": "draft",
+      "level": 2,
+      "text": "Jimmy has blonde hair and blue eyes.",
+      "meaning_vi": "Jimmy có mái tóc vàng và đôi mắt xanh dương.",
+      "audio": null,
+      "frame": "Jimmy has ___ and blue eyes.",
+      "slot_options": [
+        "blonde hair"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Jimmy có mái tóc vàng và đôi mắt xanh dương.",
+      "free_required": [
+        [
+          "blonde hair",
+          "blond hair"
+        ],
+        [
+          "blue eyes"
+        ]
+      ],
+      "free_example": "Jimmy has blonde hair and blue eyes."
+    },
+    {
+      "id": "g6-u3-p-31",
+      "review": "draft",
+      "level": 1,
+      "text": "He's clever and creative.",
+      "meaning_vi": "Bạn ấy thông minh và sáng tạo.",
+      "audio": null,
+      "frame": "He's ___ and creative.",
+      "slot_options": [
+        "clever"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy thông minh và sáng tạo.",
+      "free_required": [
+        [
+          "clever"
+        ],
+        [
+          "creative"
+        ]
+      ],
+      "free_example": "He's clever and creative."
+    },
+    {
+      "id": "g6-u3-p-32",
+      "review": "draft",
+      "level": 1,
+      "text": "He likes taking photos.",
+      "meaning_vi": "Bạn ấy thích chụp ảnh.",
+      "audio": null,
+      "frame": "He likes ___.",
+      "slot_options": [
+        "taking photos"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy thích chụp ảnh.",
+      "free_required": [
+        [
+          "taking photos"
+        ],
+        [
+          "likes"
+        ]
+      ],
+      "free_example": "He likes taking photos."
+    },
+    {
+      "id": "g6-u3-p-33",
+      "review": "draft",
+      "level": 2,
+      "text": "He's sporty and plays basketball very well.",
+      "meaning_vi": "Bạn ấy mê thể thao và chơi bóng rổ rất giỏi.",
+      "audio": null,
+      "frame": "He's sporty and ___ very well.",
+      "slot_options": [
+        "plays basketball"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy mê thể thao và chơi bóng rổ rất giỏi.",
+      "free_required": [
+        [
+          "plays basketball"
+        ],
+        [
+          "sporty"
+        ]
+      ],
+      "free_example": "He's sporty and plays basketball very well."
+    },
+    {
+      "id": "g6-u3-p-34",
+      "review": "draft",
+      "level": 1,
+      "text": "Nhung has curly black hair.",
+      "meaning_vi": "Nhung có mái tóc đen xoăn.",
+      "audio": null,
+      "frame": "Nhung has ___.",
+      "slot_options": [
+        "curly black hair"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhung có mái tóc đen xoăn.",
+      "free_required": [
+        [
+          "curly black hair"
+        ],
+        [
+          "has"
+        ]
+      ],
+      "free_example": "Nhung has curly black hair."
+    },
+    {
+      "id": "g6-u3-p-35",
+      "review": "draft",
+      "level": 2,
+      "text": "She shared her lunch with me today.",
+      "meaning_vi": "Hôm nay bạn ấy đã chia bữa trưa cho mình.",
+      "audio": null,
+      "frame": "She ___ her lunch with me today.",
+      "slot_options": [
+        "shared"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hôm nay bạn ấy đã chia bữa trưa cho mình.",
+      "free_required": [
+        [
+          "shared"
+        ],
+        [
+          "lunch"
+        ]
+      ],
+      "free_example": "She shared her lunch with me today."
+    },
+    {
+      "id": "g6-u3-p-36",
+      "review": "draft",
+      "level": 1,
+      "text": "Jimmy's taking photos of me.",
+      "meaning_vi": "Jimmy đang chụp ảnh mình.",
+      "audio": null,
+      "frame": "Jimmy's ___ of me.",
+      "slot_options": [
+        "taking photos"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Jimmy đang chụp ảnh mình.",
+      "free_required": [
+        [
+          "taking photos"
+        ],
+        [
+          "of me"
+        ]
+      ],
+      "free_example": "Jimmy's taking photos of me."
+    },
+    {
+      "id": "g6-u3-p-37",
+      "review": "draft",
+      "level": 3,
+      "text": "Phong's reading a comic book, and Nhung's playing the violin.",
+      "meaning_vi": "Phong đang đọc truyện tranh còn Nhung đang chơi đàn vĩ cầm.",
+      "audio": null,
+      "frame": "Phong's reading a comic book, and Nhung's ___.",
+      "slot_options": [
+        "playing the violin"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phong đang đọc truyện tranh còn Nhung đang chơi đàn vĩ cầm.",
+      "free_required": [
+        [
+          "playing the violin"
+        ],
+        [
+          "reading"
+        ]
+      ],
+      "free_example": "Phong's reading a comic book, and Nhung's playing the violin."
+    },
+    {
+      "id": "g6-u3-p-38",
+      "review": "draft",
+      "level": 1,
+      "text": "My best friend is Lan.",
+      "meaning_vi": "Bạn thân của mình là Lan.",
+      "audio": null,
+      "frame": "My ___ is Lan.",
+      "slot_options": [
+        "best friend"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn thân của mình là Lan.",
+      "free_required": [
+        [
+          "best friend"
+        ],
+        [
+          "lan"
+        ]
+      ],
+      "free_example": "My best friend is Lan."
+    },
+    {
+      "id": "g6-u3-p-39",
+      "review": "draft",
+      "level": 2,
+      "text": "She studies with me in class 6A.",
+      "meaning_vi": "Bạn ấy học cùng mình ở lớp 6A.",
+      "audio": null,
+      "frame": "She ___ with me in class 6A.",
+      "slot_options": [
+        "studies"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy học cùng mình ở lớp 6A.",
+      "free_required": [
+        [
+          "studies"
+        ],
+        [
+          "with me"
+        ]
+      ],
+      "free_example": "She studies with me in class 6A."
+    },
+    {
+      "id": "g6-u3-p-40",
+      "review": "draft",
+      "level": 1,
+      "text": "She's tall and slim.",
+      "meaning_vi": "Bạn ấy cao và mảnh mai.",
+      "audio": null,
+      "frame": "She's tall and ___.",
+      "slot_options": [
+        "slim"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy cao và mảnh mai.",
+      "free_required": [
+        [
+          "slim"
+        ],
+        [
+          "tall"
+        ]
+      ],
+      "free_example": "She's tall and slim."
+    },
+    {
+      "id": "g6-u3-p-41",
+      "review": "draft",
+      "level": 3,
+      "text": "She has short black hair and a small mouth.",
+      "meaning_vi": "Bạn ấy có mái tóc đen ngắn và khuôn miệng nhỏ.",
+      "audio": null,
+      "frame": "She has ___ and a small mouth.",
+      "slot_options": [
+        "short black hair"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy có mái tóc đen ngắn và khuôn miệng nhỏ.",
+      "free_required": [
+        [
+          "short black hair"
+        ],
+        [
+          "small mouth"
+        ]
+      ],
+      "free_example": "She has short black hair and a small mouth."
+    },
+    {
+      "id": "g6-u3-p-42",
+      "review": "draft",
+      "level": 1,
+      "text": "She's very active and friendly.",
+      "meaning_vi": "Bạn ấy rất năng động và thân thiện.",
+      "audio": null,
+      "frame": "She's very ___ and friendly.",
+      "slot_options": [
+        "active"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy rất năng động và thân thiện.",
+      "free_required": [
+        [
+          "active"
+        ],
+        [
+          "friendly"
+        ]
+      ],
+      "free_example": "She's very active and friendly."
+    },
+    {
+      "id": "g6-u3-p-43",
+      "review": "draft",
+      "level": 2,
+      "text": "She likes playing sports and has many friends.",
+      "meaning_vi": "Bạn ấy thích chơi thể thao và có nhiều bạn.",
+      "audio": null,
+      "frame": "She likes ___ and has many friends.",
+      "slot_options": [
+        "playing sports"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy thích chơi thể thao và có nhiều bạn.",
+      "free_required": [
+        [
+          "playing sports"
+        ],
+        [
+          "many friends"
+        ]
+      ],
+      "free_example": "She likes playing sports and has many friends."
+    },
+    {
+      "id": "g6-u3-p-44",
+      "review": "draft",
+      "level": 2,
+      "text": "Look, she's playing football over there!",
+      "meaning_vi": "Nhìn kìa, bạn ấy đang đá bóng ở đằng kia!",
+      "audio": null,
+      "frame": "Look, she's ___ over there!",
+      "slot_options": [
+        "playing football"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhìn kìa, bạn ấy đang đá bóng ở đằng kia!",
+      "free_required": [
+        [
+          "playing football"
+        ],
+        [
+          "over there"
+        ]
+      ],
+      "free_example": "Look, she's playing football over there!"
+    },
+    {
+      "id": "g6-u3-p-45",
+      "review": "draft",
+      "level": 3,
+      "text": "She's short with long black hair and a big nose.",
+      "meaning_vi": "Bạn ấy thấp, có mái tóc đen dài và chiếc mũi to.",
+      "audio": null,
+      "frame": "She's short with ___ and a big nose.",
+      "slot_options": [
+        "long black hair"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy thấp, có mái tóc đen dài và chiếc mũi to.",
+      "free_required": [
+        [
+          "long black hair"
+        ],
+        [
+          "big nose"
+        ]
+      ],
+      "free_example": "She's short with long black hair and a big nose."
+    },
+    {
+      "id": "g6-u3-p-46",
+      "review": "draft",
+      "level": 3,
+      "text": "I like her because she's kind to me.",
+      "meaning_vi": "Mình quý bạn ấy vì bạn ấy tốt với mình.",
+      "audio": null,
+      "frame": "I like her ___ she's kind to me.",
+      "slot_options": [
+        "because"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình quý bạn ấy vì bạn ấy tốt với mình.",
+      "free_required": [
+        [
+          "because"
+        ],
+        [
+          "kind"
+        ]
+      ],
+      "free_example": "I like her because she's kind to me."
+    },
+    {
+      "id": "g6-u3-p-47",
+      "review": "draft",
+      "level": 2,
+      "text": "She helps me with my English.",
+      "meaning_vi": "Bạn ấy giúp mình học tiếng Anh.",
+      "audio": null,
+      "frame": "She ___ me with my English.",
+      "slot_options": [
+        "helps"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy giúp mình học tiếng Anh.",
+      "free_required": [
+        [
+          "helps"
+        ],
+        [
+          "english"
+        ]
+      ],
+      "free_example": "She helps me with my English."
+    },
+    {
+      "id": "g6-u3-p-48",
+      "review": "draft",
+      "level": 2,
+      "text": "She always does her homework before class.",
+      "meaning_vi": "Bạn ấy luôn làm bài tập về nhà trước giờ học.",
+      "audio": null,
+      "frame": "She always ___ her homework before class.",
+      "slot_options": [
+        "does"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy luôn làm bài tập về nhà trước giờ học.",
+      "free_required": [
+        [
+          "does"
+        ],
+        [
+          "before class"
+        ]
+      ],
+      "free_example": "She always does her homework before class."
+    },
+    {
+      "id": "g6-u3-p-49",
+      "review": "draft",
+      "level": 2,
+      "text": "Look, she's going to the library.",
+      "meaning_vi": "Nhìn kìa, bạn ấy đang đến thư viện.",
+      "audio": null,
+      "frame": "Look, she's ___ to the library.",
+      "slot_options": [
+        "going"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhìn kìa, bạn ấy đang đến thư viện.",
+      "free_required": [
+        [
+          "going"
+        ],
+        [
+          "library"
+        ]
+      ],
+      "free_example": "Look, she's going to the library."
+    },
+    {
+      "id": "g6-u3-p-50",
+      "review": "draft",
+      "level": 2,
+      "text": "Some boys are running around the class.",
+      "meaning_vi": "Một số bạn nam đang chạy quanh lớp.",
+      "audio": null,
+      "frame": "Some boys ___ around the class.",
+      "slot_options": [
+        "are running"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một số bạn nam đang chạy quanh lớp.",
+      "free_required": [
+        [
+          "are running"
+        ],
+        [
+          "around"
+        ]
+      ],
+      "free_example": "Some boys are running around the class."
+    },
+    {
+      "id": "g6-u3-p-51",
+      "review": "draft",
+      "level": 2,
+      "text": "Nam and Phong aren't talking.",
+      "meaning_vi": "Nam và Phong không nói chuyện lúc này.",
+      "audio": null,
+      "frame": "Nam and Phong ___.",
+      "slot_options": [
+        "aren't talking"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nam và Phong không nói chuyện lúc này.",
+      "free_required": [
+        [
+          "aren't talking",
+          "are not talking"
+        ],
+        [
+          "phong"
+        ]
+      ],
+      "free_example": "Nam and Phong aren't talking."
+    },
+    {
+      "id": "g6-u3-p-52",
+      "review": "draft",
+      "level": 1,
+      "text": "Mai usually cycles to school.",
+      "meaning_vi": "Mai thường đạp xe đến trường.",
+      "audio": null,
+      "frame": "Mai usually ___ to school.",
+      "slot_options": [
+        "cycles"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mai thường đạp xe đến trường.",
+      "free_required": [
+        [
+          "cycles"
+        ],
+        [
+          "usually"
+        ]
+      ],
+      "free_example": "Mai usually cycles to school."
+    },
+    {
+      "id": "g6-u3-p-53",
+      "review": "draft",
+      "level": 1,
+      "text": "Is he doing his homework?",
+      "meaning_vi": "Bạn ấy đang làm bài tập về nhà à?",
+      "audio": null,
+      "frame": "Is he ___ his homework?",
+      "slot_options": [
+        "doing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy đang làm bài tập về nhà à?",
+      "free_required": [
+        [
+          "doing"
+        ],
+        [
+          "homework"
+        ]
+      ],
+      "free_example": "Is he doing his homework?"
+    },
+    {
+      "id": "g6-u3-p-54",
+      "review": "draft",
+      "level": 3,
+      "text": "She is taking her dog out for a walk.",
+      "meaning_vi": "Bạn ấy đang dắt chó đi dạo.",
+      "audio": null,
+      "frame": "She ___ her dog out for a walk.",
+      "slot_options": [
+        "is taking"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy đang dắt chó đi dạo.",
+      "free_required": [
+        [
+          "is taking"
+        ],
+        [
+          "walk"
+        ]
+      ],
+      "free_example": "She is taking her dog out for a walk."
+    },
+    {
+      "id": "g6-u3-p-55",
+      "review": "draft",
+      "level": 2,
+      "text": "She is helping Mum in the kitchen.",
+      "meaning_vi": "Bạn ấy đang giúp mẹ trong bếp.",
+      "audio": null,
+      "frame": "She ___ Mum in the kitchen.",
+      "slot_options": [
+        "is helping"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy đang giúp mẹ trong bếp.",
+      "free_required": [
+        [
+          "is helping"
+        ],
+        [
+          "kitchen"
+        ]
+      ],
+      "free_example": "She is helping Mum in the kitchen."
+    },
+    {
+      "id": "g6-u3-p-56",
+      "review": "draft",
+      "level": 2,
+      "text": "Listen! Someone is knocking at the door.",
+      "meaning_vi": "Nghe kìa! Có ai đang gõ cửa.",
+      "audio": null,
+      "frame": "Listen! Someone ___ at the door.",
+      "slot_options": [
+        "is knocking"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nghe kìa! Có ai đang gõ cửa.",
+      "free_required": [
+        [
+          "is knocking"
+        ],
+        [
+          "door"
+        ]
+      ],
+      "free_example": "Listen! Someone is knocking at the door."
+    },
+    {
+      "id": "g6-u3-p-57",
+      "review": "draft",
+      "level": 2,
+      "text": "I'm writing a letter to my parents.",
+      "meaning_vi": "Mình đang viết thư cho bố mẹ.",
+      "audio": null,
+      "frame": "I'm ___ a letter to my parents.",
+      "slot_options": [
+        "writing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình đang viết thư cho bố mẹ.",
+      "free_required": [
+        [
+          "writing"
+        ],
+        [
+          "parents"
+        ]
+      ],
+      "free_example": "I'm writing a letter to my parents."
+    },
+    {
+      "id": "g6-u3-p-58",
+      "review": "draft",
+      "level": 1,
+      "text": "Who is he talking about?",
+      "meaning_vi": "Bạn ấy đang nói về ai vậy?",
+      "audio": null,
+      "frame": "Who is he ___?",
+      "slot_options": [
+        "talking about"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy đang nói về ai vậy?",
+      "free_required": [
+        [
+          "talking about"
+        ],
+        [
+          "who"
+        ]
+      ],
+      "free_example": "Who is he talking about?"
+    },
+    {
+      "id": "g6-u3-p-59",
+      "review": "draft",
+      "level": 2,
+      "text": "Are they reading books in the library?",
+      "meaning_vi": "Họ đang đọc sách trong thư viện à?",
+      "audio": null,
+      "frame": "Are they ___ books in the library?",
+      "slot_options": [
+        "reading"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Họ đang đọc sách trong thư viện à?",
+      "free_required": [
+        [
+          "reading"
+        ],
+        [
+          "library"
+        ]
+      ],
+      "free_example": "Are they reading books in the library?"
+    },
+    {
+      "id": "g6-u3-p-60",
+      "review": "draft",
+      "level": 2,
+      "text": "He is wearing a T-shirt and shorts today.",
+      "meaning_vi": "Hôm nay bạn ấy đang mặc áo thun và quần đùi.",
+      "audio": null,
+      "frame": "He ___ a T-shirt and shorts today.",
+      "slot_options": [
+        "is wearing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hôm nay bạn ấy đang mặc áo thun và quần đùi.",
+      "free_required": [
+        [
+          "is wearing"
+        ],
+        [
+          "shorts"
+        ]
+      ],
+      "free_example": "He is wearing a T-shirt and shorts today."
+    },
+    {
+      "id": "g6-u3-p-61",
+      "review": "draft",
+      "level": 1,
+      "text": "He likes eating apples.",
+      "meaning_vi": "Bạn ấy thích ăn táo.",
+      "audio": null,
+      "frame": "He ___ eating apples.",
+      "slot_options": [
+        "likes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy thích ăn táo.",
+      "free_required": [
+        [
+          "likes"
+        ],
+        [
+          "apples"
+        ]
+      ],
+      "free_example": "He likes eating apples."
+    },
+    {
+      "id": "g6-u3-p-62",
+      "review": "draft",
+      "level": 3,
+      "text": "Now he is looking at me and smiling at me.",
+      "meaning_vi": "Bây giờ bạn ấy đang nhìn mình và mỉm cười với mình.",
+      "audio": null,
+      "frame": "Now he is looking at me and ___ at me.",
+      "slot_options": [
+        "smiling"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bây giờ bạn ấy đang nhìn mình và mỉm cười với mình.",
+      "free_required": [
+        [
+          "smiling"
+        ],
+        [
+          "looking"
+        ]
+      ],
+      "free_example": "Now he is looking at me and smiling at me."
+    },
+    {
+      "id": "g6-u3-p-63",
+      "review": "draft",
+      "level": 3,
+      "text": "Our grandparents are watching TV in the living room.",
+      "meaning_vi": "Ông bà chúng mình đang xem ti vi trong phòng khách.",
+      "audio": null,
+      "frame": "Our grandparents ___ TV in the living room.",
+      "slot_options": [
+        "are watching"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ông bà chúng mình đang xem ti vi trong phòng khách.",
+      "free_required": [
+        [
+          "are watching"
+        ],
+        [
+          "living room"
+        ]
+      ],
+      "free_example": "Our grandparents are watching TV in the living room."
+    },
+    {
+      "id": "g6-u3-p-64",
+      "review": "draft",
+      "level": 2,
+      "text": "My sister is swimming in the pool now.",
+      "meaning_vi": "Chị mình đang bơi trong bể bơi.",
+      "audio": null,
+      "frame": "My sister ___ in the pool now.",
+      "slot_options": [
+        "is swimming"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chị mình đang bơi trong bể bơi.",
+      "free_required": [
+        [
+          "is swimming"
+        ],
+        [
+          "pool"
+        ]
+      ],
+      "free_example": "My sister is swimming in the pool now."
+    },
+    {
+      "id": "g6-u3-p-65",
+      "review": "draft",
+      "level": 3,
+      "text": "My best friend isn't learning English at the moment.",
+      "meaning_vi": "Lúc này bạn thân của mình không học tiếng Anh.",
+      "audio": null,
+      "frame": "My best friend ___ English at the moment.",
+      "slot_options": [
+        "isn't learning"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lúc này bạn thân của mình không học tiếng Anh.",
+      "free_required": [
+        [
+          "isn't learning",
+          "is not learning"
+        ],
+        [
+          "english"
+        ]
+      ],
+      "free_example": "My best friend isn't learning English at the moment."
+    },
+    {
+      "id": "g6-u3-p-66",
+      "review": "draft",
+      "level": 3,
+      "text": "I'm not reading. I'm listening to music.",
+      "meaning_vi": "Mình không đọc sách. Mình đang nghe nhạc.",
+      "audio": null,
+      "frame": "I'm not reading. I'm ___ to music.",
+      "slot_options": [
+        "listening"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình không đọc sách. Mình đang nghe nhạc.",
+      "free_required": [
+        [
+          "listening"
+        ],
+        [
+          "not reading"
+        ]
+      ],
+      "free_example": "I'm not reading. I'm listening to music."
+    },
+    {
+      "id": "g6-u3-p-67",
+      "review": "draft",
+      "level": 3,
+      "text": "We are cooking dinner in the kitchen at present.",
+      "meaning_vi": "Hiện giờ chúng mình đang nấu bữa tối trong bếp.",
+      "audio": null,
+      "frame": "We ___ dinner in the kitchen at present.",
+      "slot_options": [
+        "are cooking"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hiện giờ chúng mình đang nấu bữa tối trong bếp.",
+      "free_required": [
+        [
+          "are cooking"
+        ],
+        [
+          "dinner"
+        ]
+      ],
+      "free_example": "We are cooking dinner in the kitchen at present."
+    },
+    {
+      "id": "g6-u3-p-68",
+      "review": "draft",
+      "level": 1,
+      "text": "I'm writing a poem.",
+      "meaning_vi": "Mình đang viết một bài thơ.",
+      "audio": null,
+      "frame": "I'm ___ a poem.",
+      "slot_options": [
+        "writing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình đang viết một bài thơ.",
+      "free_required": [
+        [
+          "writing"
+        ],
+        [
+          "poem"
+        ]
+      ],
+      "free_example": "I'm writing a poem."
+    },
+    {
+      "id": "g6-u3-p-69",
+      "review": "draft",
+      "level": 2,
+      "text": "My grandma is my best friend.",
+      "meaning_vi": "Bà là người bạn thân nhất của mình.",
+      "audio": null,
+      "frame": "My ___ is my best friend.",
+      "slot_options": [
+        "grandma"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bà là người bạn thân nhất của mình.",
+      "free_required": [
+        [
+          "grandma"
+        ],
+        [
+          "best friend"
+        ]
+      ],
+      "free_example": "My grandma is my best friend."
+    },
+    {
+      "id": "g6-u3-p-70",
+      "review": "draft",
+      "level": 3,
+      "text": "She has a round face with long, white hair.",
+      "meaning_vi": "Bà có khuôn mặt tròn và mái tóc bạc dài.",
+      "audio": null,
+      "frame": "She has a ___ with long, white hair.",
+      "slot_options": [
+        "round face"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bà có khuôn mặt tròn và mái tóc bạc dài.",
+      "free_required": [
+        [
+          "round face"
+        ],
+        [
+          "white hair"
+        ]
+      ],
+      "free_example": "She has a round face with long, white hair."
+    },
+    {
+      "id": "g6-u3-p-71",
+      "review": "draft",
+      "level": 3,
+      "text": "She teaches me to wash the dishes and cook dinner.",
+      "meaning_vi": "Bà dạy mình rửa bát và nấu bữa tối.",
+      "audio": null,
+      "frame": "She teaches me to ___ and cook dinner.",
+      "slot_options": [
+        "wash the dishes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bà dạy mình rửa bát và nấu bữa tối.",
+      "free_required": [
+        [
+          "wash the dishes"
+        ],
+        [
+          "cook dinner"
+        ]
+      ],
+      "free_example": "She teaches me to wash the dishes and cook dinner."
+    },
+    {
+      "id": "g6-u3-p-72",
+      "review": "draft",
+      "level": 2,
+      "text": "She helps them when she can.",
+      "meaning_vi": "Bà giúp họ khi có thể.",
+      "audio": null,
+      "frame": "She ___ them when she can.",
+      "slot_options": [
+        "helps"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bà giúp họ khi có thể.",
+      "free_required": [
+        [
+          "helps"
+        ],
+        [
+          "when"
+        ]
+      ],
+      "free_example": "She helps them when she can."
+    },
+    {
+      "id": "g6-u3-p-73",
+      "review": "draft",
+      "level": 2,
+      "text": "She makes me laugh all the time.",
+      "meaning_vi": "Bà lúc nào cũng làm mình cười.",
+      "audio": null,
+      "frame": "She makes me ___ all the time.",
+      "slot_options": [
+        "laugh"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bà lúc nào cũng làm mình cười.",
+      "free_required": [
+        [
+          "laugh"
+        ],
+        [
+          "makes"
+        ]
+      ],
+      "free_example": "She makes me laugh all the time."
+    },
+    {
+      "id": "g6-u3-p-74",
+      "review": "draft",
+      "level": 2,
+      "text": "I think good friends are reliable.",
+      "meaning_vi": "Mình nghĩ những người bạn tốt rất đáng tin cậy.",
+      "audio": null,
+      "frame": "I think good friends are ___.",
+      "slot_options": [
+        "reliable"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình nghĩ những người bạn tốt rất đáng tin cậy.",
+      "free_required": [
+        [
+          "reliable"
+        ],
+        [
+          "good friends"
+        ]
+      ],
+      "free_example": "I think good friends are reliable."
+    },
+    {
+      "id": "g6-u3-p-75",
+      "review": "draft",
+      "level": 1,
+      "text": "They never lie to you.",
+      "meaning_vi": "Họ không bao giờ nói dối bạn.",
+      "audio": null,
+      "frame": "They never ___ to you.",
+      "slot_options": [
+        "lie"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Họ không bao giờ nói dối bạn.",
+      "free_required": [
+        [
+          "lie"
+        ],
+        [
+          "never"
+        ]
+      ],
+      "free_example": "They never lie to you."
+    },
+    {
+      "id": "g6-u3-p-76",
+      "review": "draft",
+      "level": 1,
+      "text": "They always listen to you.",
+      "meaning_vi": "Họ luôn lắng nghe bạn.",
+      "audio": null,
+      "frame": "They always ___ to you.",
+      "slot_options": [
+        "listen"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Họ luôn lắng nghe bạn.",
+      "free_required": [
+        [
+          "listen"
+        ],
+        [
+          "always"
+        ]
+      ],
+      "free_example": "They always listen to you."
+    },
+    {
+      "id": "g6-u3-p-77",
+      "review": "draft",
+      "level": 3,
+      "text": "But do we have to be similar?",
+      "meaning_vi": "Nhưng chúng ta có cần phải giống nhau không?",
+      "audio": null,
+      "frame": "But do we have to be ___?",
+      "slot_options": [
+        "similar"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhưng chúng ta có cần phải giống nhau không?",
+      "free_required": [
+        [
+          "similar"
+        ],
+        [
+          "have to"
+        ]
+      ],
+      "free_example": "But do we have to be similar?"
+    },
+    {
+      "id": "g6-u3-p-78",
+      "review": "draft",
+      "level": 3,
+      "text": "By the way, what do you often do with your friends?",
+      "meaning_vi": "À mà bạn thường làm gì cùng bạn bè?",
+      "audio": null,
+      "frame": "By the way, what do you ___ do with your friends?",
+      "slot_options": [
+        "often"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: À mà bạn thường làm gì cùng bạn bè?",
+      "free_required": [
+        [
+          "often"
+        ],
+        [
+          "friends"
+        ]
+      ],
+      "free_example": "By the way, what do you often do with your friends?"
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "g6-u3-d-1",
+      "review": "draft",
+      "level": 1,
+      "title": "A new friend",
+      "title_vi": "Một người bạn mới",
+      "roles": [
+        "Alex",
+        "Minh"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "Who's your best friend?",
+          "hint_vi": "Ai là bạn thân của bạn?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "My best friend is Lan.",
+          "hint_vi": "Bạn thân của mình là Lan.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What does she look like?",
+          "hint_vi": "Bạn ấy trông thế nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "She's tall and slim.",
+          "hint_vi": "Bạn ấy cao và mảnh mai.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What's she like?",
+          "hint_vi": "Tính tình bạn ấy thế nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "She's active and friendly.",
+          "hint_vi": "Bạn ấy năng động và thân thiện.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g6-u3-d-2",
+      "review": "draft",
+      "level": 2,
+      "title": "At the picnic",
+      "title_vi": "Trong buổi dã ngoại",
+      "roles": [
+        "Alex",
+        "Minh"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "What are you doing?",
+          "hint_vi": "Bạn đang làm gì vậy?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "I'm having a picnic.",
+          "hint_vi": "Mình đang đi dã ngoại.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Who is with you?",
+          "hint_vi": "Ai đi cùng bạn?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "I'm with Phong.",
+          "hint_vi": "Mình đi cùng Phong.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What is he reading?",
+          "hint_vi": "Bạn ấy đang đọc gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "He's reading a magazine.",
+          "hint_vi": "Bạn ấy đang đọc tạp chí.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g6-u3-d-3",
+      "review": "draft",
+      "level": 2,
+      "title": "A photo from camp",
+      "title_vi": "Bức ảnh ở trại hè",
+      "roles": [
+        "Alex",
+        "Minh"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "Who's the boy with blonde hair?",
+          "hint_vi": "Bạn nam tóc vàng là ai?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "That's Jimmy.",
+          "hint_vi": "Đó là Jimmy.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What's he doing?",
+          "hint_vi": "Bạn ấy đang làm gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "He's taking photos of Nam.",
+          "hint_vi": "Bạn ấy đang chụp ảnh Nam.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What is Phong doing?",
+          "hint_vi": "Phong đang làm gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "He's reading a comic book.",
+          "hint_vi": "Bạn ấy đang đọc truyện tranh.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g6-u3-d-4",
+      "review": "draft",
+      "level": 3,
+      "title": "A good friend",
+      "title_vi": "Một người bạn tốt",
+      "roles": [
+        "Alex",
+        "Minh"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "Why do you like Chi?",
+          "hint_vi": "Vì sao bạn quý Chi?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "I like her because she's kind to me.",
+          "hint_vi": "Mình quý bạn ấy vì bạn ấy tốt với mình.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "How does she help you?",
+          "hint_vi": "Bạn ấy giúp bạn thế nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "She helps me with my English.",
+          "hint_vi": "Bạn ấy giúp mình học tiếng Anh.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "When does she usually do her homework?",
+          "hint_vi": "Bạn ấy thường làm bài tập về nhà khi nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Minh",
+          "text": "She usually does it before class.",
+          "hint_vi": "Bạn ấy thường làm trước giờ học.",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "g6-u3-r-1",
+      "review": "draft",
+      "level": 1,
+      "title": "A new friend",
+      "situation_vi": "Giới thiệu bạn mới trong lớp.",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Describe a classmate.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Who's your best friend?",
+          "expect_any": [
+            "lan",
+            "mai",
+            "nam",
+            "chi"
+          ],
+          "hint": "My best friend is Lan."
+        },
+        {
+          "bot": "What does she look like?",
+          "expect_any": [
+            "tall",
+            "short",
+            "slim"
+          ],
+          "hint": "She's tall and slim."
+        },
+        {
+          "bot": "What's she like?",
+          "expect_any": [
+            "active",
+            "friendly",
+            "kind"
+          ],
+          "hint": "She's active and friendly."
+        },
+        {
+          "bot": "What sport does she like?",
+          "expect_any": [
+            "football",
+            "basketball",
+            "badminton"
+          ],
+          "hint": "She likes football."
+        }
+      ],
+      "closing": "Now I know who Lan is!"
+    },
+    {
+      "id": "g6-u3-r-2",
+      "review": "draft",
+      "level": 2,
+      "title": "At the picnic",
+      "situation_vi": "Bạn và Phong đang ăn nhẹ ở công viên. Hãy nói về những gì đang diễn ra.",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Ask and answer about a picnic.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What are you doing?",
+          "expect_any": [
+            "picnic",
+            "eating"
+          ],
+          "hint": "I'm having a picnic."
+        },
+        {
+          "bot": "Who is with you?",
+          "expect_any": [
+            "phong",
+            "nam",
+            "mai",
+            "friends"
+          ],
+          "hint": "I'm with Phong."
+        },
+        {
+          "bot": "What is he reading?",
+          "expect_any": [
+            "magazine",
+            "book",
+            "comic"
+          ],
+          "hint": "He's reading a magazine."
+        },
+        {
+          "bot": "What are you eating?",
+          "expect_any": [
+            "biscuits",
+            "cookies",
+            "sandwich",
+            "apples"
+          ],
+          "hint": "I'm eating some biscuits."
+        }
+      ],
+      "closing": "Enjoy your picnic!"
+    },
+    {
+      "id": "g6-u3-r-3",
+      "review": "draft",
+      "level": 2,
+      "title": "A photo from camp",
+      "situation_vi": "Bạn đang xem ảnh trại hè của Nam. Hãy nhận diện Jimmy và mô tả hoạt động của các bạn.",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Describe friends at summer camp.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Who's the boy with blonde hair?",
+          "expect_any": [
+            "jimmy"
+          ],
+          "hint": "That's Jimmy."
+        },
+        {
+          "bot": "What's he doing?",
+          "expect_any": [
+            "taking photos",
+            "taking pictures"
+          ],
+          "hint": "He's taking photos of Nam."
+        },
+        {
+          "bot": "What is Phong doing?",
+          "expect_any": [
+            "reading a comic",
+            "reading a book"
+          ],
+          "hint": "He's reading a comic book."
+        },
+        {
+          "bot": "What about Nhung?",
+          "expect_any": [
+            "playing the violin",
+            "playing violin"
+          ],
+          "hint": "She's playing the violin."
+        }
+      ],
+      "closing": "That sounds like a fun day at camp!"
+    },
+    {
+      "id": "g6-u3-r-4",
+      "review": "draft",
+      "level": 3,
+      "title": "A good friend",
+      "situation_vi": "Hãy nói về Chi, thói quen của bạn ấy và điều bạn ấy đang làm lúc này.",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Explain why you like a friend and describe her routine.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Why do you like Chi?",
+          "expect_any": [
+            "kind",
+            "friendly",
+            "caring",
+            "helpful"
+          ],
+          "hint": "I like her because she's kind to me."
+        },
+        {
+          "bot": "How does she help you?",
+          "expect_any": [
+            "english",
+            "homework",
+            "maths",
+            "math"
+          ],
+          "hint": "She helps me with my English."
+        },
+        {
+          "bot": "When does she usually do her homework?",
+          "expect_any": [
+            "before class",
+            "after school",
+            "in the evening"
+          ],
+          "hint": "She usually does it before class."
+        },
+        {
+          "bot": "Where is she going now?",
+          "expect_any": [
+            "library",
+            "school",
+            "bookshop"
+          ],
+          "hint": "She's going to the library."
+        }
+      ],
+      "closing": "Chi sounds like a wonderful friend!"
+    }
+  ]
+}
