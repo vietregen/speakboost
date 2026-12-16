@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema_version": 1,
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null,
+    "status": "approved",
+    "reviewed_by": "Giáo viên (điền tên khi lưu trữ)",
+    "reviewed_at": "2026-12-16",
     "book": "Global Success 6",
     "grade": 6,
     "unit": 3,
     "title": "My Friends",
     "title_vi": "Bạn bè của tôi",
-    "version": "1.0.0-draft",
+    "version": "1.0.0",
     "note": "SGK tr. 26–34, SBT tr. 17–19, lời bài nghe GV tr. 19. Xem bảng nguồn kèm theo.",
     "display_label": "Lớp 6 · Unit 3"
   },
@@ -33,7 +33,7 @@
   "vocabulary": [
     {
       "id": "g6-u3-v-01",
-      "review": "draft",
+      "review": "approved",
       "word": "eyes",
       "ipa": "/aɪz/",
       "meaning_vi": "đôi mắt",
@@ -48,7 +48,7 @@
     },
     {
       "id": "g6-u3-v-02",
-      "review": "draft",
+      "review": "approved",
       "word": "ear",
       "ipa": "/ɪə/",
       "meaning_vi": "tai",
@@ -63,7 +63,7 @@
     },
     {
       "id": "g6-u3-v-03",
-      "review": "draft",
+      "review": "approved",
       "word": "nose",
       "ipa": "/nəʊz/",
       "meaning_vi": "mũi",
@@ -78,7 +78,7 @@
     },
     {
       "id": "g6-u3-v-04",
-      "review": "draft",
+      "review": "approved",
       "word": "mouth",
       "ipa": "/maʊθ/",
       "meaning_vi": "miệng",
@@ -93,7 +93,7 @@
     },
     {
       "id": "g6-u3-v-05",
-      "review": "draft",
+      "review": "approved",
       "word": "hand",
       "ipa": "/hænd/",
       "meaning_vi": "bàn tay",
@@ -108,7 +108,7 @@
     },
     {
       "id": "g6-u3-v-06",
-      "review": "draft",
+      "review": "approved",
       "word": "arm",
       "ipa": "/ɑːm/",
       "meaning_vi": "cánh tay",
@@ -123,7 +123,7 @@
     },
     {
       "id": "g6-u3-v-07",
-      "review": "draft",
+      "review": "approved",
       "word": "leg",
       "ipa": "/leɡ/",
       "meaning_vi": "chân",
@@ -138,7 +138,7 @@
     },
     {
       "id": "g6-u3-v-08",
-      "review": "draft",
+      "review": "approved",
       "word": "foot",
       "ipa": "/fʊt/",
       "meaning_vi": "bàn chân",
@@ -153,7 +153,7 @@
     },
     {
       "id": "g6-u3-v-09",
-      "review": "draft",
+      "review": "approved",
       "word": "glasses",
       "ipa": "/ˈɡlɑːsɪz/",
       "meaning_vi": "kính đeo mắt",
@@ -166,7 +166,7 @@
     },
     {
       "id": "g6-u3-v-10",
-      "review": "draft",
+      "review": "approved",
       "word": "hair",
       "ipa": "/heə/",
       "meaning_vi": "tóc",
@@ -179,7 +179,7 @@
     },
     {
       "id": "g6-u3-v-11",
-      "review": "draft",
+      "review": "approved",
       "word": "short",
       "ipa": "/ʃɔːt/",
       "meaning_vi": "ngắn, thấp",
@@ -192,7 +192,7 @@
     },
     {
       "id": "g6-u3-v-12",
-      "review": "draft",
+      "review": "approved",
       "word": "tall",
       "ipa": "/tɔːl/",
       "meaning_vi": "cao",
@@ -205,7 +205,7 @@
     },
     {
       "id": "g6-u3-v-13",
-      "review": "draft",
+      "review": "approved",
       "word": "strong",
       "ipa": "/strɒŋ/",
       "meaning_vi": "khỏe, mạnh",
@@ -218,7 +218,7 @@
     },
     {
       "id": "g6-u3-v-14",
-      "review": "draft",
+      "review": "approved",
       "word": "funny",
       "ipa": "/ˈfʌni/",
       "meaning_vi": "hài hước",
@@ -231,7 +231,7 @@
     },
     {
       "id": "g6-u3-v-15",
-      "review": "draft",
+      "review": "approved",
       "word": "shy",
       "ipa": "/ʃaɪ/",
       "meaning_vi": "nhút nhát",
@@ -244,7 +244,7 @@
     },
     {
       "id": "g6-u3-v-16",
-      "review": "draft",
+      "review": "approved",
       "word": "friendly",
       "ipa": "/ˈfrendli/",
       "meaning_vi": "thân thiện",
@@ -257,7 +257,7 @@
     },
     {
       "id": "g6-u3-v-17",
-      "review": "draft",
+      "review": "approved",
       "word": "kind",
       "ipa": "/kaɪnd/",
       "meaning_vi": "tốt bụng",
@@ -270,7 +270,7 @@
     },
     {
       "id": "g6-u3-v-18",
-      "review": "draft",
+      "review": "approved",
       "word": "friend",
       "ipa": "/frend/",
       "meaning_vi": "người bạn",
@@ -285,7 +285,7 @@
     },
     {
       "id": "g6-u3-v-19",
-      "review": "draft",
+      "review": "approved",
       "word": "picnic",
       "ipa": "/ˈpɪknɪk/",
       "meaning_vi": "buổi dã ngoại",
@@ -300,7 +300,7 @@
     },
     {
       "id": "g6-u3-v-20",
-      "review": "draft",
+      "review": "approved",
       "word": "biscuit",
       "ipa": "/ˈbɪskɪt/",
       "meaning_vi": "bánh quy",
@@ -315,7 +315,7 @@
     },
     {
       "id": "g6-u3-v-21",
-      "review": "draft",
+      "review": "approved",
       "word": "curly hair",
       "ipa": "/ˈkɜːli heə/",
       "meaning_vi": "tóc xoăn",
@@ -328,7 +328,7 @@
     },
     {
       "id": "g6-u3-v-22",
-      "review": "draft",
+      "review": "approved",
       "word": "blonde hair",
       "ipa": "/blɒnd heə/",
       "meaning_vi": "tóc vàng",
@@ -343,7 +343,7 @@
     },
     {
       "id": "g6-u3-v-23",
-      "review": "draft",
+      "review": "approved",
       "word": "round face",
       "ipa": "/raʊnd feɪs/",
       "meaning_vi": "khuôn mặt tròn",
@@ -356,7 +356,7 @@
     },
     {
       "id": "g6-u3-v-24",
-      "review": "draft",
+      "review": "approved",
       "word": "active",
       "ipa": "/ˈæktɪv/",
       "meaning_vi": "năng động",
@@ -369,7 +369,7 @@
     },
     {
       "id": "g6-u3-v-25",
-      "review": "draft",
+      "review": "approved",
       "word": "sporty",
       "ipa": "/ˈspɔːti/",
       "meaning_vi": "yêu thể thao",
@@ -382,7 +382,7 @@
     },
     {
       "id": "g6-u3-v-26",
-      "review": "draft",
+      "review": "approved",
       "word": "clever",
       "ipa": "/ˈklevə/",
       "meaning_vi": "thông minh",
@@ -395,7 +395,7 @@
     },
     {
       "id": "g6-u3-v-27",
-      "review": "draft",
+      "review": "approved",
       "word": "creative",
       "ipa": "/kriˈeɪtɪv/",
       "meaning_vi": "sáng tạo",
@@ -408,7 +408,7 @@
     },
     {
       "id": "g6-u3-v-28",
-      "review": "draft",
+      "review": "approved",
       "word": "caring",
       "ipa": "/ˈkeərɪŋ/",
       "meaning_vi": "biết quan tâm",
@@ -421,7 +421,7 @@
     },
     {
       "id": "g6-u3-v-29",
-      "review": "draft",
+      "review": "approved",
       "word": "careful",
       "ipa": "/ˈkeəfl/",
       "meaning_vi": "cẩn thận",
@@ -434,7 +434,7 @@
     },
     {
       "id": "g6-u3-v-30",
-      "review": "draft",
+      "review": "approved",
       "word": "hard-working",
       "ipa": "/ˌhɑːd ˈwɜːkɪŋ/",
       "meaning_vi": "chăm chỉ",
@@ -450,7 +450,7 @@
     },
     {
       "id": "g6-u3-v-31",
-      "review": "draft",
+      "review": "approved",
       "word": "confident",
       "ipa": "/ˈkɒnfɪdənt/",
       "meaning_vi": "tự tin",
@@ -463,7 +463,7 @@
     },
     {
       "id": "g6-u3-v-32",
-      "review": "draft",
+      "review": "approved",
       "word": "loving",
       "ipa": "/ˈlʌvɪŋ/",
       "meaning_vi": "giàu tình yêu thương",
@@ -476,7 +476,7 @@
     },
     {
       "id": "g6-u3-v-33",
-      "review": "draft",
+      "review": "approved",
       "word": "patient",
       "ipa": "/ˈpeɪʃnt/",
       "meaning_vi": "kiên nhẫn",
@@ -489,7 +489,7 @@
     },
     {
       "id": "g6-u3-v-34",
-      "review": "draft",
+      "review": "approved",
       "word": "magazine",
       "ipa": "/ˌmæɡəˈziːn/",
       "meaning_vi": "tạp chí",
@@ -504,7 +504,7 @@
     },
     {
       "id": "g6-u3-v-35",
-      "review": "draft",
+      "review": "approved",
       "word": "summer camp",
       "ipa": "/ˈsʌmə kæmp/",
       "meaning_vi": "trại hè",
@@ -519,7 +519,7 @@
     },
     {
       "id": "g6-u3-v-36",
-      "review": "draft",
+      "review": "approved",
       "word": "take photos",
       "ipa": "/teɪk ˈfəʊtəʊz/",
       "meaning_vi": "chụp ảnh",
@@ -532,7 +532,7 @@
     },
     {
       "id": "g6-u3-v-37",
-      "review": "draft",
+      "review": "approved",
       "word": "play the violin",
       "ipa": "/pleɪ ðə ˌvaɪəˈlɪn/",
       "meaning_vi": "chơi đàn vĩ cầm",
@@ -545,7 +545,7 @@
     },
     {
       "id": "g6-u3-v-38",
-      "review": "draft",
+      "review": "approved",
       "word": "play basketball",
       "ipa": "/pleɪ ˈbɑːskɪtbɔːl/",
       "meaning_vi": "chơi bóng rổ",
@@ -558,7 +558,7 @@
     },
     {
       "id": "g6-u3-v-39",
-      "review": "draft",
+      "review": "approved",
       "word": "cycle to school",
       "ipa": "/ˈsaɪkl tə skuːl/",
       "meaning_vi": "đạp xe đến trường",
@@ -571,7 +571,7 @@
     },
     {
       "id": "g6-u3-v-40",
-      "review": "draft",
+      "review": "approved",
       "word": "reliable",
       "ipa": "/rɪˈlaɪəbl/",
       "meaning_vi": "đáng tin cậy",
@@ -584,7 +584,7 @@
     },
     {
       "id": "g6-u3-v-41",
-      "review": "draft",
+      "review": "approved",
       "word": "similar",
       "ipa": "/ˈsɪmələ/",
       "meaning_vi": "tương tự",
@@ -597,7 +597,7 @@
     },
     {
       "id": "g6-u3-v-42",
-      "review": "draft",
+      "review": "approved",
       "word": "listen to music",
       "ipa": "/ˈlɪsn tə ˈmjuːzɪk/",
       "meaning_vi": "nghe nhạc",
@@ -610,7 +610,7 @@
     },
     {
       "id": "g6-u3-v-43",
-      "review": "draft",
+      "review": "approved",
       "word": "write a poem",
       "ipa": "/raɪt ə ˈpəʊɪm/",
       "meaning_vi": "viết một bài thơ",
@@ -623,7 +623,7 @@
     },
     {
       "id": "g6-u3-v-44",
-      "review": "draft",
+      "review": "approved",
       "word": "share lunch",
       "ipa": "/ʃeə lʌntʃ/",
       "meaning_vi": "chia sẻ bữa trưa",
@@ -636,7 +636,7 @@
     },
     {
       "id": "g6-u3-v-45",
-      "review": "draft",
+      "review": "approved",
       "word": "go swimming",
       "ipa": "/ɡəʊ ˈswɪmɪŋ/",
       "meaning_vi": "đi bơi",
@@ -651,7 +651,7 @@
   "patterns": [
     {
       "id": "g6-u3-p-01",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I love picnics!",
       "meaning_vi": "Mình thích đi dã ngoại!",
@@ -673,7 +673,7 @@
     },
     {
       "id": "g6-u3-p-02",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Please pass me the biscuits.",
       "meaning_vi": "Làm ơn chuyển bánh quy cho mình.",
@@ -695,7 +695,7 @@
     },
     {
       "id": "g6-u3-p-03",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What are you reading, Phong?",
       "meaning_vi": "Phong ơi, bạn đang đọc gì vậy?",
@@ -717,7 +717,7 @@
     },
     {
       "id": "g6-u3-p-04",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "It's my favourite magazine!",
       "meaning_vi": "Đó là tạp chí mình thích nhất!",
@@ -740,7 +740,7 @@
     },
     {
       "id": "g6-u3-p-05",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She has glasses and long black hair.",
       "meaning_vi": "Bạn ấy đeo kính và có mái tóc đen dài.",
@@ -762,7 +762,7 @@
     },
     {
       "id": "g6-u3-p-06",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We're going to the bookshop.",
       "meaning_vi": "Chúng mình đang đến hiệu sách.",
@@ -784,7 +784,7 @@
     },
     {
       "id": "g6-u3-p-07",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We're having a picnic.",
       "meaning_vi": "Chúng mình đang đi dã ngoại.",
@@ -806,7 +806,7 @@
     },
     {
       "id": "g6-u3-p-08",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We're bringing some biscuits.",
       "meaning_vi": "Chúng mình đang mang theo ít bánh quy.",
@@ -828,7 +828,7 @@
     },
     {
       "id": "g6-u3-p-09",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We're playing together.",
       "meaning_vi": "Chúng mình đang chơi cùng nhau.",
@@ -850,7 +850,7 @@
     },
     {
       "id": "g6-u3-p-10",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Nam is reading a book now.",
       "meaning_vi": "Nam đang đọc sách.",
@@ -872,7 +872,7 @@
     },
     {
       "id": "g6-u3-p-11",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "They are playing football at the moment.",
       "meaning_vi": "Lúc này họ đang chơi bóng đá.",
@@ -894,7 +894,7 @@
     },
     {
       "id": "g6-u3-p-12",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "My sister is not making a sandwich at present.",
       "meaning_vi": "Hiện giờ chị mình không làm bánh mì kẹp.",
@@ -917,7 +917,7 @@
     },
     {
       "id": "g6-u3-p-13",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "I am going to the supermarket at the moment.",
       "meaning_vi": "Lúc này mình đang đến siêu thị.",
@@ -939,7 +939,7 @@
     },
     {
       "id": "g6-u3-p-14",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Are they talking about their new friends?",
       "meaning_vi": "Họ có đang nói về những người bạn mới không?",
@@ -961,7 +961,7 @@
     },
     {
       "id": "g6-u3-p-15",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Is your sister making a cake?",
       "meaning_vi": "Chị bạn đang làm bánh à?",
@@ -983,7 +983,7 @@
     },
     {
       "id": "g6-u3-p-16",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Is your friend swimming?",
       "meaning_vi": "Bạn của bạn đang bơi à?",
@@ -1005,7 +1005,7 @@
     },
     {
       "id": "g6-u3-p-17",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Are your friends cycling to school?",
       "meaning_vi": "Các bạn của bạn đang đạp xe đến trường à?",
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "g6-u3-p-18",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "My best friend doesn't walk to school every day.",
       "meaning_vi": "Bạn thân của mình không đi bộ đến trường hằng ngày.",
@@ -1050,7 +1050,7 @@
     },
     {
       "id": "g6-u3-p-19",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Sometimes she cycles.",
       "meaning_vi": "Đôi khi bạn ấy đi xe đạp.",
@@ -1072,7 +1072,7 @@
     },
     {
       "id": "g6-u3-p-20",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Look! What is she playing?",
       "meaning_vi": "Nhìn kìa! Bạn ấy đang chơi gì vậy?",
@@ -1094,7 +1094,7 @@
     },
     {
       "id": "g6-u3-p-21",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Do your friends study in the library every afternoon?",
       "meaning_vi": "Các bạn của bạn có học ở thư viện mỗi chiều không?",
@@ -1116,7 +1116,7 @@
     },
     {
       "id": "g6-u3-p-22",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I'm writing an email to my friend now.",
       "meaning_vi": "Mình đang viết thư điện tử cho bạn.",
@@ -1138,7 +1138,7 @@
     },
     {
       "id": "g6-u3-p-23",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "He isn't doing his homework now.",
       "meaning_vi": "Bây giờ bạn ấy không làm bài tập về nhà.",
@@ -1161,7 +1161,7 @@
     },
     {
       "id": "g6-u3-p-24",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "What does your best friend look like?",
       "meaning_vi": "Bạn thân của bạn trông như thế nào?",
@@ -1183,7 +1183,7 @@
     },
     {
       "id": "g6-u3-p-25",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She's short with long black hair.",
       "meaning_vi": "Bạn ấy thấp và có mái tóc đen dài.",
@@ -1205,7 +1205,7 @@
     },
     {
       "id": "g6-u3-p-26",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "She has bright brown eyes.",
       "meaning_vi": "Bạn ấy có đôi mắt nâu sáng.",
@@ -1227,7 +1227,7 @@
     },
     {
       "id": "g6-u3-p-27",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What's she like?",
       "meaning_vi": "Tính tình bạn ấy thế nào?",
@@ -1249,7 +1249,7 @@
     },
     {
       "id": "g6-u3-p-28",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "She's very kind and creative.",
       "meaning_vi": "Bạn ấy rất tốt bụng và sáng tạo.",
@@ -1271,7 +1271,7 @@
     },
     {
       "id": "g6-u3-p-29",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Everything here is in English!",
       "meaning_vi": "Ở đây mọi thứ đều bằng tiếng Anh!",
@@ -1293,7 +1293,7 @@
     },
     {
       "id": "g6-u3-p-30",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Jimmy has blonde hair and blue eyes.",
       "meaning_vi": "Jimmy có mái tóc vàng và đôi mắt xanh dương.",
@@ -1316,7 +1316,7 @@
     },
     {
       "id": "g6-u3-p-31",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "He's clever and creative.",
       "meaning_vi": "Bạn ấy thông minh và sáng tạo.",
@@ -1338,7 +1338,7 @@
     },
     {
       "id": "g6-u3-p-32",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "He likes taking photos.",
       "meaning_vi": "Bạn ấy thích chụp ảnh.",
@@ -1360,7 +1360,7 @@
     },
     {
       "id": "g6-u3-p-33",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "He's sporty and plays basketball very well.",
       "meaning_vi": "Bạn ấy mê thể thao và chơi bóng rổ rất giỏi.",
@@ -1382,7 +1382,7 @@
     },
     {
       "id": "g6-u3-p-34",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Nhung has curly black hair.",
       "meaning_vi": "Nhung có mái tóc đen xoăn.",
@@ -1404,7 +1404,7 @@
     },
     {
       "id": "g6-u3-p-35",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She shared her lunch with me today.",
       "meaning_vi": "Hôm nay bạn ấy đã chia bữa trưa cho mình.",
@@ -1426,7 +1426,7 @@
     },
     {
       "id": "g6-u3-p-36",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Jimmy's taking photos of me.",
       "meaning_vi": "Jimmy đang chụp ảnh mình.",
@@ -1448,7 +1448,7 @@
     },
     {
       "id": "g6-u3-p-37",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Phong's reading a comic book, and Nhung's playing the violin.",
       "meaning_vi": "Phong đang đọc truyện tranh còn Nhung đang chơi đàn vĩ cầm.",
@@ -1470,7 +1470,7 @@
     },
     {
       "id": "g6-u3-p-38",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "My best friend is Lan.",
       "meaning_vi": "Bạn thân của mình là Lan.",
@@ -1492,7 +1492,7 @@
     },
     {
       "id": "g6-u3-p-39",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She studies with me in class 6A.",
       "meaning_vi": "Bạn ấy học cùng mình ở lớp 6A.",
@@ -1514,7 +1514,7 @@
     },
     {
       "id": "g6-u3-p-40",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "She's tall and slim.",
       "meaning_vi": "Bạn ấy cao và mảnh mai.",
@@ -1536,7 +1536,7 @@
     },
     {
       "id": "g6-u3-p-41",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "She has short black hair and a small mouth.",
       "meaning_vi": "Bạn ấy có mái tóc đen ngắn và khuôn miệng nhỏ.",
@@ -1558,7 +1558,7 @@
     },
     {
       "id": "g6-u3-p-42",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "She's very active and friendly.",
       "meaning_vi": "Bạn ấy rất năng động và thân thiện.",
@@ -1580,7 +1580,7 @@
     },
     {
       "id": "g6-u3-p-43",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She likes playing sports and has many friends.",
       "meaning_vi": "Bạn ấy thích chơi thể thao và có nhiều bạn.",
@@ -1602,7 +1602,7 @@
     },
     {
       "id": "g6-u3-p-44",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Look, she's playing football over there!",
       "meaning_vi": "Nhìn kìa, bạn ấy đang đá bóng ở đằng kia!",
@@ -1624,7 +1624,7 @@
     },
     {
       "id": "g6-u3-p-45",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "She's short with long black hair and a big nose.",
       "meaning_vi": "Bạn ấy thấp, có mái tóc đen dài và chiếc mũi to.",
@@ -1646,7 +1646,7 @@
     },
     {
       "id": "g6-u3-p-46",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "I like her because she's kind to me.",
       "meaning_vi": "Mình quý bạn ấy vì bạn ấy tốt với mình.",
@@ -1668,7 +1668,7 @@
     },
     {
       "id": "g6-u3-p-47",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She helps me with my English.",
       "meaning_vi": "Bạn ấy giúp mình học tiếng Anh.",
@@ -1690,7 +1690,7 @@
     },
     {
       "id": "g6-u3-p-48",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She always does her homework before class.",
       "meaning_vi": "Bạn ấy luôn làm bài tập về nhà trước giờ học.",
@@ -1712,7 +1712,7 @@
     },
     {
       "id": "g6-u3-p-49",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Look, she's going to the library.",
       "meaning_vi": "Nhìn kìa, bạn ấy đang đến thư viện.",
@@ -1734,7 +1734,7 @@
     },
     {
       "id": "g6-u3-p-50",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Some boys are running around the class.",
       "meaning_vi": "Một số bạn nam đang chạy quanh lớp.",
@@ -1756,7 +1756,7 @@
     },
     {
       "id": "g6-u3-p-51",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Nam and Phong aren't talking.",
       "meaning_vi": "Nam và Phong không nói chuyện lúc này.",
@@ -1779,7 +1779,7 @@
     },
     {
       "id": "g6-u3-p-52",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Mai usually cycles to school.",
       "meaning_vi": "Mai thường đạp xe đến trường.",
@@ -1801,7 +1801,7 @@
     },
     {
       "id": "g6-u3-p-53",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Is he doing his homework?",
       "meaning_vi": "Bạn ấy đang làm bài tập về nhà à?",
@@ -1823,7 +1823,7 @@
     },
     {
       "id": "g6-u3-p-54",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "She is taking her dog out for a walk.",
       "meaning_vi": "Bạn ấy đang dắt chó đi dạo.",
@@ -1845,7 +1845,7 @@
     },
     {
       "id": "g6-u3-p-55",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She is helping Mum in the kitchen.",
       "meaning_vi": "Bạn ấy đang giúp mẹ trong bếp.",
@@ -1867,7 +1867,7 @@
     },
     {
       "id": "g6-u3-p-56",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Listen! Someone is knocking at the door.",
       "meaning_vi": "Nghe kìa! Có ai đang gõ cửa.",
@@ -1889,7 +1889,7 @@
     },
     {
       "id": "g6-u3-p-57",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I'm writing a letter to my parents.",
       "meaning_vi": "Mình đang viết thư cho bố mẹ.",
@@ -1911,7 +1911,7 @@
     },
     {
       "id": "g6-u3-p-58",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Who is he talking about?",
       "meaning_vi": "Bạn ấy đang nói về ai vậy?",
@@ -1933,7 +1933,7 @@
     },
     {
       "id": "g6-u3-p-59",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Are they reading books in the library?",
       "meaning_vi": "Họ đang đọc sách trong thư viện à?",
@@ -1955,7 +1955,7 @@
     },
     {
       "id": "g6-u3-p-60",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "He is wearing a T-shirt and shorts today.",
       "meaning_vi": "Hôm nay bạn ấy đang mặc áo thun và quần đùi.",
@@ -1977,7 +1977,7 @@
     },
     {
       "id": "g6-u3-p-61",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "He likes eating apples.",
       "meaning_vi": "Bạn ấy thích ăn táo.",
@@ -1999,7 +1999,7 @@
     },
     {
       "id": "g6-u3-p-62",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Now he is looking at me and smiling at me.",
       "meaning_vi": "Bây giờ bạn ấy đang nhìn mình và mỉm cười với mình.",
@@ -2021,7 +2021,7 @@
     },
     {
       "id": "g6-u3-p-63",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Our grandparents are watching TV in the living room.",
       "meaning_vi": "Ông bà chúng mình đang xem ti vi trong phòng khách.",
@@ -2043,7 +2043,7 @@
     },
     {
       "id": "g6-u3-p-64",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "My sister is swimming in the pool now.",
       "meaning_vi": "Chị mình đang bơi trong bể bơi.",
@@ -2065,7 +2065,7 @@
     },
     {
       "id": "g6-u3-p-65",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "My best friend isn't learning English at the moment.",
       "meaning_vi": "Lúc này bạn thân của mình không học tiếng Anh.",
@@ -2088,7 +2088,7 @@
     },
     {
       "id": "g6-u3-p-66",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "I'm not reading. I'm listening to music.",
       "meaning_vi": "Mình không đọc sách. Mình đang nghe nhạc.",
@@ -2110,7 +2110,7 @@
     },
     {
       "id": "g6-u3-p-67",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "We are cooking dinner in the kitchen at present.",
       "meaning_vi": "Hiện giờ chúng mình đang nấu bữa tối trong bếp.",
@@ -2132,7 +2132,7 @@
     },
     {
       "id": "g6-u3-p-68",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I'm writing a poem.",
       "meaning_vi": "Mình đang viết một bài thơ.",
@@ -2154,7 +2154,7 @@
     },
     {
       "id": "g6-u3-p-69",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "My grandma is my best friend.",
       "meaning_vi": "Bà là người bạn thân nhất của mình.",
@@ -2176,7 +2176,7 @@
     },
     {
       "id": "g6-u3-p-70",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "She has a round face with long, white hair.",
       "meaning_vi": "Bà có khuôn mặt tròn và mái tóc bạc dài.",
@@ -2198,7 +2198,7 @@
     },
     {
       "id": "g6-u3-p-71",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "She teaches me to wash the dishes and cook dinner.",
       "meaning_vi": "Bà dạy mình rửa bát và nấu bữa tối.",
@@ -2220,7 +2220,7 @@
     },
     {
       "id": "g6-u3-p-72",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She helps them when she can.",
       "meaning_vi": "Bà giúp họ khi có thể.",
@@ -2242,7 +2242,7 @@
     },
     {
       "id": "g6-u3-p-73",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She makes me laugh all the time.",
       "meaning_vi": "Bà lúc nào cũng làm mình cười.",
@@ -2264,7 +2264,7 @@
     },
     {
       "id": "g6-u3-p-74",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I think good friends are reliable.",
       "meaning_vi": "Mình nghĩ những người bạn tốt rất đáng tin cậy.",
@@ -2286,7 +2286,7 @@
     },
     {
       "id": "g6-u3-p-75",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "They never lie to you.",
       "meaning_vi": "Họ không bao giờ nói dối bạn.",
@@ -2308,7 +2308,7 @@
     },
     {
       "id": "g6-u3-p-76",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "They always listen to you.",
       "meaning_vi": "Họ luôn lắng nghe bạn.",
@@ -2330,7 +2330,7 @@
     },
     {
       "id": "g6-u3-p-77",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "But do we have to be similar?",
       "meaning_vi": "Nhưng chúng ta có cần phải giống nhau không?",
@@ -2352,7 +2352,7 @@
     },
     {
       "id": "g6-u3-p-78",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "By the way, what do you often do with your friends?",
       "meaning_vi": "À mà bạn thường làm gì cùng bạn bè?",
@@ -2376,7 +2376,7 @@
   "dialogues": [
     {
       "id": "g6-u3-d-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "A new friend",
       "title_vi": "Một người bạn mới",
@@ -2425,7 +2425,7 @@
     },
     {
       "id": "g6-u3-d-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "At the picnic",
       "title_vi": "Trong buổi dã ngoại",
@@ -2474,7 +2474,7 @@
     },
     {
       "id": "g6-u3-d-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "A photo from camp",
       "title_vi": "Bức ảnh ở trại hè",
@@ -2523,7 +2523,7 @@
     },
     {
       "id": "g6-u3-d-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "A good friend",
       "title_vi": "Một người bạn tốt",
@@ -2574,7 +2574,7 @@
   "roleplays": [
     {
       "id": "g6-u3-r-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "A new friend",
       "situation_vi": "Giới thiệu bạn mới trong lớp.",
@@ -2625,7 +2625,7 @@
     },
     {
       "id": "g6-u3-r-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "At the picnic",
       "situation_vi": "Bạn và Phong đang ăn nhẹ ở công viên. Hãy nói về những gì đang diễn ra.",
@@ -2676,7 +2676,7 @@
     },
     {
       "id": "g6-u3-r-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "A photo from camp",
       "situation_vi": "Bạn đang xem ảnh trại hè của Nam. Hãy nhận diện Jimmy và mô tả hoạt động của các bạn.",
@@ -2721,7 +2721,7 @@
     },
     {
       "id": "g6-u3-r-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "A good friend",
       "situation_vi": "Hãy nói về Chi, thói quen của bạn ấy và điều bạn ấy đang làm lúc này.",
