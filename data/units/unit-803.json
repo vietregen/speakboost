@@ -1,0 +1,2958 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "draft",
+    "reviewed_by": null,
+    "reviewed_at": null,
+    "book": "Global Success 8",
+    "grade": 8,
+    "unit": 803,
+    "title": "Teenagers",
+    "title_vi": "Thanh thiếu niên",
+    "version": "1.0.0-draft",
+    "note": "SGK tr. 28–37; SBT tr. 18–25; GV Unit 3 tr. 1–3, 21–22. Mẫu câu điều chỉnh từ nguồn, bảng đối chiếu riêng.",
+    "display_label": "Lớp 8 · Unit 3"
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "Khởi động",
+      "description": "Từ và câu ngắn, hội thoại đơn giản."
+    },
+    {
+      "id": 2,
+      "name": "Vững vàng",
+      "description": "Cùng dạng bài, câu dài hơn và từ vựng mở rộng."
+    },
+    {
+      "id": 3,
+      "name": "Bứt phá",
+      "description": "Cùng dạng bài, câu phức tạp hơn và tình huống ít quen thuộc hơn."
+    }
+  ],
+  "challenges": {
+    "vocabulary": {
+      "title": "Thử thách từ vựng",
+      "rounds": 10,
+      "tries_per_word": 2,
+      "seconds_by_level": {
+        "1": 20,
+        "2": 15,
+        "3": 10
+      },
+      "show_meaning_levels": [
+        1
+      ],
+      "unlock": "practised_at_least_rounds"
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "g8-u3-v-01",
+      "review": "draft",
+      "word": "teenager",
+      "ipa": "/ˈtiːneɪdʒə/",
+      "meaning_vi": "thanh thiếu niên",
+      "emoji": null,
+      "image": "assets/g8-u3-teenager.webp",
+      "audio": null,
+      "example": "Many teenagers join school clubs.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-02",
+      "review": "draft",
+      "word": "club",
+      "ipa": "/klʌb/",
+      "meaning_vi": "câu lạc bộ",
+      "emoji": null,
+      "image": "assets/g8-u3-club.webp",
+      "audio": null,
+      "example": "I belong to a chess club.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-03",
+      "review": "draft",
+      "word": "school club",
+      "ipa": "/skuːl klʌb/",
+      "meaning_vi": "câu lạc bộ trường học",
+      "emoji": null,
+      "image": "assets/g8-u3-school-club.webp",
+      "audio": null,
+      "example": "Our school club meets on Fridays.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-04",
+      "review": "draft",
+      "word": "form",
+      "ipa": "/fɔːm/",
+      "meaning_vi": "mẫu đơn; hình thành",
+      "emoji": null,
+      "image": "assets/g8-u3-form.webp",
+      "audio": null,
+      "example": "Please fill in this form to join the club.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-05",
+      "review": "draft",
+      "word": "browse",
+      "ipa": "/braʊz/",
+      "meaning_vi": "duyệt, xem lướt",
+      "emoji": null,
+      "image": "assets/g8-u3-browse.webp",
+      "audio": null,
+      "example": "I browse the school website.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-06",
+      "review": "draft",
+      "word": "check",
+      "ipa": "/tʃek/",
+      "meaning_vi": "kiểm tra",
+      "emoji": null,
+      "image": "assets/g8-u3-check.webp",
+      "audio": null,
+      "example": "I check my messages after school.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-07",
+      "review": "draft",
+      "word": "connect",
+      "ipa": "/kəˈnekt/",
+      "meaning_vi": "kết nối",
+      "emoji": null,
+      "image": "assets/g8-u3-connect.webp",
+      "audio": null,
+      "example": "Social media helps me connect with friends.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-08",
+      "review": "draft",
+      "word": "log on (to)",
+      "ipa": "/lɒɡ ɒn/",
+      "meaning_vi": "đăng nhập",
+      "emoji": null,
+      "image": "assets/g8-u3-log-on-to.webp",
+      "audio": null,
+      "example": "I log on to my account after school.",
+      "level": 2,
+      "accepted_variants": [
+        "log on",
+        "log on to"
+      ]
+    },
+    {
+      "id": "g8-u3-v-09",
+      "review": "draft",
+      "word": "upload",
+      "ipa": "/ˌʌpˈləʊd/",
+      "meaning_vi": "tải lên",
+      "emoji": null,
+      "image": "assets/g8-u3-upload.webp",
+      "audio": null,
+      "example": "We upload pictures to our class forum.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-10",
+      "review": "draft",
+      "word": "update",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "meaning_vi": "cập nhật",
+      "emoji": null,
+      "image": "assets/g8-u3-update.webp",
+      "audio": null,
+      "example": "I update my profile once a month.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-11",
+      "review": "draft",
+      "word": "post",
+      "ipa": "/pəʊst/",
+      "meaning_vi": "đăng bài; bài đăng",
+      "emoji": null,
+      "image": "assets/g8-u3-post.webp",
+      "audio": null,
+      "example": "I post a photo on our forum.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-12",
+      "review": "draft",
+      "word": "share",
+      "ipa": "/ʃeə/",
+      "meaning_vi": "chia sẻ",
+      "emoji": null,
+      "image": "assets/g8-u3-share.webp",
+      "audio": null,
+      "example": "We share our ideas online.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-13",
+      "review": "draft",
+      "word": "focus",
+      "ipa": "/ˈfəʊkəs/",
+      "meaning_vi": "tập trung; trọng tâm",
+      "emoji": null,
+      "image": "assets/g8-u3-focus.webp",
+      "audio": null,
+      "example": "Chess helps me focus.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-14",
+      "review": "draft",
+      "word": "concentrate",
+      "ipa": "/ˈkɒnsəntreɪt/",
+      "meaning_vi": "tập trung",
+      "emoji": null,
+      "image": "assets/g8-u3-concentrate.webp",
+      "audio": null,
+      "example": "I concentrate on my homework.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-15",
+      "review": "draft",
+      "word": "coach",
+      "ipa": "/kəʊtʃ/",
+      "meaning_vi": "huấn luyện viên; huấn luyện",
+      "emoji": null,
+      "image": "assets/g8-u3-coach.webp",
+      "audio": null,
+      "example": "Our coach teaches us badminton.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-16",
+      "review": "draft",
+      "word": "advise",
+      "ipa": "/ədˈvaɪz/",
+      "meaning_vi": "khuyên bảo",
+      "emoji": null,
+      "image": "assets/g8-u3-advise.webp",
+      "audio": null,
+      "example": "Teachers advise us to take breaks.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-17",
+      "review": "draft",
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "meaning_vi": "thảo luận",
+      "emoji": null,
+      "image": "assets/g8-u3-discuss.webp",
+      "audio": null,
+      "example": "We discuss schoolwork in our group.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-18",
+      "review": "draft",
+      "word": "stress",
+      "ipa": "/stres/",
+      "meaning_vi": "sự căng thẳng; gây căng thẳng",
+      "emoji": null,
+      "image": "assets/g8-u3-stress.webp",
+      "audio": null,
+      "example": "Exams can cause stress.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-19",
+      "review": "draft",
+      "word": "stressful",
+      "ipa": "/ˈstresfəl/",
+      "meaning_vi": "gây căng thẳng",
+      "emoji": null,
+      "image": "assets/g8-u3-stressful.webp",
+      "audio": null,
+      "example": "The exam week is stressful.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-20",
+      "review": "draft",
+      "word": "calm",
+      "ipa": "/kɑːm/",
+      "meaning_vi": "bình tĩnh; làm dịu",
+      "emoji": null,
+      "image": "assets/g8-u3-calm.webp",
+      "audio": null,
+      "example": "Try to stay calm before a test.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-21",
+      "review": "draft",
+      "word": "midterm",
+      "ipa": "/ˌmɪdˈtɜːm/",
+      "meaning_vi": "giữa kỳ",
+      "emoji": null,
+      "image": "assets/g8-u3-midterm.webp",
+      "audio": null,
+      "example": "Our midterm exams start next week.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-22",
+      "review": "draft",
+      "word": "midterm test",
+      "ipa": "/ˌmɪdˈtɜːm test/",
+      "meaning_vi": "bài kiểm tra giữa kỳ",
+      "emoji": null,
+      "image": "assets/g8-u3-midterm-test.webp",
+      "audio": null,
+      "example": "I am preparing for the midterm test.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-23",
+      "review": "draft",
+      "word": "pressure",
+      "ipa": "/ˈpreʃə/",
+      "meaning_vi": "áp lực",
+      "emoji": null,
+      "image": "assets/g8-u3-pressure.webp",
+      "audio": null,
+      "example": "Some teens feel pressure from their parents.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-24",
+      "review": "draft",
+      "word": "user-friendly",
+      "ipa": "/ˌjuːzə ˈfrendli/",
+      "meaning_vi": "thân thiện với người dùng",
+      "emoji": null,
+      "image": "assets/g8-u3-user-friendly.webp",
+      "audio": null,
+      "example": "This website is user-friendly.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-25",
+      "review": "draft",
+      "word": "enjoyable",
+      "ipa": "/ɪnˈdʒɔɪəbl/",
+      "meaning_vi": "thú vị, dễ chịu",
+      "emoji": null,
+      "image": "assets/g8-u3-enjoyable.webp",
+      "audio": null,
+      "example": "Our club activities are enjoyable.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-26",
+      "review": "draft",
+      "word": "leader",
+      "ipa": "/ˈliːdə/",
+      "meaning_vi": "người lãnh đạo",
+      "emoji": null,
+      "image": "assets/g8-u3-leader.webp",
+      "audio": null,
+      "example": "Mai is our club leader.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-27",
+      "review": "draft",
+      "word": "competition",
+      "ipa": "/ˌkɒmpəˈtɪʃən/",
+      "meaning_vi": "cuộc thi, sự cạnh tranh",
+      "emoji": null,
+      "image": "assets/g8-u3-competition.webp",
+      "audio": null,
+      "example": "We entered a chess competition.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-28",
+      "review": "draft",
+      "word": "account",
+      "ipa": "/əˈkaʊnt/",
+      "meaning_vi": "tài khoản",
+      "emoji": null,
+      "image": "assets/g8-u3-account.webp",
+      "audio": null,
+      "example": "I keep my account safe.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-29",
+      "review": "draft",
+      "word": "website",
+      "ipa": "/ˈwebsaɪt/",
+      "meaning_vi": "trang web",
+      "emoji": null,
+      "image": "assets/g8-u3-website.webp",
+      "audio": null,
+      "example": "Our school has a useful website.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-30",
+      "review": "draft",
+      "word": "notification",
+      "ipa": "/ˌnəʊtɪfɪˈkeɪʃən/",
+      "meaning_vi": "thông báo",
+      "emoji": null,
+      "image": "assets/g8-u3-notification.webp",
+      "audio": null,
+      "example": "I turn off notifications when I study.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-31",
+      "review": "draft",
+      "word": "peer",
+      "ipa": "/pɪə/",
+      "meaning_vi": "bạn đồng trang lứa",
+      "emoji": null,
+      "image": "assets/g8-u3-peer.webp",
+      "audio": null,
+      "example": "Teens can get advice from their peers.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-32",
+      "review": "draft",
+      "word": "bully",
+      "ipa": "/ˈbʊli/",
+      "meaning_vi": "kẻ bắt nạt; bắt nạt",
+      "emoji": null,
+      "image": "assets/g8-u3-bully.webp",
+      "audio": null,
+      "example": "Tell a teacher if a bully hurts you.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-33",
+      "review": "draft",
+      "word": "media",
+      "ipa": "/ˈmiːdiə/",
+      "meaning_vi": "phương tiện truyền thông",
+      "emoji": null,
+      "image": "assets/g8-u3-media.webp",
+      "audio": null,
+      "example": "We learn about media at school.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-34",
+      "review": "draft",
+      "word": "schoolwork",
+      "ipa": "/ˈskuːlwɜːk/",
+      "meaning_vi": "bài vở ở trường",
+      "emoji": null,
+      "image": "assets/g8-u3-schoolwork.webp",
+      "audio": null,
+      "example": "I finish my schoolwork before dinner.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-35",
+      "review": "draft",
+      "word": "teamwork",
+      "ipa": "/ˈtiːmwɜːk/",
+      "meaning_vi": "làm việc nhóm",
+      "emoji": null,
+      "image": "assets/g8-u3-teamwork.webp",
+      "audio": null,
+      "example": "Club activities improve teamwork.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-36",
+      "review": "draft",
+      "word": "forum",
+      "ipa": "/ˈfɔːrəm/",
+      "meaning_vi": "diễn đàn",
+      "emoji": null,
+      "image": "assets/g8-u3-forum.webp",
+      "audio": null,
+      "example": "We ask questions on our class forum.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-37",
+      "review": "draft",
+      "word": "social media",
+      "ipa": "/ˌsəʊʃəl ˈmiːdiə/",
+      "meaning_vi": "mạng xã hội",
+      "emoji": null,
+      "image": "assets/g8-u3-social-media.webp",
+      "audio": null,
+      "example": "I use social media to keep in touch.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-38",
+      "review": "draft",
+      "word": "peer pressure",
+      "ipa": "/ˈpɪə preʃə/",
+      "meaning_vi": "áp lực từ bạn bè",
+      "emoji": null,
+      "image": "assets/g8-u3-peer-pressure.webp",
+      "audio": null,
+      "example": "Peer pressure can make teens unhappy.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-39",
+      "review": "draft",
+      "word": "expectation",
+      "ipa": "/ˌekspekˈteɪʃən/",
+      "meaning_vi": "sự kỳ vọng",
+      "emoji": null,
+      "image": "assets/g8-u3-expectation.webp",
+      "audio": null,
+      "example": "We try to meet our parents' expectations.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-40",
+      "review": "draft",
+      "word": "practical skills",
+      "ipa": "/ˈpræktɪkəl skɪlz/",
+      "meaning_vi": "kỹ năng thực hành",
+      "emoji": null,
+      "image": "assets/g8-u3-practical-skills.webp",
+      "audio": null,
+      "example": "The arts club helps us develop practical skills.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-41",
+      "review": "draft",
+      "word": "chess club",
+      "ipa": "/tʃes klʌb/",
+      "meaning_vi": "câu lạc bộ cờ vua",
+      "emoji": null,
+      "image": "assets/g8-u3-chess-club.webp",
+      "audio": null,
+      "example": "My friend joins the chess club.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-42",
+      "review": "draft",
+      "word": "language club",
+      "ipa": "/ˈlæŋɡwɪdʒ klʌb/",
+      "meaning_vi": "câu lạc bộ ngoại ngữ",
+      "emoji": null,
+      "image": "assets/g8-u3-language-club.webp",
+      "audio": null,
+      "example": "We practise English in the language club.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-43",
+      "review": "draft",
+      "word": "arts and crafts club",
+      "ipa": "/ɑːts ən krɑːfts klʌb/",
+      "meaning_vi": "câu lạc bộ mỹ thuật và thủ công",
+      "emoji": null,
+      "image": "assets/g8-u3-arts-and-crafts-club.webp",
+      "audio": null,
+      "example": "We make cards in the arts and crafts club.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-44",
+      "review": "draft",
+      "word": "sports club",
+      "ipa": "/spɔːts klʌb/",
+      "meaning_vi": "câu lạc bộ thể thao",
+      "emoji": null,
+      "image": "assets/g8-u3-sports-club.webp",
+      "audio": null,
+      "example": "I play volleyball in the sports club.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u3-v-45",
+      "review": "draft",
+      "word": "community service",
+      "ipa": "/kəˈmjuːnəti ˈsɜːvɪs/",
+      "meaning_vi": "hoạt động phục vụ cộng đồng",
+      "emoji": null,
+      "image": "assets/g8-u3-community-service.webp",
+      "audio": null,
+      "example": "Our club does community service projects.",
+      "level": 3,
+      "accepted_variants": []
+    }
+  ],
+  "patterns": [
+    {
+      "id": "g8-u3-p-01",
+      "review": "draft",
+      "level": 1,
+      "text": "We are preparing for the midterm tests.",
+      "meaning_vi": "Chúng tôi đang chuẩn bị cho các bài kiểm tra giữa kỳ.",
+      "audio": null,
+      "frame": "We are preparing for the ___.",
+      "slot_options": [
+        "midterm tests"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi đang chuẩn bị cho các bài kiểm tra giữa kỳ.",
+      "free_required": [
+        [
+          "preparing"
+        ],
+        [
+          "midterm tests"
+        ]
+      ],
+      "free_example": "We are preparing for the midterm tests."
+    },
+    {
+      "id": "g8-u3-p-02",
+      "review": "draft",
+      "level": 1,
+      "text": "Exams can cause a lot of stress.",
+      "meaning_vi": "Các kỳ thi có thể gây nhiều căng thẳng.",
+      "audio": null,
+      "frame": "Exams can cause a lot of ___.",
+      "slot_options": [
+        "stress"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các kỳ thi có thể gây nhiều căng thẳng.",
+      "free_required": [
+        [
+          "exams"
+        ],
+        [
+          "stress"
+        ]
+      ],
+      "free_example": "Exams can cause a lot of stress."
+    },
+    {
+      "id": "g8-u3-p-03",
+      "review": "draft",
+      "level": 1,
+      "text": "We feel pressure from our parents.",
+      "meaning_vi": "Chúng tôi cảm thấy áp lực từ cha mẹ.",
+      "audio": null,
+      "frame": "We feel pressure from our ___.",
+      "slot_options": [
+        "parents",
+        "friends"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi cảm thấy áp lực từ cha mẹ.",
+      "free_required": [
+        [
+          "pressure"
+        ],
+        [
+          "parents",
+          "friends"
+        ]
+      ],
+      "free_example": "We feel pressure from our parents."
+    },
+    {
+      "id": "g8-u3-p-04",
+      "review": "draft",
+      "level": 1,
+      "text": "Our class uses Facebook for its forum.",
+      "meaning_vi": "Lớp chúng tôi dùng Facebook cho diễn đàn của lớp.",
+      "audio": null,
+      "frame": "Our class uses Facebook for its ___.",
+      "slot_options": [
+        "forum"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lớp chúng tôi dùng Facebook cho diễn đàn của lớp.",
+      "free_required": [
+        [
+          "facebook"
+        ],
+        [
+          "forum"
+        ]
+      ],
+      "free_example": "Our class uses Facebook for its forum."
+    },
+    {
+      "id": "g8-u3-p-05",
+      "review": "draft",
+      "level": 1,
+      "text": "The club activities are very enjoyable.",
+      "meaning_vi": "Các hoạt động câu lạc bộ rất thú vị.",
+      "audio": null,
+      "frame": "The club activities are very ___.",
+      "slot_options": [
+        "enjoyable",
+        "interesting"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các hoạt động câu lạc bộ rất thú vị.",
+      "free_required": [
+        [
+          "club activities"
+        ],
+        [
+          "enjoyable",
+          "interesting"
+        ]
+      ],
+      "free_example": "The club activities are very enjoyable."
+    },
+    {
+      "id": "g8-u3-p-06",
+      "review": "draft",
+      "level": 1,
+      "text": "Which school club do you want to join?",
+      "meaning_vi": "Bạn muốn tham gia câu lạc bộ nào ở trường?",
+      "audio": null,
+      "frame": "Which school club do you want to ___?",
+      "slot_options": [
+        "join"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn muốn tham gia câu lạc bộ nào ở trường?",
+      "free_required": [
+        [
+          "which"
+        ],
+        [
+          "school club"
+        ],
+        [
+          "join"
+        ]
+      ],
+      "free_example": "Which school club do you want to join?"
+    },
+    {
+      "id": "g8-u3-p-07",
+      "review": "draft",
+      "level": 1,
+      "text": "We share our stories in the language club.",
+      "meaning_vi": "Chúng tôi chia sẻ những câu chuyện trong câu lạc bộ ngoại ngữ.",
+      "audio": null,
+      "frame": "We share our stories in the ___.",
+      "slot_options": [
+        "language club"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi chia sẻ những câu chuyện trong câu lạc bộ ngoại ngữ.",
+      "free_required": [
+        [
+          "share"
+        ],
+        [
+          "stories"
+        ],
+        [
+          "language club"
+        ]
+      ],
+      "free_example": "We share our stories in the language club."
+    },
+    {
+      "id": "g8-u3-p-08",
+      "review": "draft",
+      "level": 1,
+      "text": "Our sports coach tells us to drink plenty of water.",
+      "meaning_vi": "Huấn luyện viên thể thao bảo chúng tôi uống nhiều nước.",
+      "audio": null,
+      "frame": "Our sports coach tells us to drink plenty of ___.",
+      "slot_options": [
+        "water"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Huấn luyện viên thể thao bảo chúng tôi uống nhiều nước.",
+      "free_required": [
+        [
+          "coach"
+        ],
+        [
+          "drink"
+        ],
+        [
+          "water"
+        ]
+      ],
+      "free_example": "Our sports coach tells us to drink plenty of water."
+    },
+    {
+      "id": "g8-u3-p-09",
+      "review": "draft",
+      "level": 1,
+      "text": "I browse the school website.",
+      "meaning_vi": "Tôi xem trang web của trường.",
+      "audio": null,
+      "frame": "I browse the school ___.",
+      "slot_options": [
+        "website"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi xem trang web của trường.",
+      "free_required": [
+        [
+          "browse"
+        ],
+        [
+          "website"
+        ]
+      ],
+      "free_example": "I browse the school website."
+    },
+    {
+      "id": "g8-u3-p-10",
+      "review": "draft",
+      "level": 1,
+      "text": "Our teacher uploads a video to the forum.",
+      "meaning_vi": "Giáo viên tải một video lên diễn đàn.",
+      "audio": null,
+      "frame": "Our teacher uploads a ___ to the forum.",
+      "slot_options": [
+        "video",
+        "picture"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Giáo viên tải một video lên diễn đàn.",
+      "free_required": [
+        [
+          "uploads"
+        ],
+        [
+          "video",
+          "picture"
+        ],
+        [
+          "forum"
+        ]
+      ],
+      "free_example": "Our teacher uploads a video to the forum."
+    },
+    {
+      "id": "g8-u3-p-11",
+      "review": "draft",
+      "level": 1,
+      "text": "I connect with old friends at the English club.",
+      "meaning_vi": "Tôi kết nối với những người bạn cũ tại câu lạc bộ tiếng Anh.",
+      "audio": null,
+      "frame": "I connect with old ___ at the English club.",
+      "slot_options": [
+        "friends"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi kết nối với những người bạn cũ tại câu lạc bộ tiếng Anh.",
+      "free_required": [
+        [
+          "connect"
+        ],
+        [
+          "friends"
+        ],
+        [
+          "english club"
+        ]
+      ],
+      "free_example": "I connect with old friends at the English club."
+    },
+    {
+      "id": "g8-u3-p-12",
+      "review": "draft",
+      "level": 1,
+      "text": "Tom checks his notifications every evening.",
+      "meaning_vi": "Tom kiểm tra thông báo mỗi tối.",
+      "audio": null,
+      "frame": "Tom checks his ___ every evening.",
+      "slot_options": [
+        "notifications"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tom kiểm tra thông báo mỗi tối.",
+      "free_required": [
+        [
+          "checks"
+        ],
+        [
+          "notifications"
+        ]
+      ],
+      "free_example": "Tom checks his notifications every evening."
+    },
+    {
+      "id": "g8-u3-p-13",
+      "review": "draft",
+      "level": 1,
+      "text": "I log on to my account to chat with friends.",
+      "meaning_vi": "Tôi đăng nhập tài khoản để trò chuyện với bạn bè.",
+      "audio": null,
+      "frame": "I log on to my ___ to chat with friends.",
+      "slot_options": [
+        "account"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi đăng nhập tài khoản để trò chuyện với bạn bè.",
+      "free_required": [
+        [
+          "log on"
+        ],
+        [
+          "account"
+        ],
+        [
+          "chat"
+        ]
+      ],
+      "free_example": "I log on to my account to chat with friends."
+    },
+    {
+      "id": "g8-u3-p-14",
+      "review": "draft",
+      "level": 2,
+      "text": "She cannot concentrate on the lesson because she is chatting.",
+      "meaning_vi": "Cô ấy không thể tập trung vào bài học vì đang trò chuyện.",
+      "audio": null,
+      "frame": "She cannot concentrate on the ___ because she is chatting.",
+      "slot_options": [
+        "lesson"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy không thể tập trung vào bài học vì đang trò chuyện.",
+      "free_required": [
+        [
+          "cannot",
+          "can't"
+        ],
+        [
+          "concentrate"
+        ],
+        [
+          "lesson"
+        ],
+        [
+          "because"
+        ]
+      ],
+      "free_example": "She cannot concentrate on the lesson because she is chatting."
+    },
+    {
+      "id": "g8-u3-p-15",
+      "review": "draft",
+      "level": 1,
+      "text": "We work together on school projects.",
+      "meaning_vi": "Chúng tôi cùng làm các dự án ở trường.",
+      "audio": null,
+      "frame": "We work together on school ___.",
+      "slot_options": [
+        "projects"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi cùng làm các dự án ở trường.",
+      "free_required": [
+        [
+          "work together"
+        ],
+        [
+          "projects"
+        ]
+      ],
+      "free_example": "We work together on school projects."
+    },
+    {
+      "id": "g8-u3-p-16",
+      "review": "draft",
+      "level": 1,
+      "text": "Teenagers need supportive teachers at school.",
+      "meaning_vi": "Thanh thiếu niên cần giáo viên hỗ trợ ở trường.",
+      "audio": null,
+      "frame": "Teenagers need supportive ___ at school.",
+      "slot_options": [
+        "teachers",
+        "friends"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên cần giáo viên hỗ trợ ở trường.",
+      "free_required": [
+        [
+          "teenagers"
+        ],
+        [
+          "need"
+        ],
+        [
+          "teachers",
+          "friends"
+        ]
+      ],
+      "free_example": "Teenagers need supportive teachers at school."
+    },
+    {
+      "id": "g8-u3-p-17",
+      "review": "draft",
+      "level": 1,
+      "text": "Sports activities help me relax.",
+      "meaning_vi": "Các hoạt động thể thao giúp tôi thư giãn.",
+      "audio": null,
+      "frame": "Sports activities help me ___.",
+      "slot_options": [
+        "relax"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các hoạt động thể thao giúp tôi thư giãn.",
+      "free_required": [
+        [
+          "sports activities"
+        ],
+        [
+          "help"
+        ],
+        [
+          "relax"
+        ]
+      ],
+      "free_example": "Sports activities help me relax."
+    },
+    {
+      "id": "g8-u3-p-18",
+      "review": "draft",
+      "level": 1,
+      "text": "My friend and I joined the chess club last year.",
+      "meaning_vi": "Bạn tôi và tôi tham gia câu lạc bộ cờ vua năm ngoái.",
+      "audio": null,
+      "frame": "My friend and I joined the ___ last year.",
+      "slot_options": [
+        "chess club",
+        "sports club"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn tôi và tôi tham gia câu lạc bộ cờ vua năm ngoái.",
+      "free_required": [
+        [
+          "friend and i"
+        ],
+        [
+          "joined"
+        ],
+        [
+          "chess club",
+          "sports club"
+        ]
+      ],
+      "free_example": "My friend and I joined the chess club last year."
+    },
+    {
+      "id": "g8-u3-p-19",
+      "review": "draft",
+      "level": 2,
+      "text": "I joined the book club, for I enjoy reading.",
+      "meaning_vi": "Tôi tham gia câu lạc bộ sách vì thích đọc sách.",
+      "audio": null,
+      "frame": "I joined the book club, for I enjoy ___.",
+      "slot_options": [
+        "reading"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi tham gia câu lạc bộ sách vì thích đọc sách.",
+      "free_required": [
+        [
+          "joined"
+        ],
+        [
+          "for"
+        ],
+        [
+          "enjoy"
+        ],
+        [
+          "reading"
+        ]
+      ],
+      "free_example": "I joined the book club, for I enjoy reading."
+    },
+    {
+      "id": "g8-u3-p-20",
+      "review": "draft",
+      "level": 2,
+      "text": "Teens need teamwork, and they also need communication skills.",
+      "meaning_vi": "Thanh thiếu niên cần kỹ năng làm việc nhóm và cũng cần kỹ năng giao tiếp.",
+      "audio": null,
+      "frame": "Teens need teamwork, and they also need ___.",
+      "slot_options": [
+        "communication skills"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên cần kỹ năng làm việc nhóm và cũng cần kỹ năng giao tiếp.",
+      "free_required": [
+        [
+          "teamwork"
+        ],
+        [
+          "and"
+        ],
+        [
+          "communication skills"
+        ]
+      ],
+      "free_example": "Teens need teamwork, and they also need communication skills."
+    },
+    {
+      "id": "g8-u3-p-21",
+      "review": "draft",
+      "level": 2,
+      "text": "He is a club member, but he rarely joins the activities.",
+      "meaning_vi": "Cậu ấy là thành viên câu lạc bộ nhưng hiếm khi tham gia các hoạt động.",
+      "audio": null,
+      "frame": "He is a club member, but he rarely joins the ___.",
+      "slot_options": [
+        "activities"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cậu ấy là thành viên câu lạc bộ nhưng hiếm khi tham gia các hoạt động.",
+      "free_required": [
+        [
+          "club member"
+        ],
+        [
+          "but"
+        ],
+        [
+          "rarely"
+        ],
+        [
+          "activities"
+        ]
+      ],
+      "free_example": "He is a club member, but he rarely joins the activities."
+    },
+    {
+      "id": "g8-u3-p-22",
+      "review": "draft",
+      "level": 2,
+      "text": "She studies hard, so she gets good marks.",
+      "meaning_vi": "Cô ấy học chăm nên đạt điểm tốt.",
+      "audio": null,
+      "frame": "She studies hard, so she gets good ___.",
+      "slot_options": [
+        "marks",
+        "grades"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy học chăm nên đạt điểm tốt.",
+      "free_required": [
+        [
+          "studies hard"
+        ],
+        [
+          "so"
+        ],
+        [
+          "marks",
+          "grades"
+        ]
+      ],
+      "free_example": "She studies hard, so she gets good marks."
+    },
+    {
+      "id": "g8-u3-p-23",
+      "review": "draft",
+      "level": 3,
+      "text": "Lan wants to join the music club; however, she cannot play an instrument.",
+      "meaning_vi": "Lan muốn tham gia câu lạc bộ âm nhạc; tuy nhiên cô ấy không biết chơi nhạc cụ.",
+      "audio": null,
+      "frame": "Lan wants to join the music club; however, she cannot play an ___.",
+      "slot_options": [
+        "instrument"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lan muốn tham gia câu lạc bộ âm nhạc; tuy nhiên cô ấy không biết chơi nhạc cụ.",
+      "free_required": [
+        [
+          "music club"
+        ],
+        [
+          "however"
+        ],
+        [
+          "cannot",
+          "can't"
+        ],
+        [
+          "instrument"
+        ]
+      ],
+      "free_example": "Lan wants to join the music club; however, she cannot play an instrument."
+    },
+    {
+      "id": "g8-u3-p-24",
+      "review": "draft",
+      "level": 3,
+      "text": "She wanted to revise for the exam; therefore, she turned off her phone.",
+      "meaning_vi": "Cô ấy muốn ôn thi; vì vậy cô ấy tắt điện thoại.",
+      "audio": null,
+      "frame": "She wanted to revise for the exam; therefore, she turned off her ___.",
+      "slot_options": [
+        "phone"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy muốn ôn thi; vì vậy cô ấy tắt điện thoại.",
+      "free_required": [
+        [
+          "exam"
+        ],
+        [
+          "therefore"
+        ],
+        [
+          "turned off"
+        ],
+        [
+          "phone"
+        ]
+      ],
+      "free_example": "She wanted to revise for the exam; therefore, she turned off her phone."
+    },
+    {
+      "id": "g8-u3-p-25",
+      "review": "draft",
+      "level": 3,
+      "text": "Phong must study harder; otherwise, he may fail the exam.",
+      "meaning_vi": "Phong phải học chăm hơn; nếu không cậu ấy có thể trượt kỳ thi.",
+      "audio": null,
+      "frame": "Phong must study harder; otherwise, he may fail the ___.",
+      "slot_options": [
+        "exam"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phong phải học chăm hơn; nếu không cậu ấy có thể trượt kỳ thi.",
+      "free_required": [
+        [
+          "study harder"
+        ],
+        [
+          "otherwise"
+        ],
+        [
+          "fail"
+        ],
+        [
+          "exam"
+        ]
+      ],
+      "free_example": "Phong must study harder; otherwise, he may fail the exam."
+    },
+    {
+      "id": "g8-u3-p-26",
+      "review": "draft",
+      "level": 2,
+      "text": "We can work in groups, or we can work in pairs.",
+      "meaning_vi": "Chúng ta có thể làm việc theo nhóm hoặc theo cặp.",
+      "audio": null,
+      "frame": "We can work in groups, or we can work in ___.",
+      "slot_options": [
+        "pairs"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta có thể làm việc theo nhóm hoặc theo cặp.",
+      "free_required": [
+        [
+          "groups"
+        ],
+        [
+          "or"
+        ],
+        [
+          "pairs"
+        ]
+      ],
+      "free_example": "We can work in groups, or we can work in pairs."
+    },
+    {
+      "id": "g8-u3-p-27",
+      "review": "draft",
+      "level": 2,
+      "text": "Mi wants more friends, but she finds it hard to connect with others.",
+      "meaning_vi": "Mi muốn có thêm bạn nhưng thấy khó kết nối với người khác.",
+      "audio": null,
+      "frame": "Mi wants more friends, but she finds it hard to ___ with others.",
+      "slot_options": [
+        "connect"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mi muốn có thêm bạn nhưng thấy khó kết nối với người khác.",
+      "free_required": [
+        [
+          "friends"
+        ],
+        [
+          "but"
+        ],
+        [
+          "connect"
+        ]
+      ],
+      "free_example": "Mi wants more friends, but she finds it hard to connect with others."
+    },
+    {
+      "id": "g8-u3-p-28",
+      "review": "draft",
+      "level": 1,
+      "text": "Can you tell me more about the music club, please?",
+      "meaning_vi": "Bạn có thể cho tôi biết thêm về câu lạc bộ âm nhạc được không?",
+      "audio": null,
+      "frame": "Can you tell me more about the ___, please?",
+      "slot_options": [
+        "music club",
+        "chess club"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể cho tôi biết thêm về câu lạc bộ âm nhạc được không?",
+      "free_required": [
+        [
+          "can you tell me"
+        ],
+        [
+          "music club",
+          "chess club"
+        ],
+        [
+          "please"
+        ]
+      ],
+      "free_example": "Can you tell me more about the music club, please?"
+    },
+    {
+      "id": "g8-u3-p-29",
+      "review": "draft",
+      "level": 2,
+      "text": "Could you show me the way to the library, please?",
+      "meaning_vi": "Bạn có thể chỉ đường tới thư viện cho tôi được không?",
+      "audio": null,
+      "frame": "Could you show me the way to the ___, please?",
+      "slot_options": [
+        "library",
+        "college"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể chỉ đường tới thư viện cho tôi được không?",
+      "free_required": [
+        [
+          "could you show me"
+        ],
+        [
+          "library",
+          "college"
+        ],
+        [
+          "please"
+        ]
+      ],
+      "free_example": "Could you show me the way to the library, please?"
+    },
+    {
+      "id": "g8-u3-p-30",
+      "review": "draft",
+      "level": 2,
+      "text": "Could you lend me your book, please?",
+      "meaning_vi": "Bạn có thể cho tôi mượn sách được không?",
+      "audio": null,
+      "frame": "Could you lend me your ___, please?",
+      "slot_options": [
+        "book"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể cho tôi mượn sách được không?",
+      "free_required": [
+        [
+          "could you lend me"
+        ],
+        [
+          "book"
+        ],
+        [
+          "please"
+        ]
+      ],
+      "free_example": "Could you lend me your book, please?"
+    },
+    {
+      "id": "g8-u3-p-31",
+      "review": "draft",
+      "level": 2,
+      "text": "Can you give me some advice on my science project?",
+      "meaning_vi": "Bạn có thể cho tôi lời khuyên về dự án khoa học không?",
+      "audio": null,
+      "frame": "Can you give me some advice on my ___?",
+      "slot_options": [
+        "science project"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể cho tôi lời khuyên về dự án khoa học không?",
+      "free_required": [
+        [
+          "can you give me"
+        ],
+        [
+          "advice"
+        ],
+        [
+          "science project"
+        ]
+      ],
+      "free_example": "Can you give me some advice on my science project?"
+    },
+    {
+      "id": "g8-u3-p-32",
+      "review": "draft",
+      "level": 1,
+      "text": "I use social media to connect with friends.",
+      "meaning_vi": "Tôi dùng mạng xã hội để kết nối với bạn bè.",
+      "audio": null,
+      "frame": "I use social media to connect with ___.",
+      "slot_options": [
+        "friends"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi dùng mạng xã hội để kết nối với bạn bè.",
+      "free_required": [
+        [
+          "social media"
+        ],
+        [
+          "connect"
+        ],
+        [
+          "friends"
+        ]
+      ],
+      "free_example": "I use social media to connect with friends."
+    },
+    {
+      "id": "g8-u3-p-33",
+      "review": "draft",
+      "level": 2,
+      "text": "What do you use YouTube for?",
+      "meaning_vi": "Bạn sử dụng YouTube để làm gì?",
+      "audio": null,
+      "frame": "What do you use YouTube ___?",
+      "slot_options": [
+        "for"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn sử dụng YouTube để làm gì?",
+      "free_required": [
+        [
+          "what"
+        ],
+        [
+          "use youtube"
+        ],
+        [
+          "for"
+        ]
+      ],
+      "free_example": "What do you use YouTube for?"
+    },
+    {
+      "id": "g8-u3-p-34",
+      "review": "draft",
+      "level": 2,
+      "text": "I often check notifications because people like my photos.",
+      "meaning_vi": "Tôi thường kiểm tra thông báo vì mọi người thích ảnh của tôi.",
+      "audio": null,
+      "frame": "I often check notifications because people like my ___.",
+      "slot_options": [
+        "photos"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi thường kiểm tra thông báo vì mọi người thích ảnh của tôi.",
+      "free_required": [
+        [
+          "check notifications"
+        ],
+        [
+          "because"
+        ],
+        [
+          "photos"
+        ]
+      ],
+      "free_example": "I often check notifications because people like my photos."
+    },
+    {
+      "id": "g8-u3-p-35",
+      "review": "draft",
+      "level": 2,
+      "text": "How often do you use social media?",
+      "meaning_vi": "Bạn sử dụng mạng xã hội thường xuyên thế nào?",
+      "audio": null,
+      "frame": "How often do you use social ___?",
+      "slot_options": [
+        "media"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn sử dụng mạng xã hội thường xuyên thế nào?",
+      "free_required": [
+        [
+          "how often"
+        ],
+        [
+          "social media"
+        ]
+      ],
+      "free_example": "How often do you use social media?"
+    },
+    {
+      "id": "g8-u3-p-36",
+      "review": "draft",
+      "level": 1,
+      "text": "Tom is interested in badminton and chess.",
+      "meaning_vi": "Tom quan tâm đến cầu lông và cờ vua.",
+      "audio": null,
+      "frame": "Tom is interested in badminton and ___.",
+      "slot_options": [
+        "chess"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tom quan tâm đến cầu lông và cờ vua.",
+      "free_required": [
+        [
+          "tom"
+        ],
+        [
+          "interested in"
+        ],
+        [
+          "badminton"
+        ],
+        [
+          "chess"
+        ]
+      ],
+      "free_example": "Tom is interested in badminton and chess."
+    },
+    {
+      "id": "g8-u3-p-37",
+      "review": "draft",
+      "level": 2,
+      "text": "Mai plays badminton because she finds it relaxing.",
+      "meaning_vi": "Mai chơi cầu lông vì thấy thư giãn.",
+      "audio": null,
+      "frame": "Mai plays badminton because she finds it ___.",
+      "slot_options": [
+        "relaxing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mai chơi cầu lông vì thấy thư giãn.",
+      "free_required": [
+        [
+          "badminton"
+        ],
+        [
+          "because"
+        ],
+        [
+          "relaxing"
+        ]
+      ],
+      "free_example": "Mai plays badminton because she finds it relaxing."
+    },
+    {
+      "id": "g8-u3-p-38",
+      "review": "draft",
+      "level": 2,
+      "text": "The badminton club meets after school on Tuesdays and Fridays.",
+      "meaning_vi": "Câu lạc bộ cầu lông họp sau giờ học vào thứ Ba và thứ Sáu.",
+      "audio": null,
+      "frame": "The badminton club meets after ___ on Tuesdays and Fridays.",
+      "slot_options": [
+        "school"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ cầu lông họp sau giờ học vào thứ Ba và thứ Sáu.",
+      "free_required": [
+        [
+          "badminton club"
+        ],
+        [
+          "after school"
+        ],
+        [
+          "tuesdays"
+        ],
+        [
+          "fridays"
+        ]
+      ],
+      "free_example": "The badminton club meets after school on Tuesdays and Fridays."
+    },
+    {
+      "id": "g8-u3-p-39",
+      "review": "draft",
+      "level": 2,
+      "text": "Playing chess helps Tom concentrate better.",
+      "meaning_vi": "Chơi cờ vua giúp Tom tập trung tốt hơn.",
+      "audio": null,
+      "frame": "Playing chess helps Tom concentrate ___.",
+      "slot_options": [
+        "better"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chơi cờ vua giúp Tom tập trung tốt hơn.",
+      "free_required": [
+        [
+          "playing chess"
+        ],
+        [
+          "concentrate"
+        ],
+        [
+          "better"
+        ]
+      ],
+      "free_example": "Playing chess helps Tom concentrate better."
+    },
+    {
+      "id": "g8-u3-p-40",
+      "review": "draft",
+      "level": 3,
+      "text": "The arts and crafts club works on community service projects.",
+      "meaning_vi": "Câu lạc bộ mỹ thuật và thủ công thực hiện các dự án phục vụ cộng đồng.",
+      "audio": null,
+      "frame": "The arts and crafts club works on community service ___.",
+      "slot_options": [
+        "projects"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ mỹ thuật và thủ công thực hiện các dự án phục vụ cộng đồng.",
+      "free_required": [
+        [
+          "arts and crafts club"
+        ],
+        [
+          "community service"
+        ],
+        [
+          "projects"
+        ]
+      ],
+      "free_example": "The arts and crafts club works on community service projects."
+    },
+    {
+      "id": "g8-u3-p-41",
+      "review": "draft",
+      "level": 3,
+      "text": "Members can do art projects and develop practical skills.",
+      "meaning_vi": "Các thành viên có thể làm dự án nghệ thuật và phát triển kỹ năng thực hành.",
+      "audio": null,
+      "frame": "Members can do art projects and develop practical ___.",
+      "slot_options": [
+        "skills"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các thành viên có thể làm dự án nghệ thuật và phát triển kỹ năng thực hành.",
+      "free_required": [
+        [
+          "art projects"
+        ],
+        [
+          "and"
+        ],
+        [
+          "practical skills"
+        ]
+      ],
+      "free_example": "Members can do art projects and develop practical skills."
+    },
+    {
+      "id": "g8-u3-p-42",
+      "review": "draft",
+      "level": 1,
+      "text": "What time does the guitar club meet?",
+      "meaning_vi": "Câu lạc bộ ghi-ta họp lúc mấy giờ?",
+      "audio": null,
+      "frame": "What time does the guitar club ___?",
+      "slot_options": [
+        "meet"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ ghi-ta họp lúc mấy giờ?",
+      "free_required": [
+        [
+          "what time"
+        ],
+        [
+          "guitar club"
+        ],
+        [
+          "meet"
+        ]
+      ],
+      "free_example": "What time does the guitar club meet?"
+    },
+    {
+      "id": "g8-u3-p-43",
+      "review": "draft",
+      "level": 2,
+      "text": "The guitar club meets in the music room on the second floor.",
+      "meaning_vi": "Câu lạc bộ ghi-ta họp tại phòng nhạc ở tầng hai.",
+      "audio": null,
+      "frame": "The guitar club meets in the music room on the ___ floor.",
+      "slot_options": [
+        "second"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ ghi-ta họp tại phòng nhạc ở tầng hai.",
+      "free_required": [
+        [
+          "guitar club"
+        ],
+        [
+          "music room"
+        ],
+        [
+          "second floor"
+        ]
+      ],
+      "free_example": "The guitar club meets in the music room on the second floor."
+    },
+    {
+      "id": "g8-u3-p-44",
+      "review": "draft",
+      "level": 2,
+      "text": "The painting club helps students do art and relax.",
+      "meaning_vi": "Câu lạc bộ hội họa giúp học sinh làm nghệ thuật và thư giãn.",
+      "audio": null,
+      "frame": "The painting club helps students do art and ___.",
+      "slot_options": [
+        "relax"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ hội họa giúp học sinh làm nghệ thuật và thư giãn.",
+      "free_required": [
+        [
+          "painting club"
+        ],
+        [
+          "art"
+        ],
+        [
+          "relax"
+        ]
+      ],
+      "free_example": "The painting club helps students do art and relax."
+    },
+    {
+      "id": "g8-u3-p-45",
+      "review": "draft",
+      "level": 1,
+      "text": "What kinds of pressure do teenagers face?",
+      "meaning_vi": "Thanh thiếu niên đối mặt với những loại áp lực nào?",
+      "audio": null,
+      "frame": "What kinds of pressure do teenagers ___?",
+      "slot_options": [
+        "face"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên đối mặt với những loại áp lực nào?",
+      "free_required": [
+        [
+          "what kinds"
+        ],
+        [
+          "pressure"
+        ],
+        [
+          "teenagers"
+        ],
+        [
+          "face"
+        ]
+      ],
+      "free_example": "What kinds of pressure do teenagers face?"
+    },
+    {
+      "id": "g8-u3-p-46",
+      "review": "draft",
+      "level": 2,
+      "text": "Teens may feel pressure from their parents or schoolwork.",
+      "meaning_vi": "Thanh thiếu niên có thể cảm thấy áp lực từ cha mẹ hoặc bài vở.",
+      "audio": null,
+      "frame": "Teens may feel pressure from their ___ or schoolwork.",
+      "slot_options": [
+        "parents"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên có thể cảm thấy áp lực từ cha mẹ hoặc bài vở.",
+      "free_required": [
+        [
+          "pressure"
+        ],
+        [
+          "parents"
+        ],
+        [
+          "or"
+        ],
+        [
+          "schoolwork"
+        ]
+      ],
+      "free_example": "Teens may feel pressure from their parents or schoolwork."
+    },
+    {
+      "id": "g8-u3-p-47",
+      "review": "draft",
+      "level": 2,
+      "text": "Minh should tell his parents about his interests.",
+      "meaning_vi": "Minh nên nói với cha mẹ về sở thích của mình.",
+      "audio": null,
+      "frame": "Minh should tell his parents about his ___.",
+      "slot_options": [
+        "interests"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Minh nên nói với cha mẹ về sở thích của mình.",
+      "free_required": [
+        [
+          "minh"
+        ],
+        [
+          "should tell"
+        ],
+        [
+          "parents"
+        ],
+        [
+          "interests"
+        ]
+      ],
+      "free_example": "Minh should tell his parents about his interests."
+    },
+    {
+      "id": "g8-u3-p-48",
+      "review": "draft",
+      "level": 2,
+      "text": "You should turn off your smartphone when you study.",
+      "meaning_vi": "Bạn nên tắt điện thoại thông minh khi học.",
+      "audio": null,
+      "frame": "You should turn off your smartphone when you ___.",
+      "slot_options": [
+        "study"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn nên tắt điện thoại thông minh khi học.",
+      "free_required": [
+        [
+          "should"
+        ],
+        [
+          "turn off"
+        ],
+        [
+          "smartphone"
+        ],
+        [
+          "study"
+        ]
+      ],
+      "free_example": "You should turn off your smartphone when you study."
+    },
+    {
+      "id": "g8-u3-p-49",
+      "review": "draft",
+      "level": 2,
+      "text": "Talk to a teacher if you have problems with bullies.",
+      "meaning_vi": "Hãy nói chuyện với giáo viên nếu bạn gặp vấn đề với những kẻ bắt nạt.",
+      "audio": null,
+      "frame": "Talk to a teacher if you have problems with ___.",
+      "slot_options": [
+        "bullies"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hãy nói chuyện với giáo viên nếu bạn gặp vấn đề với những kẻ bắt nạt.",
+      "free_required": [
+        [
+          "talk"
+        ],
+        [
+          "teacher"
+        ],
+        [
+          "bullies"
+        ]
+      ],
+      "free_example": "Talk to a teacher if you have problems with bullies."
+    },
+    {
+      "id": "g8-u3-p-50",
+      "review": "draft",
+      "level": 2,
+      "text": "Mai leads the music club, so she knows its members well.",
+      "meaning_vi": "Mai lãnh đạo câu lạc bộ âm nhạc nên cô ấy biết rõ các thành viên.",
+      "audio": null,
+      "frame": "Mai leads the music club, so she knows its members ___.",
+      "slot_options": [
+        "well"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mai lãnh đạo câu lạc bộ âm nhạc nên cô ấy biết rõ các thành viên.",
+      "free_required": [
+        [
+          "music club"
+        ],
+        [
+          "so"
+        ],
+        [
+          "members"
+        ],
+        [
+          "well"
+        ]
+      ],
+      "free_example": "Mai leads the music club, so she knows its members well."
+    },
+    {
+      "id": "g8-u3-p-51",
+      "review": "draft",
+      "level": 3,
+      "text": "Tom was stressed; however, he tried to finish his homework.",
+      "meaning_vi": "Tom căng thẳng; tuy nhiên cậu ấy cố hoàn thành bài tập về nhà.",
+      "audio": null,
+      "frame": "Tom was stressed; however, he tried to finish his ___.",
+      "slot_options": [
+        "homework"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tom căng thẳng; tuy nhiên cậu ấy cố hoàn thành bài tập về nhà.",
+      "free_required": [
+        [
+          "stressed"
+        ],
+        [
+          "however"
+        ],
+        [
+          "finish"
+        ],
+        [
+          "homework"
+        ]
+      ],
+      "free_example": "Tom was stressed; however, he tried to finish his homework."
+    },
+    {
+      "id": "g8-u3-p-52",
+      "review": "draft",
+      "level": 3,
+      "text": "He is not in the chess club; therefore, he will not enter the competition.",
+      "meaning_vi": "Cậu ấy không thuộc câu lạc bộ cờ vua; vì vậy cậu ấy sẽ không tham gia cuộc thi.",
+      "audio": null,
+      "frame": "He is not in the chess club; therefore, he will not enter the ___.",
+      "slot_options": [
+        "competition"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cậu ấy không thuộc câu lạc bộ cờ vua; vì vậy cậu ấy sẽ không tham gia cuộc thi.",
+      "free_required": [
+        [
+          "chess club"
+        ],
+        [
+          "therefore"
+        ],
+        [
+          "will not",
+          "won't"
+        ],
+        [
+          "competition"
+        ]
+      ],
+      "free_example": "He is not in the chess club; therefore, he will not enter the competition."
+    },
+    {
+      "id": "g8-u3-p-53",
+      "review": "draft",
+      "level": 3,
+      "text": "We need a short holiday; otherwise, we will feel stressed.",
+      "meaning_vi": "Chúng ta cần một kỳ nghỉ ngắn; nếu không sẽ cảm thấy căng thẳng.",
+      "audio": null,
+      "frame": "We need a short holiday; otherwise, we will feel ___.",
+      "slot_options": [
+        "stressed"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta cần một kỳ nghỉ ngắn; nếu không sẽ cảm thấy căng thẳng.",
+      "free_required": [
+        [
+          "holiday"
+        ],
+        [
+          "otherwise"
+        ],
+        [
+          "stressed"
+        ]
+      ],
+      "free_example": "We need a short holiday; otherwise, we will feel stressed."
+    },
+    {
+      "id": "g8-u3-p-54",
+      "review": "draft",
+      "level": 2,
+      "text": "She practises the piano to meet her parents' expectations.",
+      "meaning_vi": "Cô ấy luyện đàn piano để đáp ứng kỳ vọng của cha mẹ.",
+      "audio": null,
+      "frame": "She practises the piano to meet her parents' ___.",
+      "slot_options": [
+        "expectations"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy luyện đàn piano để đáp ứng kỳ vọng của cha mẹ.",
+      "free_required": [
+        [
+          "piano"
+        ],
+        [
+          "meet"
+        ],
+        [
+          "expectations"
+        ]
+      ],
+      "free_example": "She practises the piano to meet her parents' expectations."
+    },
+    {
+      "id": "g8-u3-p-55",
+      "review": "draft",
+      "level": 2,
+      "text": "Nam spends too much time checking notifications.",
+      "meaning_vi": "Nam dành quá nhiều thời gian kiểm tra thông báo.",
+      "audio": null,
+      "frame": "Nam spends too much time checking ___.",
+      "slot_options": [
+        "notifications"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nam dành quá nhiều thời gian kiểm tra thông báo.",
+      "free_required": [
+        [
+          "too much time"
+        ],
+        [
+          "checking"
+        ],
+        [
+          "notifications"
+        ]
+      ],
+      "free_example": "Nam spends too much time checking notifications."
+    },
+    {
+      "id": "g8-u3-p-56",
+      "review": "draft",
+      "level": 3,
+      "text": "Teens can get advice from peers on forums; however, the advice is not always good.",
+      "meaning_vi": "Thanh thiếu niên có thể nhận lời khuyên từ bạn bè trên diễn đàn; tuy nhiên, lời khuyên không phải lúc nào cũng tốt.",
+      "audio": null,
+      "frame": "Teens can get advice from peers on forums; however, the advice is not always ___.",
+      "slot_options": [
+        "good"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên có thể nhận lời khuyên từ bạn bè trên diễn đàn; tuy nhiên, lời khuyên không phải lúc nào cũng tốt.",
+      "free_required": [
+        [
+          "peers"
+        ],
+        [
+          "forums"
+        ],
+        [
+          "however"
+        ],
+        [
+          "advice"
+        ]
+      ],
+      "free_example": "Teens can get advice from peers on forums; however, the advice is not always good."
+    },
+    {
+      "id": "g8-u3-p-57",
+      "review": "draft",
+      "level": 3,
+      "text": "Social media connects teens; however, it can make them feel lonely.",
+      "meaning_vi": "Mạng xã hội kết nối thanh thiếu niên; tuy nhiên nó có thể khiến họ cảm thấy cô đơn.",
+      "audio": null,
+      "frame": "Social media connects teens; however, it can make them feel ___.",
+      "slot_options": [
+        "lonely"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mạng xã hội kết nối thanh thiếu niên; tuy nhiên nó có thể khiến họ cảm thấy cô đơn.",
+      "free_required": [
+        [
+          "social media"
+        ],
+        [
+          "however"
+        ],
+        [
+          "lonely"
+        ]
+      ],
+      "free_example": "Social media connects teens; however, it can make them feel lonely."
+    },
+    {
+      "id": "g8-u3-p-58",
+      "review": "draft",
+      "level": 3,
+      "text": "They spend hours surfing the net; therefore, they have little time to read books.",
+      "meaning_vi": "Họ dành nhiều giờ lướt mạng; vì vậy họ có ít thời gian đọc sách.",
+      "audio": null,
+      "frame": "They spend hours surfing the net; therefore, they have little time to read ___.",
+      "slot_options": [
+        "books"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Họ dành nhiều giờ lướt mạng; vì vậy họ có ít thời gian đọc sách.",
+      "free_required": [
+        [
+          "surfing"
+        ],
+        [
+          "therefore"
+        ],
+        [
+          "little time"
+        ],
+        [
+          "books"
+        ]
+      ],
+      "free_example": "They spend hours surfing the net; therefore, they have little time to read books."
+    },
+    {
+      "id": "g8-u3-p-59",
+      "review": "draft",
+      "level": 2,
+      "text": "The chess club teaches me to stay calm and solve problems.",
+      "meaning_vi": "Câu lạc bộ cờ vua dạy tôi giữ bình tĩnh và giải quyết vấn đề.",
+      "audio": null,
+      "frame": "The chess club teaches me to stay calm and solve ___.",
+      "slot_options": [
+        "problems"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ cờ vua dạy tôi giữ bình tĩnh và giải quyết vấn đề.",
+      "free_required": [
+        [
+          "chess club"
+        ],
+        [
+          "stay calm"
+        ],
+        [
+          "solve problems"
+        ]
+      ],
+      "free_example": "The chess club teaches me to stay calm and solve problems."
+    },
+    {
+      "id": "g8-u3-p-60",
+      "review": "draft",
+      "level": 2,
+      "text": "School clubs are good for children's physical and mental development.",
+      "meaning_vi": "Câu lạc bộ trường học tốt cho sự phát triển thể chất và tinh thần của trẻ.",
+      "audio": null,
+      "frame": "School clubs are good for children's physical and mental ___.",
+      "slot_options": [
+        "development"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Câu lạc bộ trường học tốt cho sự phát triển thể chất và tinh thần của trẻ.",
+      "free_required": [
+        [
+          "school clubs"
+        ],
+        [
+          "physical"
+        ],
+        [
+          "mental"
+        ],
+        [
+          "development"
+        ]
+      ],
+      "free_example": "School clubs are good for children's physical and mental development."
+    },
+    {
+      "id": "g8-u3-p-61",
+      "review": "draft",
+      "level": 3,
+      "text": "Working with new friends helps children become more confident and independent.",
+      "meaning_vi": "Làm việc với bạn mới giúp trẻ tự tin và độc lập hơn.",
+      "audio": null,
+      "frame": "Working with new friends helps children become more confident and ___.",
+      "slot_options": [
+        "independent"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Làm việc với bạn mới giúp trẻ tự tin và độc lập hơn.",
+      "free_required": [
+        [
+          "working"
+        ],
+        [
+          "friends"
+        ],
+        [
+          "confident"
+        ],
+        [
+          "independent"
+        ]
+      ],
+      "free_example": "Working with new friends helps children become more confident and independent."
+    },
+    {
+      "id": "g8-u3-p-62",
+      "review": "draft",
+      "level": 2,
+      "text": "Children learn leadership skills through club activities.",
+      "meaning_vi": "Trẻ học kỹ năng lãnh đạo thông qua hoạt động câu lạc bộ.",
+      "audio": null,
+      "frame": "Children learn leadership skills through club ___.",
+      "slot_options": [
+        "activities"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trẻ học kỹ năng lãnh đạo thông qua hoạt động câu lạc bộ.",
+      "free_required": [
+        [
+          "leadership skills"
+        ],
+        [
+          "club activities"
+        ]
+      ],
+      "free_example": "Children learn leadership skills through club activities."
+    },
+    {
+      "id": "g8-u3-p-63",
+      "review": "draft",
+      "level": 2,
+      "text": "Vy enjoys English and history, but she finds maths difficult.",
+      "meaning_vi": "Vy thích tiếng Anh và lịch sử nhưng thấy toán khó.",
+      "audio": null,
+      "frame": "Vy enjoys English and ___, but she finds maths difficult.",
+      "slot_options": [
+        "history"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vy thích tiếng Anh và lịch sử nhưng thấy toán khó.",
+      "free_required": [
+        [
+          "english"
+        ],
+        [
+          "history"
+        ],
+        [
+          "but"
+        ],
+        [
+          "maths",
+          "math"
+        ]
+      ],
+      "free_example": "Vy enjoys English and history, but she finds maths difficult."
+    },
+    {
+      "id": "g8-u3-p-64",
+      "review": "draft",
+      "level": 2,
+      "text": "Students can sign up for the swimming club at school.",
+      "meaning_vi": "Học sinh có thể đăng ký câu lạc bộ bơi lội tại trường.",
+      "audio": null,
+      "frame": "Students can sign up for the swimming ___ at school.",
+      "slot_options": [
+        "club"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Học sinh có thể đăng ký câu lạc bộ bơi lội tại trường.",
+      "free_required": [
+        [
+          "sign up"
+        ],
+        [
+          "swimming club"
+        ]
+      ],
+      "free_example": "Students can sign up for the swimming club at school."
+    },
+    {
+      "id": "g8-u3-p-65",
+      "review": "draft",
+      "level": 2,
+      "text": "Some teens join school clubs to make new friends.",
+      "meaning_vi": "Một số thanh thiếu niên tham gia câu lạc bộ trường học để kết bạn mới.",
+      "audio": null,
+      "frame": "Some teens join school clubs to make new ___.",
+      "slot_options": [
+        "friends"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một số thanh thiếu niên tham gia câu lạc bộ trường học để kết bạn mới.",
+      "free_required": [
+        [
+          "join"
+        ],
+        [
+          "school clubs"
+        ],
+        [
+          "make new friends"
+        ]
+      ],
+      "free_example": "Some teens join school clubs to make new friends."
+    },
+    {
+      "id": "g8-u3-p-66",
+      "review": "draft",
+      "level": 3,
+      "text": "Spend less time playing video games; otherwise, you may become addicted.",
+      "meaning_vi": "Hãy dành ít thời gian chơi trò chơi điện tử hơn; nếu không bạn có thể bị nghiện.",
+      "audio": null,
+      "frame": "Spend less time playing video games; otherwise, you may become ___.",
+      "slot_options": [
+        "addicted"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hãy dành ít thời gian chơi trò chơi điện tử hơn; nếu không bạn có thể bị nghiện.",
+      "free_required": [
+        [
+          "less time"
+        ],
+        [
+          "video games"
+        ],
+        [
+          "otherwise"
+        ],
+        [
+          "addicted"
+        ]
+      ],
+      "free_example": "Spend less time playing video games; otherwise, you may become addicted."
+    },
+    {
+      "id": "g8-u3-p-67",
+      "review": "draft",
+      "level": 2,
+      "text": "Teenagers should exercise and get enough sleep to reduce stress.",
+      "meaning_vi": "Thanh thiếu niên nên tập thể dục và ngủ đủ để giảm căng thẳng.",
+      "audio": null,
+      "frame": "Teenagers should exercise and get enough ___ to reduce stress.",
+      "slot_options": [
+        "sleep"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên nên tập thể dục và ngủ đủ để giảm căng thẳng.",
+      "free_required": [
+        [
+          "exercise"
+        ],
+        [
+          "enough sleep"
+        ],
+        [
+          "reduce stress"
+        ]
+      ],
+      "free_example": "Teenagers should exercise and get enough sleep to reduce stress."
+    },
+    {
+      "id": "g8-u3-p-68",
+      "review": "draft",
+      "level": 2,
+      "text": "Parents should help teens understand their problems and find solutions.",
+      "meaning_vi": "Cha mẹ nên giúp thanh thiếu niên hiểu vấn đề và tìm giải pháp.",
+      "audio": null,
+      "frame": "Parents should help teens understand their ___ and find solutions.",
+      "slot_options": [
+        "problems"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cha mẹ nên giúp thanh thiếu niên hiểu vấn đề và tìm giải pháp.",
+      "free_required": [
+        [
+          "parents"
+        ],
+        [
+          "help"
+        ],
+        [
+          "problems"
+        ],
+        [
+          "solutions"
+        ]
+      ],
+      "free_example": "Parents should help teens understand their problems and find solutions."
+    },
+    {
+      "id": "g8-u3-p-69",
+      "review": "draft",
+      "level": 2,
+      "text": "Playing sports helps teenagers relax and improve their health.",
+      "meaning_vi": "Chơi thể thao giúp thanh thiếu niên thư giãn và cải thiện sức khỏe.",
+      "audio": null,
+      "frame": "Playing sports helps teenagers relax and improve their ___.",
+      "slot_options": [
+        "health"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chơi thể thao giúp thanh thiếu niên thư giãn và cải thiện sức khỏe.",
+      "free_required": [
+        [
+          "playing sports"
+        ],
+        [
+          "relax"
+        ],
+        [
+          "health"
+        ]
+      ],
+      "free_example": "Playing sports helps teenagers relax and improve their health."
+    },
+    {
+      "id": "g8-u3-p-70",
+      "review": "draft",
+      "level": 3,
+      "text": "Social networks help us keep in touch, but we should not spend too much time surfing them.",
+      "meaning_vi": "Mạng xã hội giúp chúng ta giữ liên lạc, nhưng không nên dành quá nhiều thời gian lướt chúng.",
+      "audio": null,
+      "frame": "Social networks help us keep in touch, but we should not spend too much time ___ them.",
+      "slot_options": [
+        "surfing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mạng xã hội giúp chúng ta giữ liên lạc, nhưng không nên dành quá nhiều thời gian lướt chúng.",
+      "free_required": [
+        [
+          "social networks"
+        ],
+        [
+          "keep in touch"
+        ],
+        [
+          "but"
+        ],
+        [
+          "too much time"
+        ],
+        [
+          "surfing"
+        ]
+      ],
+      "free_example": "Social networks help us keep in touch, but we should not spend too much time surfing them."
+    },
+    {
+      "id": "g8-u3-p-71",
+      "review": "draft",
+      "level": 3,
+      "text": "Stress is a normal part of life; however, too much stress can affect our health.",
+      "meaning_vi": "Căng thẳng là phần bình thường của cuộc sống; tuy nhiên quá nhiều căng thẳng có thể ảnh hưởng sức khỏe.",
+      "audio": null,
+      "frame": "Stress is a normal part of life; however, too much stress can affect our ___.",
+      "slot_options": [
+        "health"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Căng thẳng là phần bình thường của cuộc sống; tuy nhiên quá nhiều căng thẳng có thể ảnh hưởng sức khỏe.",
+      "free_required": [
+        [
+          "stress"
+        ],
+        [
+          "however"
+        ],
+        [
+          "too much stress"
+        ],
+        [
+          "health"
+        ]
+      ],
+      "free_example": "Stress is a normal part of life; however, too much stress can affect our health."
+    },
+    {
+      "id": "g8-u3-p-72",
+      "review": "draft",
+      "level": 2,
+      "text": "Teens can talk to their parents or a trusted adult about their stress.",
+      "meaning_vi": "Thanh thiếu niên có thể nói với cha mẹ hoặc người lớn đáng tin cậy về sự căng thẳng của mình.",
+      "audio": null,
+      "frame": "Teens can talk to their parents or a trusted adult about their ___.",
+      "slot_options": [
+        "stress",
+        "problems"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thanh thiếu niên có thể nói với cha mẹ hoặc người lớn đáng tin cậy về sự căng thẳng của mình.",
+      "free_required": [
+        [
+          "talk"
+        ],
+        [
+          "parents"
+        ],
+        [
+          "trusted adult"
+        ],
+        [
+          "stress",
+          "problems"
+        ]
+      ],
+      "free_example": "Teens can talk to their parents or a trusted adult about their stress."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "g8-u3-d-1",
+      "review": "draft",
+      "level": 1,
+      "title": "Joining a school club",
+      "title_vi": "Tham gia câu lạc bộ",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "Which club would you like to join?",
+          "hint_vi": "Bạn muốn tham gia câu lạc bộ nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I would like to join the chess club.",
+          "hint_vi": "Tôi muốn tham gia câu lạc bộ cờ vua.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Why do you like chess?",
+          "hint_vi": "Tại sao bạn thích cờ vua?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "It helps me stay calm and concentrate.",
+          "hint_vi": "Nó giúp tôi bình tĩnh và tập trung.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "When does the club meet?",
+          "hint_vi": "Câu lạc bộ họp khi nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "It meets after school on Thursdays.",
+          "hint_vi": "Câu lạc bộ họp sau giờ học vào thứ Năm.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u3-d-2",
+      "review": "draft",
+      "level": 2,
+      "title": "Using social media",
+      "title_vi": "Sử dụng mạng xã hội",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "What social media do you use?",
+          "hint_vi": "Bạn sử dụng mạng xã hội nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I use Facebook to connect with friends.",
+          "hint_vi": "Tôi dùng Facebook để kết nối với bạn bè.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "How often do you check notifications?",
+          "hint_vi": "Bạn kiểm tra thông báo thường xuyên thế nào?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I check them once a day.",
+          "hint_vi": "Tôi kiểm tra một lần mỗi ngày.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Do you use your phone while studying?",
+          "hint_vi": "Bạn có dùng điện thoại khi học không?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "No, I turn it off so I can concentrate.",
+          "hint_vi": "Không, tôi tắt điện thoại để có thể tập trung.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u3-d-3",
+      "review": "draft",
+      "level": 2,
+      "title": "Asking about a club",
+      "title_vi": "Hỏi thông tin câu lạc bộ",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "Could you tell me more about the painting club, please?",
+          "hint_vi": "Bạn có thể cho tôi biết thêm về câu lạc bộ hội họa được không?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Certainly. We meet on Saturday mornings.",
+          "hint_vi": "Tất nhiên. Chúng tôi họp vào sáng thứ Bảy.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Where do you meet?",
+          "hint_vi": "Các bạn họp ở đâu?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "We meet in the school hall.",
+          "hint_vi": "Chúng tôi họp tại hội trường trường.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What can I learn there?",
+          "hint_vi": "Tôi có thể học gì ở đó?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "You can develop practical skills and make friends.",
+          "hint_vi": "Bạn có thể phát triển kỹ năng thực hành và kết bạn.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u3-d-4",
+      "review": "draft",
+      "level": 3,
+      "title": "Dealing with stress",
+      "title_vi": "Ứng phó với căng thẳng",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "You look worried. What is wrong?",
+          "hint_vi": "Bạn trông lo lắng. Có chuyện gì vậy?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I have a lot of schoolwork, so I feel stressed.",
+          "hint_vi": "Tôi có nhiều bài vở nên cảm thấy căng thẳng.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Have you talked to your parents?",
+          "hint_vi": "Bạn đã nói chuyện với cha mẹ chưa?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Not yet. I am worried about their expectations.",
+          "hint_vi": "Chưa. Tôi lo về kỳ vọng của họ.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "You should talk to them and get enough sleep.",
+          "hint_vi": "Bạn nên nói chuyện với họ và ngủ đủ giấc.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "That sounds helpful. I will try it.",
+          "hint_vi": "Điều đó có vẻ hữu ích. Tôi sẽ thử.",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "g8-u3-r-1",
+      "review": "draft",
+      "level": 1,
+      "title": "Club interview",
+      "situation_vi": "Hỏi đáp về câu lạc bộ trường học",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Talk about school clubs.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Which club would you like to join?",
+          "expect_any": [
+            "chess club",
+            "music club",
+            "sports club",
+            "language club"
+          ],
+          "hint": "I would like to join the chess club.",
+          "bot_vi": "Bạn muốn tham gia câu lạc bộ nào?",
+          "hint_vi": "Mình muốn tham gia câu lạc bộ cờ vua."
+        },
+        {
+          "bot": "Why do you want to join it?",
+          "expect_any": [
+            "relax",
+            "friends",
+            "skills",
+            "concentrate"
+          ],
+          "hint": "I want to improve my skills.",
+          "bot_vi": "Vì sao bạn muốn tham gia câu lạc bộ đó?",
+          "hint_vi": "Mình muốn nâng cao kỹ năng của mình."
+        },
+        {
+          "bot": "When does your club meet?",
+          "expect_any": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+          ],
+          "hint": "It meets on Thursday.",
+          "bot_vi": "Câu lạc bộ của bạn họp khi nào?",
+          "hint_vi": "Câu lạc bộ họp vào thứ Năm."
+        },
+        {
+          "bot": "Where does your club meet?",
+          "expect_any": [
+            "school hall",
+            "classroom",
+            "music room",
+            "school yard"
+          ],
+          "hint": "It meets in the school hall.",
+          "bot_vi": "Câu lạc bộ của bạn họp ở đâu?",
+          "hint_vi": "Câu lạc bộ họp ở hội trường của trường."
+        }
+      ],
+      "closing": "Thanks! I hope you enjoy your club.",
+      "closing_vi": "Cảm ơn bạn! Chúc bạn vui với câu lạc bộ của mình."
+    },
+    {
+      "id": "g8-u3-r-2",
+      "review": "draft",
+      "level": 2,
+      "title": "Social media habits",
+      "situation_vi": "Trao đổi thói quen sử dụng mạng xã hội",
+      "bot_name": "Alex",
+      "ai_role": "classmate",
+      "goal": "Describe online habits.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What social media do you use?",
+          "expect_any": [
+            "facebook",
+            "youtube",
+            "instagram"
+          ],
+          "hint": "I use Facebook.",
+          "bot_vi": "Bạn dùng mạng xã hội nào?",
+          "hint_vi": "Mình dùng Facebook."
+        },
+        {
+          "bot": "What do you use it for?",
+          "expect_any": [
+            "connect",
+            "chat",
+            "share",
+            "watch",
+            "post"
+          ],
+          "hint": "I use it to connect with friends.",
+          "bot_vi": "Bạn dùng nó để làm gì?",
+          "hint_vi": "Mình dùng nó để kết nối với bạn bè."
+        },
+        {
+          "bot": "How often do you check notifications?",
+          "expect_any": [
+            "day",
+            "daily",
+            "week",
+            "often"
+          ],
+          "hint": "I check notifications once a day.",
+          "bot_vi": "Bạn xem thông báo thường xuyên thế nào?",
+          "hint_vi": "Mình xem thông báo mỗi ngày một lần."
+        },
+        {
+          "bot": "What do you do with your phone when you study?",
+          "expect_any": [
+            "turn off",
+            "put away",
+            "silence"
+          ],
+          "hint": "I turn off my phone when I study.",
+          "bot_vi": "Khi học, bạn làm gì với điện thoại?",
+          "hint_vi": "Mình tắt điện thoại khi học."
+        }
+      ],
+      "closing": "Good idea! Let us use social media wisely.",
+      "closing_vi": "Ý hay đấy! Mình cùng dùng mạng xã hội một cách khôn ngoan nhé."
+    },
+    {
+      "id": "g8-u3-r-3",
+      "review": "draft",
+      "level": 2,
+      "title": "Ask a club leader",
+      "situation_vi": "Xin thông tin về một câu lạc bộ",
+      "bot_name": "Alex",
+      "ai_role": "club leader",
+      "goal": "Make polite requests.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Hello! What would you like to know about our club?",
+          "expect_any": [
+            "tell me",
+            "information",
+            "activities"
+          ],
+          "hint": "Could you tell me about the club activities, please?",
+          "bot_vi": "Xin chào! Bạn muốn biết gì về câu lạc bộ của chúng mình?",
+          "hint_vi": "Bạn có thể kể cho mình về các hoạt động của câu lạc bộ được không?"
+        },
+        {
+          "bot": "We meet twice a week. What else do you want to know?",
+          "expect_any": [
+            "what time",
+            "when"
+          ],
+          "hint": "Could you tell me what time the club meets?",
+          "bot_vi": "Chúng mình họp hai lần một tuần. Bạn còn muốn biết gì nữa?",
+          "hint_vi": "Bạn có thể cho mình biết câu lạc bộ họp lúc mấy giờ không?"
+        },
+        {
+          "bot": "We meet at five. Do you know where to go?",
+          "expect_any": [
+            "where",
+            "show me",
+            "way"
+          ],
+          "hint": "Could you show me the way to the club, please?",
+          "bot_vi": "Chúng mình họp lúc năm giờ. Bạn có biết phải đến đâu không?",
+          "hint_vi": "Bạn có thể chỉ đường cho mình đến câu lạc bộ được không?"
+        },
+        {
+          "bot": "Of course. Would you like to join us?",
+          "expect_any": [
+            "join",
+            "love to",
+            "like to"
+          ],
+          "hint": "Yes, I would love to join the club.",
+          "bot_vi": "Tất nhiên rồi. Bạn có muốn tham gia cùng chúng mình không?",
+          "hint_vi": "Có, mình rất muốn tham gia câu lạc bộ."
+        }
+      ],
+      "closing": "You are welcome. See you at the club!",
+      "closing_vi": "Không có gì. Hẹn gặp bạn ở câu lạc bộ nhé!"
+    },
+    {
+      "id": "g8-u3-r-4",
+      "review": "draft",
+      "level": 3,
+      "title": "Managing teen stress",
+      "situation_vi": "Chia sẻ áp lực và tìm giải pháp",
+      "bot_name": "Alex",
+      "ai_role": "supportive friend",
+      "goal": "Explain stress and suggest solutions.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What makes you feel stressed?",
+          "expect_any": [
+            "schoolwork",
+            "exams",
+            "parents",
+            "peer pressure"
+          ],
+          "hint": "I feel stressed because of schoolwork.",
+          "bot_vi": "Điều gì khiến bạn thấy căng thẳng?",
+          "hint_vi": "Mình thấy căng thẳng vì bài vở ở trường."
+        },
+        {
+          "bot": "How do you feel before exams?",
+          "expect_any": [
+            "worried",
+            "nervous",
+            "stressed",
+            "anxious"
+          ],
+          "hint": "I feel worried before exams.",
+          "bot_vi": "Trước kỳ thi bạn cảm thấy thế nào?",
+          "hint_vi": "Mình thấy lo lắng trước kỳ thi."
+        },
+        {
+          "bot": "Who can you talk to about your problems?",
+          "expect_any": [
+            "parents",
+            "teacher",
+            "friend",
+            "counsellor"
+          ],
+          "hint": "I can talk to my parents about my problems.",
+          "bot_vi": "Bạn có thể nói chuyện với ai về những khó khăn của mình?",
+          "hint_vi": "Mình có thể nói với bố mẹ về những khó khăn của mình."
+        },
+        {
+          "bot": "What can you do to reduce stress?",
+          "expect_any": [
+            "exercise",
+            "sleep",
+            "relax",
+            "take a break",
+            "talk"
+          ],
+          "hint": "I can exercise and get enough sleep.",
+          "bot_vi": "Bạn có thể làm gì để giảm căng thẳng?",
+          "hint_vi": "Mình có thể tập thể dục và ngủ đủ giấc."
+        }
+      ],
+      "closing": "Thank you for sharing. Remember that you can ask for help.",
+      "closing_vi": "Cảm ơn bạn đã chia sẻ. Nhớ là bạn luôn có thể nhờ người khác giúp nhé."
+    }
+  ]
+}
