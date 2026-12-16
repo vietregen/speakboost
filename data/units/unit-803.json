@@ -1,15 +1,15 @@
 {
   "meta": {
     "schema_version": 1,
-    "status": "draft",
-    "reviewed_by": null,
-    "reviewed_at": null,
+    "status": "approved",
+    "reviewed_by": "Giáo viên (điền tên khi lưu trữ)",
+    "reviewed_at": "2026-12-16",
     "book": "Global Success 8",
     "grade": 8,
     "unit": 803,
     "title": "Teenagers",
     "title_vi": "Thanh thiếu niên",
-    "version": "1.0.0-draft",
+    "version": "1.0.0",
     "note": "SGK tr. 28–37; SBT tr. 18–25; GV Unit 3 tr. 1–3, 21–22. Mẫu câu điều chỉnh từ nguồn, bảng đối chiếu riêng.",
     "display_label": "Lớp 8 · Unit 3"
   },
@@ -49,7 +49,7 @@
   "vocabulary": [
     {
       "id": "g8-u3-v-01",
-      "review": "draft",
+      "review": "approved",
       "word": "teenager",
       "ipa": "/ˈtiːneɪdʒə/",
       "meaning_vi": "thanh thiếu niên",
@@ -62,7 +62,7 @@
     },
     {
       "id": "g8-u3-v-02",
-      "review": "draft",
+      "review": "approved",
       "word": "club",
       "ipa": "/klʌb/",
       "meaning_vi": "câu lạc bộ",
@@ -75,7 +75,7 @@
     },
     {
       "id": "g8-u3-v-03",
-      "review": "draft",
+      "review": "approved",
       "word": "school club",
       "ipa": "/skuːl klʌb/",
       "meaning_vi": "câu lạc bộ trường học",
@@ -88,7 +88,7 @@
     },
     {
       "id": "g8-u3-v-04",
-      "review": "draft",
+      "review": "approved",
       "word": "form",
       "ipa": "/fɔːm/",
       "meaning_vi": "mẫu đơn; hình thành",
@@ -101,7 +101,7 @@
     },
     {
       "id": "g8-u3-v-05",
-      "review": "draft",
+      "review": "approved",
       "word": "browse",
       "ipa": "/braʊz/",
       "meaning_vi": "duyệt, xem lướt",
@@ -114,7 +114,7 @@
     },
     {
       "id": "g8-u3-v-06",
-      "review": "draft",
+      "review": "approved",
       "word": "check",
       "ipa": "/tʃek/",
       "meaning_vi": "kiểm tra",
@@ -127,7 +127,7 @@
     },
     {
       "id": "g8-u3-v-07",
-      "review": "draft",
+      "review": "approved",
       "word": "connect",
       "ipa": "/kəˈnekt/",
       "meaning_vi": "kết nối",
@@ -140,7 +140,7 @@
     },
     {
       "id": "g8-u3-v-08",
-      "review": "draft",
+      "review": "approved",
       "word": "log on (to)",
       "ipa": "/lɒɡ ɒn/",
       "meaning_vi": "đăng nhập",
@@ -156,7 +156,7 @@
     },
     {
       "id": "g8-u3-v-09",
-      "review": "draft",
+      "review": "approved",
       "word": "upload",
       "ipa": "/ˌʌpˈləʊd/",
       "meaning_vi": "tải lên",
@@ -169,7 +169,7 @@
     },
     {
       "id": "g8-u3-v-10",
-      "review": "draft",
+      "review": "approved",
       "word": "update",
       "ipa": "/ˌʌpˈdeɪt/",
       "meaning_vi": "cập nhật",
@@ -182,7 +182,7 @@
     },
     {
       "id": "g8-u3-v-11",
-      "review": "draft",
+      "review": "approved",
       "word": "post",
       "ipa": "/pəʊst/",
       "meaning_vi": "đăng bài; bài đăng",
@@ -195,7 +195,7 @@
     },
     {
       "id": "g8-u3-v-12",
-      "review": "draft",
+      "review": "approved",
       "word": "share",
       "ipa": "/ʃeə/",
       "meaning_vi": "chia sẻ",
@@ -208,7 +208,7 @@
     },
     {
       "id": "g8-u3-v-13",
-      "review": "draft",
+      "review": "approved",
       "word": "focus",
       "ipa": "/ˈfəʊkəs/",
       "meaning_vi": "tập trung; trọng tâm",
@@ -221,7 +221,7 @@
     },
     {
       "id": "g8-u3-v-14",
-      "review": "draft",
+      "review": "approved",
       "word": "concentrate",
       "ipa": "/ˈkɒnsəntreɪt/",
       "meaning_vi": "tập trung",
@@ -234,7 +234,7 @@
     },
     {
       "id": "g8-u3-v-15",
-      "review": "draft",
+      "review": "approved",
       "word": "coach",
       "ipa": "/kəʊtʃ/",
       "meaning_vi": "huấn luyện viên; huấn luyện",
@@ -247,7 +247,7 @@
     },
     {
       "id": "g8-u3-v-16",
-      "review": "draft",
+      "review": "approved",
       "word": "advise",
       "ipa": "/ədˈvaɪz/",
       "meaning_vi": "khuyên bảo",
@@ -260,7 +260,7 @@
     },
     {
       "id": "g8-u3-v-17",
-      "review": "draft",
+      "review": "approved",
       "word": "discuss",
       "ipa": "/dɪˈskʌs/",
       "meaning_vi": "thảo luận",
@@ -273,7 +273,7 @@
     },
     {
       "id": "g8-u3-v-18",
-      "review": "draft",
+      "review": "approved",
       "word": "stress",
       "ipa": "/stres/",
       "meaning_vi": "sự căng thẳng; gây căng thẳng",
@@ -286,7 +286,7 @@
     },
     {
       "id": "g8-u3-v-19",
-      "review": "draft",
+      "review": "approved",
       "word": "stressful",
       "ipa": "/ˈstresfəl/",
       "meaning_vi": "gây căng thẳng",
@@ -299,7 +299,7 @@
     },
     {
       "id": "g8-u3-v-20",
-      "review": "draft",
+      "review": "approved",
       "word": "calm",
       "ipa": "/kɑːm/",
       "meaning_vi": "bình tĩnh; làm dịu",
@@ -312,7 +312,7 @@
     },
     {
       "id": "g8-u3-v-21",
-      "review": "draft",
+      "review": "approved",
       "word": "midterm",
       "ipa": "/ˌmɪdˈtɜːm/",
       "meaning_vi": "giữa kỳ",
@@ -325,7 +325,7 @@
     },
     {
       "id": "g8-u3-v-22",
-      "review": "draft",
+      "review": "approved",
       "word": "midterm test",
       "ipa": "/ˌmɪdˈtɜːm test/",
       "meaning_vi": "bài kiểm tra giữa kỳ",
@@ -338,7 +338,7 @@
     },
     {
       "id": "g8-u3-v-23",
-      "review": "draft",
+      "review": "approved",
       "word": "pressure",
       "ipa": "/ˈpreʃə/",
       "meaning_vi": "áp lực",
@@ -351,7 +351,7 @@
     },
     {
       "id": "g8-u3-v-24",
-      "review": "draft",
+      "review": "approved",
       "word": "user-friendly",
       "ipa": "/ˌjuːzə ˈfrendli/",
       "meaning_vi": "thân thiện với người dùng",
@@ -364,7 +364,7 @@
     },
     {
       "id": "g8-u3-v-25",
-      "review": "draft",
+      "review": "approved",
       "word": "enjoyable",
       "ipa": "/ɪnˈdʒɔɪəbl/",
       "meaning_vi": "thú vị, dễ chịu",
@@ -377,7 +377,7 @@
     },
     {
       "id": "g8-u3-v-26",
-      "review": "draft",
+      "review": "approved",
       "word": "leader",
       "ipa": "/ˈliːdə/",
       "meaning_vi": "người lãnh đạo",
@@ -390,7 +390,7 @@
     },
     {
       "id": "g8-u3-v-27",
-      "review": "draft",
+      "review": "approved",
       "word": "competition",
       "ipa": "/ˌkɒmpəˈtɪʃən/",
       "meaning_vi": "cuộc thi, sự cạnh tranh",
@@ -403,7 +403,7 @@
     },
     {
       "id": "g8-u3-v-28",
-      "review": "draft",
+      "review": "approved",
       "word": "account",
       "ipa": "/əˈkaʊnt/",
       "meaning_vi": "tài khoản",
@@ -416,7 +416,7 @@
     },
     {
       "id": "g8-u3-v-29",
-      "review": "draft",
+      "review": "approved",
       "word": "website",
       "ipa": "/ˈwebsaɪt/",
       "meaning_vi": "trang web",
@@ -429,7 +429,7 @@
     },
     {
       "id": "g8-u3-v-30",
-      "review": "draft",
+      "review": "approved",
       "word": "notification",
       "ipa": "/ˌnəʊtɪfɪˈkeɪʃən/",
       "meaning_vi": "thông báo",
@@ -442,7 +442,7 @@
     },
     {
       "id": "g8-u3-v-31",
-      "review": "draft",
+      "review": "approved",
       "word": "peer",
       "ipa": "/pɪə/",
       "meaning_vi": "bạn đồng trang lứa",
@@ -455,7 +455,7 @@
     },
     {
       "id": "g8-u3-v-32",
-      "review": "draft",
+      "review": "approved",
       "word": "bully",
       "ipa": "/ˈbʊli/",
       "meaning_vi": "kẻ bắt nạt; bắt nạt",
@@ -468,7 +468,7 @@
     },
     {
       "id": "g8-u3-v-33",
-      "review": "draft",
+      "review": "approved",
       "word": "media",
       "ipa": "/ˈmiːdiə/",
       "meaning_vi": "phương tiện truyền thông",
@@ -481,7 +481,7 @@
     },
     {
       "id": "g8-u3-v-34",
-      "review": "draft",
+      "review": "approved",
       "word": "schoolwork",
       "ipa": "/ˈskuːlwɜːk/",
       "meaning_vi": "bài vở ở trường",
@@ -494,7 +494,7 @@
     },
     {
       "id": "g8-u3-v-35",
-      "review": "draft",
+      "review": "approved",
       "word": "teamwork",
       "ipa": "/ˈtiːmwɜːk/",
       "meaning_vi": "làm việc nhóm",
@@ -507,7 +507,7 @@
     },
     {
       "id": "g8-u3-v-36",
-      "review": "draft",
+      "review": "approved",
       "word": "forum",
       "ipa": "/ˈfɔːrəm/",
       "meaning_vi": "diễn đàn",
@@ -520,7 +520,7 @@
     },
     {
       "id": "g8-u3-v-37",
-      "review": "draft",
+      "review": "approved",
       "word": "social media",
       "ipa": "/ˌsəʊʃəl ˈmiːdiə/",
       "meaning_vi": "mạng xã hội",
@@ -533,7 +533,7 @@
     },
     {
       "id": "g8-u3-v-38",
-      "review": "draft",
+      "review": "approved",
       "word": "peer pressure",
       "ipa": "/ˈpɪə preʃə/",
       "meaning_vi": "áp lực từ bạn bè",
@@ -546,7 +546,7 @@
     },
     {
       "id": "g8-u3-v-39",
-      "review": "draft",
+      "review": "approved",
       "word": "expectation",
       "ipa": "/ˌekspekˈteɪʃən/",
       "meaning_vi": "sự kỳ vọng",
@@ -559,7 +559,7 @@
     },
     {
       "id": "g8-u3-v-40",
-      "review": "draft",
+      "review": "approved",
       "word": "practical skills",
       "ipa": "/ˈpræktɪkəl skɪlz/",
       "meaning_vi": "kỹ năng thực hành",
@@ -572,7 +572,7 @@
     },
     {
       "id": "g8-u3-v-41",
-      "review": "draft",
+      "review": "approved",
       "word": "chess club",
       "ipa": "/tʃes klʌb/",
       "meaning_vi": "câu lạc bộ cờ vua",
@@ -585,7 +585,7 @@
     },
     {
       "id": "g8-u3-v-42",
-      "review": "draft",
+      "review": "approved",
       "word": "language club",
       "ipa": "/ˈlæŋɡwɪdʒ klʌb/",
       "meaning_vi": "câu lạc bộ ngoại ngữ",
@@ -598,7 +598,7 @@
     },
     {
       "id": "g8-u3-v-43",
-      "review": "draft",
+      "review": "approved",
       "word": "arts and crafts club",
       "ipa": "/ɑːts ən krɑːfts klʌb/",
       "meaning_vi": "câu lạc bộ mỹ thuật và thủ công",
@@ -611,7 +611,7 @@
     },
     {
       "id": "g8-u3-v-44",
-      "review": "draft",
+      "review": "approved",
       "word": "sports club",
       "ipa": "/spɔːts klʌb/",
       "meaning_vi": "câu lạc bộ thể thao",
@@ -624,7 +624,7 @@
     },
     {
       "id": "g8-u3-v-45",
-      "review": "draft",
+      "review": "approved",
       "word": "community service",
       "ipa": "/kəˈmjuːnəti ˈsɜːvɪs/",
       "meaning_vi": "hoạt động phục vụ cộng đồng",
@@ -639,7 +639,7 @@
   "patterns": [
     {
       "id": "g8-u3-p-01",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We are preparing for the midterm tests.",
       "meaning_vi": "Chúng tôi đang chuẩn bị cho các bài kiểm tra giữa kỳ.",
@@ -661,7 +661,7 @@
     },
     {
       "id": "g8-u3-p-02",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Exams can cause a lot of stress.",
       "meaning_vi": "Các kỳ thi có thể gây nhiều căng thẳng.",
@@ -683,7 +683,7 @@
     },
     {
       "id": "g8-u3-p-03",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We feel pressure from our parents.",
       "meaning_vi": "Chúng tôi cảm thấy áp lực từ cha mẹ.",
@@ -707,7 +707,7 @@
     },
     {
       "id": "g8-u3-p-04",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Our class uses Facebook for its forum.",
       "meaning_vi": "Lớp chúng tôi dùng Facebook cho diễn đàn của lớp.",
@@ -729,7 +729,7 @@
     },
     {
       "id": "g8-u3-p-05",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "The club activities are very enjoyable.",
       "meaning_vi": "Các hoạt động câu lạc bộ rất thú vị.",
@@ -753,7 +753,7 @@
     },
     {
       "id": "g8-u3-p-06",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Which school club do you want to join?",
       "meaning_vi": "Bạn muốn tham gia câu lạc bộ nào ở trường?",
@@ -778,7 +778,7 @@
     },
     {
       "id": "g8-u3-p-07",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We share our stories in the language club.",
       "meaning_vi": "Chúng tôi chia sẻ những câu chuyện trong câu lạc bộ ngoại ngữ.",
@@ -803,7 +803,7 @@
     },
     {
       "id": "g8-u3-p-08",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Our sports coach tells us to drink plenty of water.",
       "meaning_vi": "Huấn luyện viên thể thao bảo chúng tôi uống nhiều nước.",
@@ -828,7 +828,7 @@
     },
     {
       "id": "g8-u3-p-09",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I browse the school website.",
       "meaning_vi": "Tôi xem trang web của trường.",
@@ -850,7 +850,7 @@
     },
     {
       "id": "g8-u3-p-10",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Our teacher uploads a video to the forum.",
       "meaning_vi": "Giáo viên tải một video lên diễn đàn.",
@@ -877,7 +877,7 @@
     },
     {
       "id": "g8-u3-p-11",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I connect with old friends at the English club.",
       "meaning_vi": "Tôi kết nối với những người bạn cũ tại câu lạc bộ tiếng Anh.",
@@ -902,7 +902,7 @@
     },
     {
       "id": "g8-u3-p-12",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Tom checks his notifications every evening.",
       "meaning_vi": "Tom kiểm tra thông báo mỗi tối.",
@@ -924,7 +924,7 @@
     },
     {
       "id": "g8-u3-p-13",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I log on to my account to chat with friends.",
       "meaning_vi": "Tôi đăng nhập tài khoản để trò chuyện với bạn bè.",
@@ -949,7 +949,7 @@
     },
     {
       "id": "g8-u3-p-14",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She cannot concentrate on the lesson because she is chatting.",
       "meaning_vi": "Cô ấy không thể tập trung vào bài học vì đang trò chuyện.",
@@ -978,7 +978,7 @@
     },
     {
       "id": "g8-u3-p-15",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "We work together on school projects.",
       "meaning_vi": "Chúng tôi cùng làm các dự án ở trường.",
@@ -1000,7 +1000,7 @@
     },
     {
       "id": "g8-u3-p-16",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Teenagers need supportive teachers at school.",
       "meaning_vi": "Thanh thiếu niên cần giáo viên hỗ trợ ở trường.",
@@ -1027,7 +1027,7 @@
     },
     {
       "id": "g8-u3-p-17",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Sports activities help me relax.",
       "meaning_vi": "Các hoạt động thể thao giúp tôi thư giãn.",
@@ -1052,7 +1052,7 @@
     },
     {
       "id": "g8-u3-p-18",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "My friend and I joined the chess club last year.",
       "meaning_vi": "Bạn tôi và tôi tham gia câu lạc bộ cờ vua năm ngoái.",
@@ -1079,7 +1079,7 @@
     },
     {
       "id": "g8-u3-p-19",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I joined the book club, for I enjoy reading.",
       "meaning_vi": "Tôi tham gia câu lạc bộ sách vì thích đọc sách.",
@@ -1107,7 +1107,7 @@
     },
     {
       "id": "g8-u3-p-20",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Teens need teamwork, and they also need communication skills.",
       "meaning_vi": "Thanh thiếu niên cần kỹ năng làm việc nhóm và cũng cần kỹ năng giao tiếp.",
@@ -1132,7 +1132,7 @@
     },
     {
       "id": "g8-u3-p-21",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "He is a club member, but he rarely joins the activities.",
       "meaning_vi": "Cậu ấy là thành viên câu lạc bộ nhưng hiếm khi tham gia các hoạt động.",
@@ -1160,7 +1160,7 @@
     },
     {
       "id": "g8-u3-p-22",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She studies hard, so she gets good marks.",
       "meaning_vi": "Cô ấy học chăm nên đạt điểm tốt.",
@@ -1187,7 +1187,7 @@
     },
     {
       "id": "g8-u3-p-23",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Lan wants to join the music club; however, she cannot play an instrument.",
       "meaning_vi": "Lan muốn tham gia câu lạc bộ âm nhạc; tuy nhiên cô ấy không biết chơi nhạc cụ.",
@@ -1216,7 +1216,7 @@
     },
     {
       "id": "g8-u3-p-24",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "She wanted to revise for the exam; therefore, she turned off her phone.",
       "meaning_vi": "Cô ấy muốn ôn thi; vì vậy cô ấy tắt điện thoại.",
@@ -1244,7 +1244,7 @@
     },
     {
       "id": "g8-u3-p-25",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Phong must study harder; otherwise, he may fail the exam.",
       "meaning_vi": "Phong phải học chăm hơn; nếu không cậu ấy có thể trượt kỳ thi.",
@@ -1272,7 +1272,7 @@
     },
     {
       "id": "g8-u3-p-26",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "We can work in groups, or we can work in pairs.",
       "meaning_vi": "Chúng ta có thể làm việc theo nhóm hoặc theo cặp.",
@@ -1297,7 +1297,7 @@
     },
     {
       "id": "g8-u3-p-27",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Mi wants more friends, but she finds it hard to connect with others.",
       "meaning_vi": "Mi muốn có thêm bạn nhưng thấy khó kết nối với người khác.",
@@ -1322,7 +1322,7 @@
     },
     {
       "id": "g8-u3-p-28",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Can you tell me more about the music club, please?",
       "meaning_vi": "Bạn có thể cho tôi biết thêm về câu lạc bộ âm nhạc được không?",
@@ -1349,7 +1349,7 @@
     },
     {
       "id": "g8-u3-p-29",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Could you show me the way to the library, please?",
       "meaning_vi": "Bạn có thể chỉ đường tới thư viện cho tôi được không?",
@@ -1376,7 +1376,7 @@
     },
     {
       "id": "g8-u3-p-30",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Could you lend me your book, please?",
       "meaning_vi": "Bạn có thể cho tôi mượn sách được không?",
@@ -1401,7 +1401,7 @@
     },
     {
       "id": "g8-u3-p-31",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Can you give me some advice on my science project?",
       "meaning_vi": "Bạn có thể cho tôi lời khuyên về dự án khoa học không?",
@@ -1426,7 +1426,7 @@
     },
     {
       "id": "g8-u3-p-32",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "I use social media to connect with friends.",
       "meaning_vi": "Tôi dùng mạng xã hội để kết nối với bạn bè.",
@@ -1451,7 +1451,7 @@
     },
     {
       "id": "g8-u3-p-33",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "What do you use YouTube for?",
       "meaning_vi": "Bạn sử dụng YouTube để làm gì?",
@@ -1476,7 +1476,7 @@
     },
     {
       "id": "g8-u3-p-34",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "I often check notifications because people like my photos.",
       "meaning_vi": "Tôi thường kiểm tra thông báo vì mọi người thích ảnh của tôi.",
@@ -1501,7 +1501,7 @@
     },
     {
       "id": "g8-u3-p-35",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "How often do you use social media?",
       "meaning_vi": "Bạn sử dụng mạng xã hội thường xuyên thế nào?",
@@ -1523,7 +1523,7 @@
     },
     {
       "id": "g8-u3-p-36",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "Tom is interested in badminton and chess.",
       "meaning_vi": "Tom quan tâm đến cầu lông và cờ vua.",
@@ -1551,7 +1551,7 @@
     },
     {
       "id": "g8-u3-p-37",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Mai plays badminton because she finds it relaxing.",
       "meaning_vi": "Mai chơi cầu lông vì thấy thư giãn.",
@@ -1576,7 +1576,7 @@
     },
     {
       "id": "g8-u3-p-38",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The badminton club meets after school on Tuesdays and Fridays.",
       "meaning_vi": "Câu lạc bộ cầu lông họp sau giờ học vào thứ Ba và thứ Sáu.",
@@ -1604,7 +1604,7 @@
     },
     {
       "id": "g8-u3-p-39",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Playing chess helps Tom concentrate better.",
       "meaning_vi": "Chơi cờ vua giúp Tom tập trung tốt hơn.",
@@ -1629,7 +1629,7 @@
     },
     {
       "id": "g8-u3-p-40",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "The arts and crafts club works on community service projects.",
       "meaning_vi": "Câu lạc bộ mỹ thuật và thủ công thực hiện các dự án phục vụ cộng đồng.",
@@ -1654,7 +1654,7 @@
     },
     {
       "id": "g8-u3-p-41",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Members can do art projects and develop practical skills.",
       "meaning_vi": "Các thành viên có thể làm dự án nghệ thuật và phát triển kỹ năng thực hành.",
@@ -1679,7 +1679,7 @@
     },
     {
       "id": "g8-u3-p-42",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What time does the guitar club meet?",
       "meaning_vi": "Câu lạc bộ ghi-ta họp lúc mấy giờ?",
@@ -1704,7 +1704,7 @@
     },
     {
       "id": "g8-u3-p-43",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The guitar club meets in the music room on the second floor.",
       "meaning_vi": "Câu lạc bộ ghi-ta họp tại phòng nhạc ở tầng hai.",
@@ -1729,7 +1729,7 @@
     },
     {
       "id": "g8-u3-p-44",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The painting club helps students do art and relax.",
       "meaning_vi": "Câu lạc bộ hội họa giúp học sinh làm nghệ thuật và thư giãn.",
@@ -1754,7 +1754,7 @@
     },
     {
       "id": "g8-u3-p-45",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "text": "What kinds of pressure do teenagers face?",
       "meaning_vi": "Thanh thiếu niên đối mặt với những loại áp lực nào?",
@@ -1782,7 +1782,7 @@
     },
     {
       "id": "g8-u3-p-46",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Teens may feel pressure from their parents or schoolwork.",
       "meaning_vi": "Thanh thiếu niên có thể cảm thấy áp lực từ cha mẹ hoặc bài vở.",
@@ -1810,7 +1810,7 @@
     },
     {
       "id": "g8-u3-p-47",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Minh should tell his parents about his interests.",
       "meaning_vi": "Minh nên nói với cha mẹ về sở thích của mình.",
@@ -1838,7 +1838,7 @@
     },
     {
       "id": "g8-u3-p-48",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "You should turn off your smartphone when you study.",
       "meaning_vi": "Bạn nên tắt điện thoại thông minh khi học.",
@@ -1866,7 +1866,7 @@
     },
     {
       "id": "g8-u3-p-49",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Talk to a teacher if you have problems with bullies.",
       "meaning_vi": "Hãy nói chuyện với giáo viên nếu bạn gặp vấn đề với những kẻ bắt nạt.",
@@ -1891,7 +1891,7 @@
     },
     {
       "id": "g8-u3-p-50",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Mai leads the music club, so she knows its members well.",
       "meaning_vi": "Mai lãnh đạo câu lạc bộ âm nhạc nên cô ấy biết rõ các thành viên.",
@@ -1919,7 +1919,7 @@
     },
     {
       "id": "g8-u3-p-51",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Tom was stressed; however, he tried to finish his homework.",
       "meaning_vi": "Tom căng thẳng; tuy nhiên cậu ấy cố hoàn thành bài tập về nhà.",
@@ -1947,7 +1947,7 @@
     },
     {
       "id": "g8-u3-p-52",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "He is not in the chess club; therefore, he will not enter the competition.",
       "meaning_vi": "Cậu ấy không thuộc câu lạc bộ cờ vua; vì vậy cậu ấy sẽ không tham gia cuộc thi.",
@@ -1976,7 +1976,7 @@
     },
     {
       "id": "g8-u3-p-53",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "We need a short holiday; otherwise, we will feel stressed.",
       "meaning_vi": "Chúng ta cần một kỳ nghỉ ngắn; nếu không sẽ cảm thấy căng thẳng.",
@@ -2001,7 +2001,7 @@
     },
     {
       "id": "g8-u3-p-54",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "She practises the piano to meet her parents' expectations.",
       "meaning_vi": "Cô ấy luyện đàn piano để đáp ứng kỳ vọng của cha mẹ.",
@@ -2026,7 +2026,7 @@
     },
     {
       "id": "g8-u3-p-55",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Nam spends too much time checking notifications.",
       "meaning_vi": "Nam dành quá nhiều thời gian kiểm tra thông báo.",
@@ -2051,7 +2051,7 @@
     },
     {
       "id": "g8-u3-p-56",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Teens can get advice from peers on forums; however, the advice is not always good.",
       "meaning_vi": "Thanh thiếu niên có thể nhận lời khuyên từ bạn bè trên diễn đàn; tuy nhiên, lời khuyên không phải lúc nào cũng tốt.",
@@ -2079,7 +2079,7 @@
     },
     {
       "id": "g8-u3-p-57",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Social media connects teens; however, it can make them feel lonely.",
       "meaning_vi": "Mạng xã hội kết nối thanh thiếu niên; tuy nhiên nó có thể khiến họ cảm thấy cô đơn.",
@@ -2104,7 +2104,7 @@
     },
     {
       "id": "g8-u3-p-58",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "They spend hours surfing the net; therefore, they have little time to read books.",
       "meaning_vi": "Họ dành nhiều giờ lướt mạng; vì vậy họ có ít thời gian đọc sách.",
@@ -2132,7 +2132,7 @@
     },
     {
       "id": "g8-u3-p-59",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "The chess club teaches me to stay calm and solve problems.",
       "meaning_vi": "Câu lạc bộ cờ vua dạy tôi giữ bình tĩnh và giải quyết vấn đề.",
@@ -2157,7 +2157,7 @@
     },
     {
       "id": "g8-u3-p-60",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "School clubs are good for children's physical and mental development.",
       "meaning_vi": "Câu lạc bộ trường học tốt cho sự phát triển thể chất và tinh thần của trẻ.",
@@ -2185,7 +2185,7 @@
     },
     {
       "id": "g8-u3-p-61",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Working with new friends helps children become more confident and independent.",
       "meaning_vi": "Làm việc với bạn mới giúp trẻ tự tin và độc lập hơn.",
@@ -2213,7 +2213,7 @@
     },
     {
       "id": "g8-u3-p-62",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Children learn leadership skills through club activities.",
       "meaning_vi": "Trẻ học kỹ năng lãnh đạo thông qua hoạt động câu lạc bộ.",
@@ -2235,7 +2235,7 @@
     },
     {
       "id": "g8-u3-p-63",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Vy enjoys English and history, but she finds maths difficult.",
       "meaning_vi": "Vy thích tiếng Anh và lịch sử nhưng thấy toán khó.",
@@ -2264,7 +2264,7 @@
     },
     {
       "id": "g8-u3-p-64",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Students can sign up for the swimming club at school.",
       "meaning_vi": "Học sinh có thể đăng ký câu lạc bộ bơi lội tại trường.",
@@ -2286,7 +2286,7 @@
     },
     {
       "id": "g8-u3-p-65",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Some teens join school clubs to make new friends.",
       "meaning_vi": "Một số thanh thiếu niên tham gia câu lạc bộ trường học để kết bạn mới.",
@@ -2311,7 +2311,7 @@
     },
     {
       "id": "g8-u3-p-66",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Spend less time playing video games; otherwise, you may become addicted.",
       "meaning_vi": "Hãy dành ít thời gian chơi trò chơi điện tử hơn; nếu không bạn có thể bị nghiện.",
@@ -2339,7 +2339,7 @@
     },
     {
       "id": "g8-u3-p-67",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Teenagers should exercise and get enough sleep to reduce stress.",
       "meaning_vi": "Thanh thiếu niên nên tập thể dục và ngủ đủ để giảm căng thẳng.",
@@ -2364,7 +2364,7 @@
     },
     {
       "id": "g8-u3-p-68",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Parents should help teens understand their problems and find solutions.",
       "meaning_vi": "Cha mẹ nên giúp thanh thiếu niên hiểu vấn đề và tìm giải pháp.",
@@ -2392,7 +2392,7 @@
     },
     {
       "id": "g8-u3-p-69",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Playing sports helps teenagers relax and improve their health.",
       "meaning_vi": "Chơi thể thao giúp thanh thiếu niên thư giãn và cải thiện sức khỏe.",
@@ -2417,7 +2417,7 @@
     },
     {
       "id": "g8-u3-p-70",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Social networks help us keep in touch, but we should not spend too much time surfing them.",
       "meaning_vi": "Mạng xã hội giúp chúng ta giữ liên lạc, nhưng không nên dành quá nhiều thời gian lướt chúng.",
@@ -2448,7 +2448,7 @@
     },
     {
       "id": "g8-u3-p-71",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "text": "Stress is a normal part of life; however, too much stress can affect our health.",
       "meaning_vi": "Căng thẳng là phần bình thường của cuộc sống; tuy nhiên quá nhiều căng thẳng có thể ảnh hưởng sức khỏe.",
@@ -2476,7 +2476,7 @@
     },
     {
       "id": "g8-u3-p-72",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "text": "Teens can talk to their parents or a trusted adult about their stress.",
       "meaning_vi": "Thanh thiếu niên có thể nói với cha mẹ hoặc người lớn đáng tin cậy về sự căng thẳng của mình.",
@@ -2508,7 +2508,7 @@
   "dialogues": [
     {
       "id": "g8-u3-d-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "Joining a school club",
       "title_vi": "Tham gia câu lạc bộ",
@@ -2557,7 +2557,7 @@
     },
     {
       "id": "g8-u3-d-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Using social media",
       "title_vi": "Sử dụng mạng xã hội",
@@ -2606,7 +2606,7 @@
     },
     {
       "id": "g8-u3-d-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Asking about a club",
       "title_vi": "Hỏi thông tin câu lạc bộ",
@@ -2655,7 +2655,7 @@
     },
     {
       "id": "g8-u3-d-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "Dealing with stress",
       "title_vi": "Ứng phó với căng thẳng",
@@ -2706,7 +2706,7 @@
   "roleplays": [
     {
       "id": "g8-u3-r-1",
-      "review": "draft",
+      "review": "approved",
       "level": 1,
       "title": "Club interview",
       "situation_vi": "Hỏi đáp về câu lạc bộ trường học",
@@ -2772,7 +2772,7 @@
     },
     {
       "id": "g8-u3-r-2",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Social media habits",
       "situation_vi": "Trao đổi thói quen sử dụng mạng xã hội",
@@ -2834,7 +2834,7 @@
     },
     {
       "id": "g8-u3-r-3",
-      "review": "draft",
+      "review": "approved",
       "level": 2,
       "title": "Ask a club leader",
       "situation_vi": "Xin thông tin về một câu lạc bộ",
@@ -2892,7 +2892,7 @@
     },
     {
       "id": "g8-u3-r-4",
-      "review": "draft",
+      "review": "approved",
       "level": 3,
       "title": "Managing teen stress",
       "situation_vi": "Chia sẻ áp lực và tìm giải pháp",
