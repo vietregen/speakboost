@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 16/12/2026 (thêm và duyệt Lớp 6 · Unit 3 · My Friends; máy đã có Node + Git, Claude tự đẩy lên GitHub).
+Cập nhật lần cuối: 22/12/2026 (đối chiếu sổ tay với bảng kê tính năng và dữ liệu trên `main`, đúng đến lần cập nhật 16/12/2026 19:10, commit 6d57c0c; 7 bài đã duyệt, 688 mục, 1379 câu âm thanh).
 
 ---
 
@@ -89,7 +89,7 @@ Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và 
 |---|---|---|---|---|
 | 1 | Lớp 6 · Unit 1 · My New School | unit-01.json | 60 mục (38 từ, 14 mẫu câu, 4 hội thoại, 4 đóng vai), 5 ảnh | 148 câu |
 | 3 | Lớp 6 · Unit 3 · My Friends | unit-03.json | 131 mục (45/78/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 198 câu |
-| 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 12 ảnh | 223 câu |
+| 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 13 ảnh | 223 câu |
 | 5 | Lớp 6 · Unit 5 · Natural Wonders of Viet Nam | unit-05.json | 86 mục (18/60/4/4), 10 ảnh; đã duyệt cả bài (05/12/2026) | 150 câu |
 | 803 | Lớp 8 · Unit 3 · Teenagers | unit-803.json | 125 mục (45/72/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 217 câu (16/12/2026) |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), 14 ảnh (13 hình SVG) | 223 câu |
@@ -185,6 +185,7 @@ Trạng thái duyệt hiện **chỉ lưu trên máy** đang mở; muốn học 
 - Quyền kiểm tra bằng **RLS**. Super Admin là email trong `supabase/02-super-admin.sql`; trường "THCS Nguyễn Văn Cừ".
 - Cài đặt đã bật: Anonymous sign-ins; Site URL = dashboard.html; Redirect URLs `https://vietregen.github.io/speakboost/**` và `http://localhost:8080/**`.
 - **Authentication → Rate Limits → anonymous users** đã nâng lên **300** (29/11/2026), để cả phòng máy dùng chung một địa chỉ mạng vẫn đăng nhập được.
+- Tệp SQL tăng tốc: `07-attempts-speed.sql` (tải tiến độ học sinh) thầy đã chạy ngày 03/12/2026; `08-teacher-speed.sql` (trang giáo viên mở lớp nhanh, 15/12/2026) **còn chờ thầy chạy** trong SQL Editor.
 - Khóa **secret / service_role** và mật khẩu cơ sở dữ liệu: chỉ thầy giữ, không đưa cho ai.
 
 ---
@@ -204,12 +205,14 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 
 **Sửa chữ một câu** → chạy lại `make-audio.ps1` cho Unit đó (tệp cũ tự xóa, tệp mới tự tạo), rồi đưa lên.
 
-**Đưa lên web (chưa có Git)**
+**Đưa lên web**: từ 16/12/2026 Claude trên claude.ai đẩy thẳng lên nhánh `main` qua Claude GitHub App (thầy đã cài app và kết nối lại GitHub). Cách tải tay dưới đây chỉ dùng khi Claude không đẩy được.
+
+**Đưa lên web bằng tay (chưa có Git)**
 - Dùng **Chrome** (khung trình duyệt trong app Claude không mở được hộp chọn tệp): `https://github.com/vietregen/speakboost/upload/main` hoặc thêm đường dẫn thư mục, VD `/upload/main/js`.
 - GitHub nhận **tối đa 100 tệp mỗi lần**; chia đợt. Kéo **nội dung bên trong** thư mục chuẩn bị sẵn, không kéo cả thư mục bọc ngoài.
 - Bấm Commit changes, chờ 1–2 phút. GitHub Pages giữ bộ nhớ đệm ~10 phút: nhấn **Ctrl+F5**.
 - Kiểm tra bằng cách tải tệp trên `vietregen.github.io` (thêm `?t=` để tránh bộ nhớ đệm).
-- Gợi ý: cài **Git for Windows** và đăng nhập GitHub một lần thì Claude có thể tự đẩy mã lên, bớt nhiều bước.
+- Máy thầy đã có Git từ 16/12/2026 (xem mục 3), nên không cần cách này khi Claude đẩy được.
 
 **Chạy trên máy**: bấm đúp `start.bat`, mở http://localhost:8080.
 
@@ -217,11 +220,13 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 
 ## 9. Việc còn dang dở
 
-- **iPhone**: Safari nhận diện từ đơn kém, chưa tự dừng nghe ổn định. Có sẵn `?debug=1` để chụp nhật ký và sửa tiếp. Âm thanh mẫu đã ổn nhờ tệp .wav.
+- **iPhone**: Safari nhận diện từ đơn kém, chưa tự dừng nghe ổn định. Có sẵn `?debug=1` để chụp nhật ký và sửa tiếp. Âm thanh mẫu đã ổn nhờ tệp .wav. Từ 08/12/2026 máy tự mở lại micro một lần khi Safari từ chối rồi hiện hướng dẫn riêng cho iPhone; mới thử bằng iPhone giả lập trên máy tính, chưa thử trên iPhone thật.
 - Lớp 8 · Unit 4: 14 từ trừu tượng chưa có hình (ethnic, minority, culture…); Thử thách Chương 1 hiện nghĩa tiếng Việt thay hình.
 - Khi thêm từ vựng: tránh emoji quá mới (Unicode 13 trở lên, VD 🪴 🪈 🫂 🛝), vì thành ô vuông trên Windows 10 và máy cũ. Đã thay hết bằng hình (01/12/2026).
 - Lớp 6 Unit 2, 6 chưa có nội dung.
 - Lớp 6 Unit 3 (16/12/2026): Excel ghi mã 603, đã đổi thành mã 3 theo quy ước lớp 6. Đã duyệt cả bài theo yêu cầu của thầy (16/12/2026). Nói "curly hair" / "blonde hair" cũng được tính là từ "hair" (chấp nhận được).
+- Lớp 8 · Unit 3 (16/12/2026): câu `g8-u3-p-56` đã sửa thành "Teens can get advice from peers on forums; however, the advice is not always good." (từ bắt buộc peers | forums | however | advice), nhưng **Excel gốc của thầy vẫn là câu cũ** (tính đến 16/12/2026): sửa Excel trước khi nhập lại, kẻo ghi đè câu mới. Đóng vai có nghĩa tiếng Việt trong dữ liệu (`bot_vi`, `hint_vi` cho 16 lượt, `closing_vi` cho 4 câu kết) nhưng app.js, excel.js, teacher.js chưa đọc các trường này; thầy chưa đồng ý sửa mã để hiện nghĩa. 217 câu âm thanh mẫu đã lên web (16/12/2026 18:19), thầy chưa nghe thử.
+- `supabase/08-teacher-speed.sql` (15/12/2026) còn chờ thầy chạy trên Supabase (xem mục 7).
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
 - Giao diện 3 tầng làm lại (29/11/2026) bằng ảnh nền vẽ nguyên cảnh + biểu tượng/khung nền trong suốt thật (tách từ các tấm ảnh ChatGPT bằng trình duyệt, xuất WebP). Bộ Lớp 8 chưa có biểu tượng "Đóng vai" (tạm dùng mặt nạ Lớp 6). Lớp 7, 9 chưa có ảnh.
