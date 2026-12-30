@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 30/12/2026 (thay hình 3 từ Lớp 8 · Unit 5, commit 36e3009; 7 bài đã duyệt, 688 mục, 1379 câu âm thanh).
+Cập nhật lần cuối: 30/12/2026 (thay hình 6 từ Lớp 8 · Unit 5, commit 36e3009 và 1a5319b; 7 bài đã duyệt, 688 mục, 1379 câu âm thanh).
 
 ---
 
@@ -93,7 +93,7 @@ Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và 
 | 5 | Lớp 6 · Unit 5 · Natural Wonders of Viet Nam | unit-05.json | 86 mục (18/60/4/4), 10 ảnh; đã duyệt cả bài (05/12/2026) | 150 câu |
 | 803 | Lớp 8 · Unit 3 · Teenagers | unit-803.json | 125 mục (45/72/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 217 câu (16/12/2026) |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), 14 ảnh (13 hình SVG) | 223 câu |
-| 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 18 ảnh | 220 câu |
+| 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 21 ảnh | 220 câu |
 
 - **Mã nội bộ** dùng để lưu tiến độ, thư mục âm thanh (`assets/audio/u804`), tên tệp. Lớp khác lớp 6 dùng mã `lớp×100 + unit` (VD lớp 8 Unit 4 = 804) để không trùng.
 - `index.json` có thêm `grade` và `label`; tệp bài có `meta.display_label` để hiện "Lớp 8 · Unit 4".
@@ -226,7 +226,7 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 - Lớp 6 Unit 2, 6 chưa có nội dung.
 - Lớp 6 Unit 3 (16/12/2026): Excel ghi mã 603, đã đổi thành mã 3 theo quy ước lớp 6. Đã duyệt cả bài theo yêu cầu của thầy (16/12/2026). Nói "curly hair" / "blonde hair" cũng được tính là từ "hair" (chấp nhận được).
 - Lớp 8 · Unit 3 (16/12/2026): câu `g8-u3-p-56` đã sửa thành "Teens can get advice from peers on forums; however, the advice is not always good." (từ bắt buộc peers | forums | however | advice), nhưng **Excel gốc của thầy vẫn là câu cũ** (tính đến 16/12/2026): sửa Excel trước khi nhập lại, kẻo ghi đè câu mới. Đóng vai có nghĩa tiếng Việt trong dữ liệu (`bot_vi`, `hint_vi` cho 16 lượt, `closing_vi` cho 4 câu kết) nhưng app.js, excel.js, teacher.js chưa đọc các trường này; thầy chưa đồng ý sửa mã để hiện nghĩa. 217 câu âm thanh mẫu đã lên web (16/12/2026 18:19), thầy chưa nghe thử.
-- Lớp 8 · Unit 5 (30/12/2026): `monk`, `custom`, `blossom branch` đổi từ emoji sang hình vẽ `assets/g8-u5-monk.webp` (nhà sư), `g8-u5-custom.webp` (ông đồ cho chữ đầu năm), `g8-u5-blossom-branch.webp` (cành hoa đào). **Excel gốc của thầy vẫn ghi emoji** ở 3 từ này; nếu nạp lại từ Excel thì sửa cột "Ảnh" trước.
+- Lớp 8 · Unit 5 (30/12/2026): `monk`, `custom`, `blossom branch` đổi từ emoji sang hình vẽ `assets/g8-u5-monk.webp` (nhà sư), `g8-u5-custom.webp` (ông đồ cho chữ đầu năm), `g8-u5-blossom-branch.webp` (cành hoa đào); `contestant`, `table manners`, `ancestor` cũng vậy: `g8-u5-contestant.webp` (thí sinh đứng bục thi), `g8-u5-table-manners.webp` (cháu mời ông ăn cơm), `g8-u5-ancestor.webp` (ảnh thờ hai cụ). **Excel gốc của thầy vẫn ghi emoji** ở 6 từ này; nếu nạp lại từ Excel thì sửa cột "Ảnh" trước.
 - `supabase/08-teacher-speed.sql` (15/12/2026) còn chờ thầy chạy trên Supabase (xem mục 7).
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
