@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 31/12/2026 (thêm Lớp 8 · Unit 7; 8 bài đã duyệt, 1004 mục, 1379 câu âm thanh, Unit 7 chưa có âm thanh mẫu).
+Cập nhật lần cuối: 31/12/2026 (thêm Lớp 8 · Unit 7; 8 bài đã duyệt, 1004 mục, 1900 câu âm thanh; sửa lỗi emoji khi đọc Excel, thêm âm thanh Unit 7).
 
 ---
 
@@ -59,7 +59,7 @@ js/
   vanish.js           Hiệu ứng phép thuật khi đọc đúng (6 kiểu), mỗi kiểu có tiếng riêng
   sound.js            Âm thanh tạo bằng Web Audio (không có tệp nhạc): nhạc nền + tiếng hiệu ứng, nút 🔊/🔇
   content.js          Nạp/kiểm tra dữ liệu bài, lọc nội dung đã duyệt
-  excel.js            Excel ↔ JSON (SheetJS từ CDN)
+  excel.js            Excel ↔ JSON (SheetJS từ CDN). `readWorkbook` (31/12/2026) sửa lỗi SheetJS cắt mã emoji (🐬 thành ô trống)
   teacher.js          Trang duyệt nội dung
   dashboard.js        Dashboard giáo viên. Mở lớp nhanh (15/12/2026): tải lượt luyện theo mã dòng (id), chia 6 khoảng tải song song, nhớ lượt đã tải trong lúc trang mở nên chuyển thẻ / mở lại lớp chỉ tải lượt mới; thông tin lớp + học sinh vẫn tải lại mỗi lần. supabase/08-teacher-speed.sql: quy tắc đọc attempts / students tính danh sách lớp được xem MỘT lần (my_class_ids) thay vì gọi can_manage_class từng dòng; quyền xem không đổi. CẦN chạy trong Supabase → SQL Editor
   report.js           Báo cáo Excel (.xlsx, ExcelJS 4.4.0 từ cdnjs): kiểm tra dữ liệu rồi tạo 4 sheet; dùng grading.js nên số khớp Dashboard
@@ -79,7 +79,7 @@ tools/make-audio.ps1         Tạo âm thanh mẫu bằng giọng Windows
 serve.ps1, start.bat         Máy chủ nhỏ chạy trên máy (không cần Node/Python)
 ```
 
-Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và Git** (Git đã đăng nhập GitHub `vietregen`): Claude tự `git clone` → chép tệp → commit → push, không cần kéo thả trên trang GitHub. Đọc Excel bằng Node: tải `xlsx@0.18.5` (cùng bản trang dùng), đặt `globalThis.window = { XLSX }` rồi gọi `workbookToUnit` của `js/excel.js`.
+Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và Git** (Git đã đăng nhập GitHub `vietregen`): Claude tự `git clone` → chép tệp → commit → push, không cần kéo thả trên trang GitHub. Đọc Excel bằng Node: tải `xlsx@0.18.5` (cùng bản trang dùng), đặt `globalThis.window = { XLSX }` rồi gọi `readWorkbook` và `workbookToUnit` của `js/excel.js` (KHÔNG gọi thẳng `XLSX.read`: emoji sẽ hỏng). Tải kho nhanh, không kéo âm thanh: `git clone --depth 1 --filter=blob:none --sparse` rồi `git sparse-checkout set js data tools`; thêm tệp âm thanh bằng `git add --sparse`.
 
 ---
 
@@ -94,7 +94,7 @@ Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và 
 | 803 | Lớp 8 · Unit 3 · Teenagers | unit-803.json | 125 mục (45/72/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 217 câu (16/12/2026) |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), 14 ảnh (13 hình SVG) | 223 câu |
 | 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 21 ảnh | 220 câu |
-| 807 | Lớp 8 · Unit 7 · Environmental Protection | unit-807.json | 316 mục (153/155/4/4), 13 từ có emoji, chưa có ảnh; duyệt gộp cả bài theo yêu cầu của thầy (31/12/2026), trước khi thầy đọc | Chưa có (dùng giọng trình duyệt) |
+| 807 | Lớp 8 · Unit 7 · Environmental Protection | unit-807.json | 316 mục (153/155/4/4), 13 từ có emoji, chưa có ảnh; duyệt gộp cả bài theo yêu cầu của thầy (31/12/2026), trước khi thầy đọc | 521 câu (31/12/2026) |
 
 - **Mã nội bộ** dùng để lưu tiến độ, thư mục âm thanh (`assets/audio/u804`), tên tệp. Lớp khác lớp 6 dùng mã `lớp×100 + unit` (VD lớp 8 Unit 4 = 804) để không trùng.
 - `index.json` có thêm `grade` và `label`; tệp bài có `meta.display_label` để hiện "Lớp 8 · Unit 4".
@@ -228,7 +228,7 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 - Lớp 6 Unit 3 (16/12/2026): Excel ghi mã 603, đã đổi thành mã 3 theo quy ước lớp 6. Đã duyệt cả bài theo yêu cầu của thầy (16/12/2026). Nói "curly hair" / "blonde hair" cũng được tính là từ "hair" (chấp nhận được).
 - Lớp 8 · Unit 3 (16/12/2026): câu `g8-u3-p-56` đã sửa thành "Teens can get advice from peers on forums; however, the advice is not always good." (từ bắt buộc peers | forums | however | advice), nhưng **Excel gốc của thầy vẫn là câu cũ** (tính đến 16/12/2026): sửa Excel trước khi nhập lại, kẻo ghi đè câu mới. Đóng vai có nghĩa tiếng Việt trong dữ liệu (`bot_vi`, `hint_vi` cho 16 lượt, `closing_vi` cho 4 câu kết) nhưng app.js, excel.js, teacher.js chưa đọc các trường này; thầy chưa đồng ý sửa mã để hiện nghĩa. 217 câu âm thanh mẫu đã lên web (16/12/2026 18:19), thầy chưa nghe thử.
 - Lớp 8 · Unit 5 (30/12/2026): `monk`, `custom`, `blossom branch` đổi từ emoji sang hình vẽ `assets/g8-u5-monk.webp` (nhà sư), `g8-u5-custom.webp` (ông đồ cho chữ đầu năm), `g8-u5-blossom-branch.webp` (cành hoa đào); `contestant`, `table manners`, `ancestor` cũng vậy: `g8-u5-contestant.webp` (thí sinh đứng bục thi), `g8-u5-table-manners.webp` (cháu mời ông ăn cơm), `g8-u5-ancestor.webp` (ảnh thờ hai cụ). **Excel gốc của thầy vẫn ghi emoji** ở 6 từ này; nếu nạp lại từ Excel thì sửa cột "Ảnh" trước.
-- Lớp 8 · Unit 7 (31/12/2026): SpeakUp = SGK tr. 72–79 (71 từ, 59 mẫu câu), SpeakBoost thêm từ SBT (40/43), SpeakSmart thêm từ file -HS (42/53). Bài dài gấp đôi các bài khác (SpeakSmart 318 nhiệm vụ). **Đã duyệt gộp theo yêu cầu của thầy khi thầy chưa đọc nội dung**; muốn bỏ bớt thì đổi `review` của mục đó thành `needs_fix`. 140 từ chưa có hình (hiện nghĩa tiếng Việt). Âm thanh mẫu: chạy `tools\make-audio.ps1 -Unit 807` trên máy thầy. SGK còn thiếu Looking Back, Project. Đã thêm `vu quang`, `ha tinh` vào `VN_NAMES`.
+- Lớp 8 · Unit 7 (31/12/2026): SpeakUp = SGK tr. 72–79 (71 từ, 59 mẫu câu), SpeakBoost thêm từ SBT (40/43), SpeakSmart thêm từ file -HS (42/53). Bài dài gấp đôi các bài khác (SpeakSmart 318 nhiệm vụ). **Đã duyệt gộp theo yêu cầu của thầy khi thầy chưa đọc nội dung**; muốn bỏ bớt thì đổi `review` của mục đó thành `needs_fix`. 140 từ chưa có hình (hiện nghĩa tiếng Việt). 521 câu âm thanh mẫu đã tạo (31/12/2026), thầy chưa nghe thử. Đã sửa trong JSON nghĩa của resident, inhabitant, sewage, wastewater, bush fire (tránh nhầm trong Thử thách) và 3 câu dịch (musician, by March 20th, eclipse); **Excel gốc vẫn là chữ cũ**, sửa Excel trước khi nhập lại. SGK còn thiếu Looking Back, Project. Đã thêm `vu quang`, `ha tinh` vào `VN_NAMES`.
 - `supabase/08-teacher-speed.sql` (15/12/2026) còn chờ thầy chạy trên Supabase (xem mục 7).
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.

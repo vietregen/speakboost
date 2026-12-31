@@ -85,10 +85,18 @@ export async function downloadTemplate(unit, filename) {
 }
 
 // ---------- Excel -> JSON ----------
+// SheetJS 0.18.5 đọc emoji ghi dạng &#128044; bằng String.fromCharCode nên cắt mất số đầu (🐬 1F42C → F42C, hiện ô trống).
+// Trong lúc đọc tệp, tạm đổi sang fromCodePoint cho các mã lớn hơn FFFF rồi trả lại như cũ.
+export function readWorkbook(XLSX, data, opts) {
+  const original = String.fromCharCode;
+  String.fromCharCode = (...codes) => (codes.some((c) => c > 0xFFFF && c <= 0x10FFFF) ? String.fromCodePoint(...codes) : original(...codes));
+  try { return XLSX.read(data, opts); } finally { String.fromCharCode = original; }
+}
+
 export async function workbookFromFile(file) {
   const XLSX = await loadSheetJs();
   const buf = await file.arrayBuffer();
-  return XLSX.read(buf, { type: 'array' });
+  return readWorkbook(XLSX, buf, { type: 'array' });
 }
 
 export async function workbookToUnit(wb, fallback) {
