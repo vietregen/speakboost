@@ -1,0 +1,6954 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "status": "approved",
+    "reviewed_by": null,
+    "reviewed_at": "2026-12-31",
+    "book": "Global Success 8",
+    "grade": 8,
+    "unit": 807,
+    "title": "Environmental Protection",
+    "title_vi": "Bảo vệ môi trường",
+    "version": "1.0.0",
+    "note": "Mức 1 SpeakUp: SGK tr. 72–79. Mức 2 SpeakBoost: SBT tr. 55–61. Mức 3 SpeakSmart: file -HS (19 trang). Câu phỏng theo nguồn, xem bảng đối chiếu riêng.",
+    "display_label": "Lớp 8 · Unit 7",
+    "review_note": "Duyệt gộp cả bài theo yêu cầu của thầy ngày 31/12/2026, trước khi thầy đọc nội dung."
+  },
+  "levels": [
+    {
+      "id": 1,
+      "name": "Khởi động",
+      "description": "Từ và câu ngắn, hội thoại đơn giản."
+    },
+    {
+      "id": 2,
+      "name": "Vững vàng",
+      "description": "Cùng dạng bài, câu dài hơn và từ vựng mở rộng."
+    },
+    {
+      "id": 3,
+      "name": "Bứt phá",
+      "description": "Cùng dạng bài, câu phức tạp hơn và tình huống ít quen thuộc hơn."
+    }
+  ],
+  "challenges": {
+    "vocabulary": {
+      "title": "Thử thách từ vựng",
+      "rounds": 10,
+      "tries_per_word": 2,
+      "seconds_by_level": {
+        "1": 20,
+        "2": 15,
+        "3": 10
+      },
+      "show_meaning_levels": [
+        1
+      ],
+      "unlock": "practised_at_least_rounds"
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "g8-u7-v-01",
+      "review": "approved",
+      "word": "environment",
+      "ipa": "/ɪnˈvaɪrənmənt/",
+      "meaning_vi": "môi trường",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We all need to protect our environment.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-02",
+      "review": "approved",
+      "word": "environmental protection",
+      "ipa": "/ɪnˌvaɪrənˈmentəl prəˈtekʃən/",
+      "meaning_vi": "sự bảo vệ môi trường",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Our club is discussing environmental protection.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-03",
+      "review": "approved",
+      "word": "pollution",
+      "ipa": "/pəˈluːʃən/",
+      "meaning_vi": "sự ô nhiễm",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Pollution is a serious problem in many places.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-04",
+      "review": "approved",
+      "word": "water pollution",
+      "ipa": "/ˈwɔːtə pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm nguồn nước",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Factories can cause water pollution.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-05",
+      "review": "approved",
+      "word": "global warming",
+      "ipa": "/ˌɡləʊbəl ˈwɔːmɪŋ/",
+      "meaning_vi": "sự nóng lên toàn cầu",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Planting trees helps reduce global warming.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-06",
+      "review": "approved",
+      "word": "habitat",
+      "ipa": "/ˈhæbɪtæt/",
+      "meaning_vi": "môi trường sống (của động, thực vật)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "This park is a rich habitat for marine life.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-07",
+      "review": "approved",
+      "word": "endangered species",
+      "ipa": "/ɪnˌdeɪndʒəd ˈspiːʃiːz/",
+      "meaning_vi": "các loài có nguy cơ tuyệt chủng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We should protect endangered species.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-08",
+      "review": "approved",
+      "word": "extinction",
+      "ipa": "/ɪkˈstɪŋkʃən/",
+      "meaning_vi": "sự tuyệt chủng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Many animals face a high risk of extinction.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-09",
+      "review": "approved",
+      "word": "in the wild",
+      "ipa": "/ɪn ðə ˈwaɪld/",
+      "meaning_vi": "trong tự nhiên, nơi hoang dã",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Few of these animals live in the wild.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-10",
+      "review": "approved",
+      "word": "wildlife",
+      "ipa": "/ˈwaɪldlaɪf/",
+      "meaning_vi": "động, thực vật hoang dã",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We must stop the sale of wildlife products.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-11",
+      "review": "approved",
+      "word": "ecosystem",
+      "ipa": "/ˈiːkəʊˌsɪstəm/",
+      "meaning_vi": "hệ sinh thái",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Living and non-living things are related in an ecosystem.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-12",
+      "review": "approved",
+      "word": "carbon footprint",
+      "ipa": "/ˌkɑːbən ˈfʊtprɪnt/",
+      "meaning_vi": "dấu chân các-bon (lượng khí CO2 mỗi người thải ra)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Riding a bicycle reduces your carbon footprint.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-13",
+      "review": "approved",
+      "word": "carbon dioxide",
+      "ipa": "/ˌkɑːbən daɪˈɒksaɪd/",
+      "meaning_vi": "khí các-bô-níc (CO2)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Factories and cars release carbon dioxide.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-14",
+      "review": "approved",
+      "word": "oxygen",
+      "ipa": "/ˈɒksɪdʒən/",
+      "meaning_vi": "khí ô-xi",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Trees give us oxygen.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-15",
+      "review": "approved",
+      "word": "absorb",
+      "ipa": "/əbˈzɔːb/",
+      "meaning_vi": "hấp thụ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Forests absorb carbon dioxide and provide homes for many species.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-16",
+      "review": "approved",
+      "word": "release",
+      "ipa": "/rɪˈliːs/",
+      "meaning_vi": "thải ra, nhả ra",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Forests release oxygen into the air.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-17",
+      "review": "approved",
+      "word": "reduce",
+      "ipa": "/rɪˈdjuːs/",
+      "meaning_vi": "giảm",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We should reduce plastic waste.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-18",
+      "review": "approved",
+      "word": "reuse",
+      "ipa": "/ˌriːˈjuːz/",
+      "meaning_vi": "tái sử dụng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "I reuse plastic bottles at home.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-19",
+      "review": "approved",
+      "word": "recycle",
+      "ipa": "/ˌriːˈsaɪkəl/",
+      "meaning_vi": "tái chế",
+      "emoji": "♻️",
+      "image": null,
+      "audio": null,
+      "example": "We recycle paper products at school.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-20",
+      "review": "approved",
+      "word": "three R's",
+      "ipa": "/ˌθriː ˈɑːz/",
+      "meaning_vi": "3Rs: giảm thiểu, tái sử dụng, tái chế",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Reduce, reuse and recycle are the three R's.",
+      "level": 1,
+      "accepted_variants": [
+        "3Rs",
+        "three R",
+        "3R"
+      ]
+    },
+    {
+      "id": "g8-u7-v-21",
+      "review": "approved",
+      "word": "single-use product",
+      "ipa": "/ˌsɪŋɡəl ˈjuːs ˌprɒdʌkt/",
+      "meaning_vi": "sản phẩm dùng một lần",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Try to avoid using single-use products.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-22",
+      "review": "approved",
+      "word": "plastic rubbish",
+      "ipa": "/ˌplæstɪk ˈrʌbɪʃ/",
+      "meaning_vi": "rác thải nhựa",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "There is a lot of plastic rubbish on the beach.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-23",
+      "review": "approved",
+      "word": "litter",
+      "ipa": "/ˈlɪtə/",
+      "meaning_vi": "rác; xả rác bừa bãi",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We shouldn't throw litter into the lake.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-24",
+      "review": "approved",
+      "word": "dump waste",
+      "ipa": "/ˌdʌmp ˈweɪst/",
+      "meaning_vi": "đổ chất thải, đổ rác",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Some factories dump waste into rivers.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-25",
+      "review": "approved",
+      "word": "throw away",
+      "ipa": "/ˌθrəʊ əˈweɪ/",
+      "meaning_vi": "vứt bỏ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Don't throw away your old books.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-26",
+      "review": "approved",
+      "word": "pick up rubbish",
+      "ipa": "/ˌpɪk ʌp ˈrʌbɪʃ/",
+      "meaning_vi": "nhặt rác",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We pick up rubbish on the beach every Sunday.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-27",
+      "review": "approved",
+      "word": "cut down trees",
+      "ipa": "/ˌkʌt daʊn ˈtriːz/",
+      "meaning_vi": "chặt cây",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "People should not cut down trees in the forest.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-28",
+      "review": "approved",
+      "word": "plant trees",
+      "ipa": "/ˌplɑːnt ˈtriːz/",
+      "meaning_vi": "trồng cây",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We plant trees in our neighbourhood every spring.",
+      "level": 1,
+      "accepted_variants": [
+        "plant more trees"
+      ]
+    },
+    {
+      "id": "g8-u7-v-29",
+      "review": "approved",
+      "word": "save water",
+      "ipa": "/ˌseɪv ˈwɔːtə/",
+      "meaning_vi": "tiết kiệm nước",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Take a short shower to save water.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-30",
+      "review": "approved",
+      "word": "turn off",
+      "ipa": "/ˌtɜːn ˈɒf/",
+      "meaning_vi": "tắt (đèn, thiết bị)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Turn off the lights to save electricity.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-31",
+      "review": "approved",
+      "word": "device",
+      "ipa": "/dɪˈvaɪs/",
+      "meaning_vi": "thiết bị",
+      "emoji": "",
+      "image": null,
+      "audio": null,
+      "example": "We use many devices at home.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-32",
+      "review": "approved",
+      "word": "natural resources",
+      "ipa": "/ˌnætʃərəl rɪˈzɔːsɪz/",
+      "meaning_vi": "tài nguyên thiên nhiên",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Water and forests are natural resources.",
+      "level": 1,
+      "accepted_variants": [
+        "natural resource"
+      ]
+    },
+    {
+      "id": "g8-u7-v-33",
+      "review": "approved",
+      "word": "renewable",
+      "ipa": "/rɪˈnjuːəbəl/",
+      "meaning_vi": "có thể tái tạo",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Wind is a renewable source, but coal and oil are not.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-34",
+      "review": "approved",
+      "word": "coal",
+      "ipa": "/kəʊl/",
+      "meaning_vi": "than đá",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Burning coal makes the air dirty.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-35",
+      "review": "approved",
+      "word": "harmful",
+      "ipa": "/ˈhɑːmfəl/",
+      "meaning_vi": "có hại",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Plastic waste is harmful to sea animals.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-36",
+      "review": "approved",
+      "word": "substance",
+      "ipa": "/ˈsʌbstəns/",
+      "meaning_vi": "chất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Harmful substances make water, air and soil dirty.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-37",
+      "review": "approved",
+      "word": "toxic",
+      "ipa": "/ˈtɒksɪk/",
+      "meaning_vi": "độc hại",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Toxic substances can flow into rivers from factories.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-38",
+      "review": "approved",
+      "word": "unsafe",
+      "ipa": "/ʌnˈseɪf/",
+      "meaning_vi": "không an toàn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Polluted water is unsafe for drinking and cooking.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-39",
+      "review": "approved",
+      "word": "volunteer",
+      "ipa": "/ˌvɒlənˈtɪə/",
+      "meaning_vi": "làm tình nguyện; tình nguyện viên",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "I volunteer at a local environment programme.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-40",
+      "review": "approved",
+      "word": "environment programme",
+      "ipa": "/ɪnˈvaɪrənmənt ˌprəʊɡræm/",
+      "meaning_vi": "chương trình môi trường",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We hope many people join our environment programme.",
+      "level": 1,
+      "accepted_variants": [
+        "environment program"
+      ]
+    },
+    {
+      "id": "g8-u7-v-41",
+      "review": "approved",
+      "word": "surroundings",
+      "ipa": "/səˈraʊndɪŋz/",
+      "meaning_vi": "môi trường xung quanh",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We should keep our surroundings clean.",
+      "level": 1,
+      "accepted_variants": [
+        "surrounding"
+      ]
+    },
+    {
+      "id": "g8-u7-v-42",
+      "review": "approved",
+      "word": "campfire",
+      "ipa": "/ˈkæmpfaɪə/",
+      "meaning_vi": "lửa trại",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "They are building a campfire near the lake.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-43",
+      "review": "approved",
+      "word": "permit",
+      "ipa": "/ˈpɜːmɪt/",
+      "meaning_vi": "giấy phép",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "You must get a permit before you build a campfire.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-44",
+      "review": "approved",
+      "word": "campsite",
+      "ipa": "/ˈkæmpsaɪt/",
+      "meaning_vi": "khu cắm trại",
+      "emoji": "️",
+      "image": null,
+      "audio": null,
+      "example": "We cleaned up the campsite before we went home.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-45",
+      "review": "approved",
+      "word": "forest guard",
+      "ipa": "/ˈfɒrɪst ɡɑːd/",
+      "meaning_vi": "kiểm lâm",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "They called the forest guard as soon as they saw smoke.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-46",
+      "review": "approved",
+      "word": "bush fire",
+      "ipa": "/ˈbʊʃ faɪə/",
+      "meaning_vi": "cháy rừng (cháy cây bụi)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The bush fire burned many trees.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-47",
+      "review": "approved",
+      "word": "slippery",
+      "ipa": "/ˈslɪpəri/",
+      "meaning_vi": "trơn trượt",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The roads are slippery when it rains.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-48",
+      "review": "approved",
+      "word": "light bulb",
+      "ipa": "/ˈlaɪt bʌlb/",
+      "meaning_vi": "bóng đèn",
+      "emoji": "",
+      "image": null,
+      "audio": null,
+      "example": "He kept trying until he made a successful light bulb.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-49",
+      "review": "approved",
+      "word": "tornado",
+      "ipa": "/tɔːˈneɪdəʊ/",
+      "meaning_vi": "lốc xoáy",
+      "emoji": "️",
+      "image": null,
+      "audio": null,
+      "example": "After the tornado hit, only a few houses were left standing.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-50",
+      "review": "approved",
+      "word": "conical hat",
+      "ipa": "/ˌkɒnɪkəl ˈhæt/",
+      "meaning_vi": "nón lá",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Farmers wear conical hats when they work in the field.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-51",
+      "review": "approved",
+      "word": "Earth Day",
+      "ipa": "/ˈɜːθ deɪ/",
+      "meaning_vi": "Ngày Trái Đất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Many countries celebrate Earth Day on April 22nd.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-52",
+      "review": "approved",
+      "word": "planet",
+      "ipa": "/ˈplænɪt/",
+      "meaning_vi": "hành tinh",
+      "emoji": "",
+      "image": null,
+      "audio": null,
+      "example": "We should continue doing things to protect our planet.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-53",
+      "review": "approved",
+      "word": "participate",
+      "ipa": "/pɑːˈtɪsɪpeɪt/",
+      "meaning_vi": "tham gia",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Students from all the classes will participate in the contest.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-54",
+      "review": "approved",
+      "word": "green product",
+      "ipa": "/ˌɡriːn ˈprɒdʌkt/",
+      "meaning_vi": "sản phẩm xanh (thân thiện với môi trường)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Buying green products can improve our health.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-55",
+      "review": "approved",
+      "word": "national park",
+      "ipa": "/ˌnæʃənəl ˈpɑːk/",
+      "meaning_vi": "vườn quốc gia",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Con Dao became a national park in 1993.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-56",
+      "review": "approved",
+      "word": "marine life",
+      "ipa": "/məˌriːn ˈlaɪf/",
+      "meaning_vi": "sinh vật biển",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Good management of the park protects marine life.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-57",
+      "review": "approved",
+      "word": "coral",
+      "ipa": "/ˈkɒrəl/",
+      "meaning_vi": "san hô",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "There are many kinds of coral in the sea.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-58",
+      "review": "approved",
+      "word": "sea turtle",
+      "ipa": "/ˈsiː ˌtɜːtəl/",
+      "meaning_vi": "rùa biển",
+      "emoji": "",
+      "image": null,
+      "audio": null,
+      "example": "Sea turtles lay their eggs on the beach.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-59",
+      "review": "approved",
+      "word": "dolphin",
+      "ipa": "/ˈdɒlfɪn/",
+      "meaning_vi": "cá heo",
+      "emoji": "",
+      "image": null,
+      "audio": null,
+      "example": "We saw dolphins near the island.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-60",
+      "review": "approved",
+      "word": "dugong",
+      "ipa": "/ˈduːɡɒŋ/",
+      "meaning_vi": "bò biển, cá cúi",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The dugong is a rare sea animal.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-61",
+      "review": "approved",
+      "word": "saola",
+      "ipa": "/ˈsaʊlə/",
+      "meaning_vi": "sao la",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The saola lives in the forests of Viet Nam.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-62",
+      "review": "approved",
+      "word": "hectare",
+      "ipa": "/ˈhekteə/",
+      "meaning_vi": "héc-ta",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The park contains small islands and covers twenty thousand hectares.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-63",
+      "review": "approved",
+      "word": "diverse",
+      "ipa": "/daɪˈvɜːs/",
+      "meaning_vi": "đa dạng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The ecosystem here is very diverse, with thousands of species.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-64",
+      "review": "approved",
+      "word": "valuable",
+      "ipa": "/ˈvæljuəbəl/",
+      "meaning_vi": "quý, có giá trị",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "There are many valuable kinds of wood in the park.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-65",
+      "review": "approved",
+      "word": "medicinal plant",
+      "ipa": "/məˈdɪsənəl plɑːnt/",
+      "meaning_vi": "cây thuốc",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The forest is home to a lot of medicinal plants.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-66",
+      "review": "approved",
+      "word": "ancient tree",
+      "ipa": "/ˌeɪnʃənt ˈtriː/",
+      "meaning_vi": "cây cổ thụ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Three ancient trees were named Heritage Trees.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-67",
+      "review": "approved",
+      "word": "resident",
+      "ipa": "/ˈrezɪdənt/",
+      "meaning_vi": "cư dân, người dân",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Local residents help to protect the park.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-68",
+      "review": "approved",
+      "word": "awareness",
+      "ipa": "/əˈweənəs/",
+      "meaning_vi": "nhận thức",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We should raise awareness of the importance of nature.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-69",
+      "review": "approved",
+      "word": "conservation",
+      "ipa": "/ˌkɒnsəˈveɪʃən/",
+      "meaning_vi": "sự bảo tồn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Forest conservation is important for wild animals.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-70",
+      "review": "approved",
+      "word": "notice",
+      "ipa": "/ˈnəʊtɪs/",
+      "meaning_vi": "bản thông báo",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "A notice can be a warning, an invitation or an announcement.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-71",
+      "review": "approved",
+      "word": "contest",
+      "ipa": "/ˈkɒntest/",
+      "meaning_vi": "cuộc thi",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The contest is in the school hall from two to four.",
+      "level": 1,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-72",
+      "review": "approved",
+      "word": "forest fire",
+      "ipa": "/ˈfɒrɪst faɪə/",
+      "meaning_vi": "cháy rừng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "A forest fire can destroy many animal homes.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-73",
+      "review": "approved",
+      "word": "acid rain",
+      "ipa": "/ˌæsɪd ˈreɪn/",
+      "meaning_vi": "mưa a-xít",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Acid rain damages trees and buildings.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-74",
+      "review": "approved",
+      "word": "greenhouse effect",
+      "ipa": "/ˈɡriːnhaʊs ɪˌfekt/",
+      "meaning_vi": "hiệu ứng nhà kính",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The greenhouse effect makes the Earth hotter.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-75",
+      "review": "approved",
+      "word": "greenhouse",
+      "ipa": "/ˈɡriːnhaʊs/",
+      "meaning_vi": "nhà kính",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "A greenhouse is a building made of glass.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-76",
+      "review": "approved",
+      "word": "domestic waste",
+      "ipa": "/dəˌmestɪk ˈweɪst/",
+      "meaning_vi": "rác thải sinh hoạt",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We should reduce domestic waste in every household.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-77",
+      "review": "approved",
+      "word": "air pollution",
+      "ipa": "/ˈeə pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm không khí",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Because of air pollution, many people wear masks.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-78",
+      "review": "approved",
+      "word": "noise pollution",
+      "ipa": "/ˈnɔɪz pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm tiếng ồn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Loud noise from traffic causes noise pollution.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-79",
+      "review": "approved",
+      "word": "light pollution",
+      "ipa": "/ˈlaɪt pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm ánh sáng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Too much artificial lighting causes light pollution.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-80",
+      "review": "approved",
+      "word": "soil pollution",
+      "ipa": "/ˈsɔɪl pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm đất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Soil pollution is bad for crops.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-81",
+      "review": "approved",
+      "word": "climate change",
+      "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+      "meaning_vi": "biến đổi khí hậu",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Climate change affects every country.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-82",
+      "review": "approved",
+      "word": "temperature",
+      "ipa": "/ˈtemprətʃə/",
+      "meaning_vi": "nhiệt độ",
+      "emoji": "️",
+      "image": null,
+      "audio": null,
+      "example": "The Earth's temperature is increasing by a few degrees.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-83",
+      "review": "approved",
+      "word": "polar ice cap",
+      "ipa": "/ˌpəʊlə ˈaɪs kæp/",
+      "meaning_vi": "chỏm băng ở cực",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The polar ice caps are getting smaller.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-84",
+      "review": "approved",
+      "word": "atmosphere",
+      "ipa": "/ˈætməsfɪə/",
+      "meaning_vi": "khí quyển",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Harmful gases go up into the atmosphere.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-85",
+      "review": "approved",
+      "word": "smog",
+      "ipa": "/smɒɡ/",
+      "meaning_vi": "sương khói (khói bụi lẫn sương)",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Smog from cars and factories is dangerous.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-86",
+      "review": "approved",
+      "word": "government",
+      "ipa": "/ˈɡʌvənmənt/",
+      "meaning_vi": "chính phủ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The government introduced new laws to stop smog.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-87",
+      "review": "approved",
+      "word": "sewage",
+      "ipa": "/ˈsuːɪdʒ/",
+      "meaning_vi": "nước thải sinh hoạt",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Sewage must go to a treatment plant first.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-88",
+      "review": "approved",
+      "word": "herbicide",
+      "ipa": "/ˈhɜːbɪsaɪd/",
+      "meaning_vi": "thuốc diệt cỏ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Farmers use herbicides to kill weeds.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-89",
+      "review": "approved",
+      "word": "poisonous",
+      "ipa": "/ˈpɔɪzənəs/",
+      "meaning_vi": "có độc",
+      "emoji": "☠️",
+      "image": null,
+      "audio": null,
+      "example": "Some plants in the forest are poisonous.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-90",
+      "review": "approved",
+      "word": "disease",
+      "ipa": "/dɪˈziːz/",
+      "meaning_vi": "bệnh tật",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Dirty water can cause many diseases.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-91",
+      "review": "approved",
+      "word": "extinct",
+      "ipa": "/ɪkˈstɪŋkt/",
+      "meaning_vi": "tuyệt chủng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The dinosaurs became extinct a long time ago.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-92",
+      "review": "approved",
+      "word": "destroy",
+      "ipa": "/dɪˈstrɔɪ/",
+      "meaning_vi": "phá hủy",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We must not destroy the habitats of wild animals.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-93",
+      "review": "approved",
+      "word": "habitat destruction",
+      "ipa": "/ˈhæbɪtæt dɪˌstrʌkʃən/",
+      "meaning_vi": "sự phá hủy môi trường sống",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Logging is one cause of habitat destruction.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-94",
+      "review": "approved",
+      "word": "prevent",
+      "ipa": "/prɪˈvent/",
+      "meaning_vi": "ngăn chặn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We can work together to prevent forest fires.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-95",
+      "review": "approved",
+      "word": "maintain",
+      "ipa": "/meɪnˈteɪn/",
+      "meaning_vi": "duy trì",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Trees help maintain the quality of the air.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-96",
+      "review": "approved",
+      "word": "restore",
+      "ipa": "/rɪˈstɔː/",
+      "meaning_vi": "khôi phục",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We plant trees to restore the forest.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-97",
+      "review": "approved",
+      "word": "disturb",
+      "ipa": "/dɪˈstɜːb/",
+      "meaning_vi": "làm phiền, quấy rầy",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Please do not disturb the animals.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-98",
+      "review": "approved",
+      "word": "minimise",
+      "ipa": "/ˈmɪnɪmaɪz/",
+      "meaning_vi": "giảm đến mức thấp nhất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We can minimise waste in our kitchen.",
+      "level": 2,
+      "accepted_variants": [
+        "minimize"
+      ]
+    },
+    {
+      "id": "g8-u7-v-99",
+      "review": "approved",
+      "word": "packaging",
+      "ipa": "/ˈpækɪdʒɪŋ/",
+      "meaning_vi": "bao bì",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Avoid products with excessive packaging.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-100",
+      "review": "approved",
+      "word": "recycled material",
+      "ipa": "/ˌriːˈsaɪkəld məˈtɪəriəl/",
+      "meaning_vi": "vật liệu tái chế",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "This bag is made from recycled materials.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-101",
+      "review": "approved",
+      "word": "energy-efficient",
+      "ipa": "/ˌenədʒi ɪˈfɪʃənt/",
+      "meaning_vi": "tiết kiệm năng lượng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "My family buys only energy-efficient appliances.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-102",
+      "review": "approved",
+      "word": "crop",
+      "ipa": "/krɒp/",
+      "meaning_vi": "cây trồng, mùa màng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Crops cannot grow in very hot, dry places, and people may starve.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-103",
+      "review": "approved",
+      "word": "dinosaur",
+      "ipa": "/ˈdaɪnəsɔː/",
+      "meaning_vi": "khủng long",
+      "emoji": "秊",
+      "image": null,
+      "audio": null,
+      "example": "The dinosaurs died after an asteroid hit the Earth.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-104",
+      "review": "approved",
+      "word": "adapt",
+      "ipa": "/əˈdæpt/",
+      "meaning_vi": "thích nghi",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The dinosaurs could not adapt to the colder climate.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-105",
+      "review": "approved",
+      "word": "rainforest",
+      "ipa": "/ˈreɪnfɒrɪst/",
+      "meaning_vi": "rừng mưa nhiệt đới",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The Amazon Rainforest is home to thousands of species.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-106",
+      "review": "approved",
+      "word": "conserve",
+      "ipa": "/kənˈsɜːv/",
+      "meaning_vi": "bảo tồn, giữ gìn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Whenever you can, follow the three R's to conserve natural resources.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-107",
+      "review": "approved",
+      "word": "Earth Hour",
+      "ipa": "/ˈɜːθ aʊə/",
+      "meaning_vi": "Giờ Trái Đất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We saved a lot of power during Earth Hour.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-108",
+      "review": "approved",
+      "word": "generator",
+      "ipa": "/ˈdʒenəreɪtə/",
+      "meaning_vi": "máy phát điện",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The villagers won't have electricity until they install a generator.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-109",
+      "review": "approved",
+      "word": "diversity",
+      "ipa": "/daɪˈvɜːsəti/",
+      "meaning_vi": "sự đa dạng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Cuc Phuong has a rich diversity of plants and animals.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-110",
+      "review": "approved",
+      "word": "rescue centre",
+      "ipa": "/ˈreskjuː ˌsentə/",
+      "meaning_vi": "trung tâm cứu hộ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The park has a rescue centre for endangered primates.",
+      "level": 2,
+      "accepted_variants": [
+        "rescue center"
+      ]
+    },
+    {
+      "id": "g8-u7-v-111",
+      "review": "approved",
+      "word": "Red Book",
+      "ipa": "/ˌred ˈbʊk/",
+      "meaning_vi": "Sách Đỏ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Many animals here are in the Viet Nam Red Book.",
+      "level": 2,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-112",
+      "review": "approved",
+      "word": "endanger",
+      "ipa": "/ɪnˈdeɪndʒə/",
+      "meaning_vi": "gây nguy hiểm",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Plastic waste endangers marine animals.",
+      "level": 3,
+      "accepted_variants": [
+        "endangers"
+      ]
+    },
+    {
+      "id": "g8-u7-v-113",
+      "review": "approved",
+      "word": "inhabitant",
+      "ipa": "/ɪnˈhæbɪtənt/",
+      "meaning_vi": "cư dân, người cư ngụ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The inhabitants of this village protect the forest.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-114",
+      "review": "approved",
+      "word": "habitable",
+      "ipa": "/ˈhæbɪtəbəl/",
+      "meaning_vi": "có thể sống được",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We must keep our planet habitable.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-115",
+      "review": "approved",
+      "word": "habitation",
+      "ipa": "/ˌhæbɪˈteɪʃən/",
+      "meaning_vi": "sự cư trú, nơi cư trú",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "This old house is not fit for human habitation.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-116",
+      "review": "approved",
+      "word": "produce",
+      "ipa": "/prəˈdjuːs/",
+      "meaning_vi": "sản xuất, tạo ra",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Some frogs produce toxic substances in their skin.",
+      "level": 3,
+      "accepted_variants": [
+        "produces"
+      ]
+    },
+    {
+      "id": "g8-u7-v-117",
+      "review": "approved",
+      "word": "production",
+      "ipa": "/prəˈdʌkʃən/",
+      "meaning_vi": "sự sản xuất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The production of plastic uses a lot of oil.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-118",
+      "review": "approved",
+      "word": "producer",
+      "ipa": "/prəˈdjuːsə/",
+      "meaning_vi": "nhà sản xuất",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Viet Nam is a large producer of rice.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-119",
+      "review": "approved",
+      "word": "non-toxic",
+      "ipa": "/ˌnɒn ˈtɒksɪk/",
+      "meaning_vi": "không độc hại",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "These toys are made from non-toxic materials.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-120",
+      "review": "approved",
+      "word": "toxicity",
+      "ipa": "/tɒkˈsɪsəti/",
+      "meaning_vi": "độc tính",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Scientists test the toxicity of the water.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-121",
+      "review": "approved",
+      "word": "pesticide",
+      "ipa": "/ˈpestɪsaɪd/",
+      "meaning_vi": "thuốc trừ sâu",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Many pesticides are highly toxic.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-122",
+      "review": "approved",
+      "word": "chemical fertiliser",
+      "ipa": "/ˌkemɪkəl ˈfɜːtəlaɪzə/",
+      "meaning_vi": "phân bón hóa học",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Chemical fertilisers can be toxic to the soil.",
+      "level": 3,
+      "accepted_variants": [
+        "chemical fertilizer"
+      ]
+    },
+    {
+      "id": "g8-u7-v-123",
+      "review": "approved",
+      "word": "overfishing",
+      "ipa": "/ˌəʊvəˈfɪʃɪŋ/",
+      "meaning_vi": "đánh bắt cá quá mức",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "We need to protect our oceans from overfishing.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-124",
+      "review": "approved",
+      "word": "poaching",
+      "ipa": "/ˈpəʊtʃɪŋ/",
+      "meaning_vi": "săn bắt trộm",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Poaching is a danger to wild animals.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-125",
+      "review": "approved",
+      "word": "giant panda",
+      "ipa": "/ˌdʒaɪənt ˈpændə/",
+      "meaning_vi": "gấu trúc lớn",
+      "emoji": "",
+      "image": null,
+      "audio": null,
+      "example": "The giant panda lives in bamboo forests.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-126",
+      "review": "approved",
+      "word": "gorilla",
+      "ipa": "/ɡəˈrɪlə/",
+      "meaning_vi": "khỉ đột",
+      "emoji": "轢",
+      "image": null,
+      "audio": null,
+      "example": "Mountain gorillas are an endangered species.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-127",
+      "review": "approved",
+      "word": "thermal pollution",
+      "ipa": "/ˈθɜːməl pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm nhiệt",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Thermal pollution changes the temperature of rivers and lakes.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-128",
+      "review": "approved",
+      "word": "radioactive pollution",
+      "ipa": "/ˌreɪdiəʊˈæktɪv pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm phóng xạ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Radioactive pollution puts radiation into land, air and water.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-129",
+      "review": "approved",
+      "word": "visual pollution",
+      "ipa": "/ˈvɪʒuəl pəˌluːʃən/",
+      "meaning_vi": "ô nhiễm tầm nhìn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Too many billboards cause visual pollution.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-130",
+      "review": "approved",
+      "word": "contaminated",
+      "ipa": "/kənˈtæmɪneɪtɪd/",
+      "meaning_vi": "bị nhiễm bẩn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "You can catch cholera from contaminated water.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-131",
+      "review": "approved",
+      "word": "untreated",
+      "ipa": "/ʌnˈtriːtɪd/",
+      "meaning_vi": "chưa qua xử lý",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Untreated sewage can spread disease.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-132",
+      "review": "approved",
+      "word": "wastewater",
+      "ipa": "/ˈweɪstwɔːtə/",
+      "meaning_vi": "nước thải",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Factories must treat wastewater before they discharge it.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-133",
+      "review": "approved",
+      "word": "pollutant",
+      "ipa": "/pəˈluːtənt/",
+      "meaning_vi": "chất gây ô nhiễm",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Smoke from vehicles is a dangerous air pollutant.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-134",
+      "review": "approved",
+      "word": "oil spill",
+      "ipa": "/ˈɔɪl spɪl/",
+      "meaning_vi": "sự cố tràn dầu",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "An oil spill can kill thousands of fish.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-135",
+      "review": "approved",
+      "word": "aquatic",
+      "ipa": "/əˈkwætɪk/",
+      "meaning_vi": "sống dưới nước",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Dirty rivers are dangerous for aquatic animals.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-136",
+      "review": "approved",
+      "word": "poison",
+      "ipa": "/ˈpɔɪzən/",
+      "meaning_vi": "chất độc; đầu độc",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Chemicals in the river can poison the fish.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-137",
+      "review": "approved",
+      "word": "fossil fuel",
+      "ipa": "/ˈfɒsəl ˌfjuːəl/",
+      "meaning_vi": "nhiên liệu hóa thạch",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Coal and oil are fossil fuels.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-138",
+      "review": "approved",
+      "word": "power station",
+      "ipa": "/ˈpaʊə ˌsteɪʃən/",
+      "meaning_vi": "nhà máy điện",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Coal power stations release sulphur dioxide into the air.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-139",
+      "review": "approved",
+      "word": "hydrogen",
+      "ipa": "/ˈhaɪdrədʒən/",
+      "meaning_vi": "khí hi-đrô",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Hydrogen and oxygen combine to form water.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-140",
+      "review": "approved",
+      "word": "consequence",
+      "ipa": "/ˈkɒnsɪkwəns/",
+      "meaning_vi": "hậu quả",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Lung disease is one consequence of air pollution.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-141",
+      "review": "approved",
+      "word": "industrial zone",
+      "ipa": "/ɪnˈdʌstriəl zəʊn/",
+      "meaning_vi": "khu công nghiệp",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "The industrial zone produces a lot of dust.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-142",
+      "review": "approved",
+      "word": "urbanisation",
+      "ipa": "/ˌɜːbənaɪˈzeɪʃən/",
+      "meaning_vi": "sự đô thị hóa",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Urbanisation brings heavy traffic in rush hour.",
+      "level": 3,
+      "accepted_variants": [
+        "urbanization"
+      ]
+    },
+    {
+      "id": "g8-u7-v-143",
+      "review": "approved",
+      "word": "asthma",
+      "ipa": "/ˈæsmə/",
+      "meaning_vi": "bệnh hen suyễn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Air pollution can cause asthma and heart disease.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-144",
+      "review": "approved",
+      "word": "lung",
+      "ipa": "/lʌŋ/",
+      "meaning_vi": "phổi",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Smog and dust can do serious harm to our lungs.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-145",
+      "review": "approved",
+      "word": "household chemical",
+      "ipa": "/ˌhaʊshəʊld ˈkemɪkəl/",
+      "meaning_vi": "hóa chất gia dụng",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Keep household chemicals away from children.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-146",
+      "review": "approved",
+      "word": "compost",
+      "ipa": "/ˈkɒmpɒst/",
+      "meaning_vi": "phân hữu cơ",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Food scraps can be made into compost for plants.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-147",
+      "review": "approved",
+      "word": "leaky tap",
+      "ipa": "/ˌliːki ˈtæp/",
+      "meaning_vi": "vòi nước bị rò",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Repair leaky taps to save water.",
+      "level": 3,
+      "accepted_variants": [
+        "leaky faucet"
+      ]
+    },
+    {
+      "id": "g8-u7-v-148",
+      "review": "approved",
+      "word": "irrigate",
+      "ipa": "/ˈɪrɪɡeɪt/",
+      "meaning_vi": "tưới tiêu",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Farmers use river water to irrigate their fields.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-149",
+      "review": "approved",
+      "word": "dam",
+      "ipa": "/dæm/",
+      "meaning_vi": "đập nước",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Engineers built a dam across the river.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-150",
+      "review": "approved",
+      "word": "river bank",
+      "ipa": "/ˈrɪvə bæŋk/",
+      "meaning_vi": "bờ sông",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Many people live along the river bank.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-151",
+      "review": "approved",
+      "word": "air conditioner",
+      "ipa": "/ˈeə kənˌdɪʃənə/",
+      "meaning_vi": "máy điều hòa",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "People use more air conditioners in summer.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-152",
+      "review": "approved",
+      "word": "ozone layer",
+      "ipa": "/ˈəʊzəʊn ˌleɪə/",
+      "meaning_vi": "tầng ô-zôn",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Harmful gases can destroy the ozone layer.",
+      "level": 3,
+      "accepted_variants": []
+    },
+    {
+      "id": "g8-u7-v-153",
+      "review": "approved",
+      "word": "private transport",
+      "ipa": "/ˌpraɪvət ˈtrænspɔːt/",
+      "meaning_vi": "phương tiện cá nhân",
+      "emoji": null,
+      "image": null,
+      "audio": null,
+      "example": "Many people prefer private transport to buses.",
+      "level": 3,
+      "accepted_variants": []
+    }
+  ],
+  "patterns": [
+    {
+      "id": "g8-u7-p-01",
+      "review": "approved",
+      "level": 1,
+      "text": "Pollution and habitat loss are serious environmental problems.",
+      "meaning_vi": "Ô nhiễm và mất môi trường sống là những vấn đề môi trường nghiêm trọng.",
+      "audio": null,
+      "frame": "Pollution and ___ are serious environmental problems.",
+      "slot_options": [
+        "habitat loss",
+        "global warming"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ô nhiễm và mất môi trường sống là những vấn đề môi trường nghiêm trọng.",
+      "free_required": [
+        [
+          "pollution"
+        ],
+        [
+          "habitat loss",
+          "global warming"
+        ],
+        [
+          "serious"
+        ],
+        [
+          "problems"
+        ]
+      ],
+      "free_example": "Pollution and habitat loss are serious environmental problems."
+    },
+    {
+      "id": "g8-u7-p-02",
+      "review": "approved",
+      "level": 1,
+      "text": "The air quality in our city is getting worse and worse.",
+      "meaning_vi": "Chất lượng không khí ở thành phố chúng ta ngày càng tệ đi.",
+      "audio": null,
+      "frame": "The ___ in our city is getting worse and worse.",
+      "slot_options": [
+        "air quality",
+        "water quality"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chất lượng không khí ở thành phố chúng ta ngày càng tệ đi.",
+      "free_required": [
+        [
+          "air quality",
+          "water quality"
+        ],
+        [
+          "getting"
+        ],
+        [
+          "worse and worse"
+        ]
+      ],
+      "free_example": "The air quality in our city is getting worse and worse."
+    },
+    {
+      "id": "g8-u7-p-03",
+      "review": "approved",
+      "level": 1,
+      "text": "What should we do to protect the environment?",
+      "meaning_vi": "Chúng ta nên làm gì để bảo vệ môi trường?",
+      "audio": null,
+      "frame": "What should we do to protect ___?",
+      "slot_options": [
+        "the environment",
+        "our planet",
+        "endangered species"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta nên làm gì để bảo vệ môi trường?",
+      "free_required": [
+        [
+          "what should we do"
+        ],
+        [
+          "protect"
+        ],
+        [
+          "environment",
+          "planet",
+          "species"
+        ]
+      ],
+      "free_example": "What should we do to protect the environment?"
+    },
+    {
+      "id": "g8-u7-p-04",
+      "review": "approved",
+      "level": 1,
+      "text": "What do you mean by 'carbon footprint'?",
+      "meaning_vi": "Bạn nói “dấu chân các-bon” nghĩa là gì?",
+      "audio": null,
+      "frame": "What do you mean by ___?",
+      "slot_options": [
+        "carbon footprint",
+        "in the wild",
+        "global warming"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn nói “dấu chân các-bon” nghĩa là gì?",
+      "free_required": [
+        [
+          "what do you mean by"
+        ],
+        [
+          "carbon footprint",
+          "in the wild",
+          "global warming"
+        ]
+      ],
+      "free_example": "What do you mean by 'carbon footprint'?"
+    },
+    {
+      "id": "g8-u7-p-05",
+      "review": "approved",
+      "level": 1,
+      "text": "It is the amount of carbon dioxide we release into the air.",
+      "meaning_vi": "Đó là lượng khí các-bô-níc mà chúng ta thải vào không khí.",
+      "audio": null,
+      "frame": "It is the amount of ___ we release into the air.",
+      "slot_options": [
+        "carbon dioxide"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đó là lượng khí các-bô-níc mà chúng ta thải vào không khí.",
+      "free_required": [
+        [
+          "amount of"
+        ],
+        [
+          "carbon dioxide"
+        ],
+        [
+          "release"
+        ]
+      ],
+      "free_example": "It is the amount of carbon dioxide we release into the air."
+    },
+    {
+      "id": "g8-u7-p-06",
+      "review": "approved",
+      "level": 1,
+      "text": "We should turn off devices when we are not using them.",
+      "meaning_vi": "Chúng ta nên tắt thiết bị khi không dùng đến.",
+      "audio": null,
+      "frame": "We should turn off ___ when we are not using them.",
+      "slot_options": [
+        "devices",
+        "lights",
+        "computers"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta nên tắt thiết bị khi không dùng đến.",
+      "free_required": [
+        [
+          "turn off"
+        ],
+        [
+          "devices",
+          "lights",
+          "computers"
+        ],
+        [
+          "when"
+        ],
+        [
+          "using"
+        ]
+      ],
+      "free_example": "We should turn off devices when we are not using them."
+    },
+    {
+      "id": "g8-u7-p-07",
+      "review": "approved",
+      "level": 1,
+      "text": "We can do simple things like practising the three R's.",
+      "meaning_vi": "Chúng ta có thể làm những việc đơn giản như thực hành 3Rs.",
+      "audio": null,
+      "frame": "We can do simple things like ___.",
+      "slot_options": [
+        "practising the three R's",
+        "planting trees",
+        "saving water"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta có thể làm những việc đơn giản như thực hành 3Rs.",
+      "free_required": [
+        [
+          "we can do"
+        ],
+        [
+          "things like"
+        ],
+        [
+          "practising the three r's",
+          "planting trees",
+          "saving water"
+        ]
+      ],
+      "free_example": "We can do simple things like practising the three R's."
+    },
+    {
+      "id": "g8-u7-p-08",
+      "review": "approved",
+      "level": 1,
+      "text": "Everyone should stop littering in public places.",
+      "meaning_vi": "Mọi người nên ngừng xả rác ở nơi công cộng.",
+      "audio": null,
+      "frame": "Everyone should stop ___ in public places.",
+      "slot_options": [
+        "littering",
+        "dumping waste"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mọi người nên ngừng xả rác ở nơi công cộng.",
+      "free_required": [
+        [
+          "should stop"
+        ],
+        [
+          "littering",
+          "dumping waste"
+        ],
+        [
+          "public places"
+        ]
+      ],
+      "free_example": "Everyone should stop littering in public places."
+    },
+    {
+      "id": "g8-u7-p-09",
+      "review": "approved",
+      "level": 1,
+      "text": "We should avoid dumping waste into rivers and lakes.",
+      "meaning_vi": "Chúng ta nên tránh đổ chất thải xuống sông hồ.",
+      "audio": null,
+      "frame": "We should avoid ___ into rivers and lakes.",
+      "slot_options": [
+        "dumping waste",
+        "throwing rubbish"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta nên tránh đổ chất thải xuống sông hồ.",
+      "free_required": [
+        [
+          "avoid"
+        ],
+        [
+          "dumping waste",
+          "throwing rubbish"
+        ],
+        [
+          "rivers and lakes"
+        ]
+      ],
+      "free_example": "We should avoid dumping waste into rivers and lakes."
+    },
+    {
+      "id": "g8-u7-p-10",
+      "review": "approved",
+      "level": 1,
+      "text": "We shouldn't throw away plastic bags; we should reuse them.",
+      "meaning_vi": "Chúng ta không nên vứt túi ni lông đi mà nên dùng lại.",
+      "audio": null,
+      "frame": "We shouldn't throw away ___; we should reuse them.",
+      "slot_options": [
+        "plastic bags",
+        "old boxes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta không nên vứt túi ni lông đi mà nên dùng lại.",
+      "free_required": [
+        [
+          "shouldn't",
+          "should not"
+        ],
+        [
+          "throw away"
+        ],
+        [
+          "plastic bags",
+          "old boxes"
+        ],
+        [
+          "reuse"
+        ]
+      ],
+      "free_example": "We shouldn't throw away plastic bags; we should reuse them."
+    },
+    {
+      "id": "g8-u7-p-11",
+      "review": "approved",
+      "level": 1,
+      "text": "Which is the greenest form of transport?",
+      "meaning_vi": "Phương tiện đi lại nào thân thiện với môi trường nhất?",
+      "audio": null,
+      "frame": "Which is the ___ form of transport?",
+      "slot_options": [
+        "greenest",
+        "cleanest",
+        "cheapest"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phương tiện đi lại nào thân thiện với môi trường nhất?",
+      "free_required": [
+        [
+          "which"
+        ],
+        [
+          "greenest",
+          "cleanest",
+          "cheapest"
+        ],
+        [
+          "form of transport"
+        ]
+      ],
+      "free_example": "Which is the greenest form of transport?"
+    },
+    {
+      "id": "g8-u7-p-12",
+      "review": "approved",
+      "level": 1,
+      "text": "Recycling paper can reduce your carbon footprint.",
+      "meaning_vi": "Tái chế giấy có thể giảm dấu chân các-bon của bạn.",
+      "audio": null,
+      "frame": "___ can reduce your carbon footprint.",
+      "slot_options": [
+        "Recycling paper",
+        "Planting trees",
+        "Turning off the TV"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tái chế giấy có thể giảm dấu chân các-bon của bạn.",
+      "free_required": [
+        [
+          "recycling paper",
+          "planting trees",
+          "turning off the tv"
+        ],
+        [
+          "reduce"
+        ],
+        [
+          "carbon footprint"
+        ]
+      ],
+      "free_example": "Recycling paper can reduce your carbon footprint."
+    },
+    {
+      "id": "g8-u7-p-13",
+      "review": "approved",
+      "level": 1,
+      "text": "Cutting down trees is a serious concern because it harms natural habitats.",
+      "meaning_vi": "Chặt cây là mối lo ngại lớn vì nó gây hại cho môi trường sống tự nhiên.",
+      "audio": null,
+      "frame": "Cutting down trees is a serious concern because it harms ___.",
+      "slot_options": [
+        "natural habitats",
+        "wild animals"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chặt cây là mối lo ngại lớn vì nó gây hại cho môi trường sống tự nhiên.",
+      "free_required": [
+        [
+          "cutting down trees"
+        ],
+        [
+          "concern"
+        ],
+        [
+          "harms"
+        ],
+        [
+          "natural habitats",
+          "wild animals"
+        ]
+      ],
+      "free_example": "Cutting down trees is a serious concern because it harms natural habitats."
+    },
+    {
+      "id": "g8-u7-p-14",
+      "review": "approved",
+      "level": 1,
+      "text": "A habitat is the place where a plant or an animal lives.",
+      "meaning_vi": "Môi trường sống là nơi một loài cây hoặc con vật sinh sống.",
+      "audio": null,
+      "frame": "A ___ is the place where a plant or an animal lives.",
+      "slot_options": [
+        "habitat"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Môi trường sống là nơi một loài cây hoặc con vật sinh sống.",
+      "free_required": [
+        [
+          "habitat"
+        ],
+        [
+          "place where"
+        ],
+        [
+          "plant"
+        ],
+        [
+          "animal"
+        ]
+      ],
+      "free_example": "A habitat is the place where a plant or an animal lives."
+    },
+    {
+      "id": "g8-u7-p-15",
+      "review": "approved",
+      "level": 1,
+      "text": "An ecosystem can be a whole forest or a small pond.",
+      "meaning_vi": "Một hệ sinh thái có thể là cả khu rừng hoặc một cái ao nhỏ.",
+      "audio": null,
+      "frame": "An ecosystem can be a whole forest or a ___.",
+      "slot_options": [
+        "small pond",
+        "big lake"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một hệ sinh thái có thể là cả khu rừng hoặc một cái ao nhỏ.",
+      "free_required": [
+        [
+          "ecosystem"
+        ],
+        [
+          "whole forest"
+        ],
+        [
+          "small pond",
+          "big lake"
+        ]
+      ],
+      "free_example": "An ecosystem can be a whole forest or a small pond."
+    },
+    {
+      "id": "g8-u7-p-16",
+      "review": "approved",
+      "level": 1,
+      "text": "Look! There are black clouds over the club.",
+      "meaning_vi": "Nhìn kìa! Có mây đen trên câu lạc bộ.",
+      "audio": null,
+      "frame": "Look! There are black clouds over the ___.",
+      "slot_options": [
+        "club",
+        "classroom"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhìn kìa! Có mây đen trên câu lạc bộ.",
+      "free_required": [
+        [
+          "black clouds"
+        ],
+        [
+          "club",
+          "classroom"
+        ]
+      ],
+      "free_example": "Look! There are black clouds over the club."
+    },
+    {
+      "id": "g8-u7-p-17",
+      "review": "approved",
+      "level": 1,
+      "text": "A big truck blocked the road to our classroom.",
+      "meaning_vi": "Một chiếc xe tải lớn chặn đường vào lớp chúng tôi.",
+      "audio": null,
+      "frame": "A big truck blocked the road to our ___.",
+      "slot_options": [
+        "classroom",
+        "club"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một chiếc xe tải lớn chặn đường vào lớp chúng tôi.",
+      "free_required": [
+        [
+          "truck"
+        ],
+        [
+          "blocked"
+        ],
+        [
+          "classroom",
+          "club"
+        ]
+      ],
+      "free_example": "A big truck blocked the road to our classroom."
+    },
+    {
+      "id": "g8-u7-p-18",
+      "review": "approved",
+      "level": 1,
+      "text": "The wind blew the blue clock down.",
+      "meaning_vi": "Gió thổi rơi chiếc đồng hồ màu xanh.",
+      "audio": null,
+      "frame": "The wind blew the ___ clock down.",
+      "slot_options": [
+        "blue",
+        "black"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Gió thổi rơi chiếc đồng hồ màu xanh.",
+      "free_required": [
+        [
+          "wind"
+        ],
+        [
+          "blew"
+        ],
+        [
+          "blue",
+          "black"
+        ],
+        [
+          "clock"
+        ]
+      ],
+      "free_example": "The wind blew the blue clock down."
+    },
+    {
+      "id": "g8-u7-p-19",
+      "review": "approved",
+      "level": 1,
+      "text": "They cleaned up the street after the blast.",
+      "meaning_vi": "Họ dọn sạch con đường sau vụ nổ.",
+      "audio": null,
+      "frame": "They cleaned up the ___ after the blast.",
+      "slot_options": [
+        "street",
+        "area"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Họ dọn sạch con đường sau vụ nổ.",
+      "free_required": [
+        [
+          "cleaned up"
+        ],
+        [
+          "street",
+          "area"
+        ],
+        [
+          "blast"
+        ]
+      ],
+      "free_example": "They cleaned up the street after the blast."
+    },
+    {
+      "id": "g8-u7-p-20",
+      "review": "approved",
+      "level": 1,
+      "text": "The clown is sitting on a black blanket.",
+      "meaning_vi": "Chú hề đang ngồi trên tấm chăn đen.",
+      "audio": null,
+      "frame": "The clown is sitting on a black ___.",
+      "slot_options": [
+        "blanket",
+        "block"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chú hề đang ngồi trên tấm chăn đen.",
+      "free_required": [
+        [
+          "clown"
+        ],
+        [
+          "black"
+        ],
+        [
+          "blanket",
+          "block"
+        ]
+      ],
+      "free_example": "The clown is sitting on a black blanket."
+    },
+    {
+      "id": "g8-u7-p-21",
+      "review": "approved",
+      "level": 1,
+      "text": "Is this problem clear to the whole class?",
+      "meaning_vi": "Cả lớp đã hiểu rõ vấn đề này chưa?",
+      "audio": null,
+      "frame": "Is this problem ___ to the whole class?",
+      "slot_options": [
+        "clear"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cả lớp đã hiểu rõ vấn đề này chưa?",
+      "free_required": [
+        [
+          "problem"
+        ],
+        [
+          "clear"
+        ],
+        [
+          "class"
+        ]
+      ],
+      "free_example": "Is this problem clear to the whole class?"
+    },
+    {
+      "id": "g8-u7-p-22",
+      "review": "approved",
+      "level": 1,
+      "text": "You must be careful when you cross a busy street.",
+      "meaning_vi": "Bạn phải cẩn thận khi băng qua đường đông xe.",
+      "audio": null,
+      "frame": "You must be careful when you cross a busy ___.",
+      "slot_options": [
+        "street",
+        "road"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn phải cẩn thận khi băng qua đường đông xe.",
+      "free_required": [
+        [
+          "must be careful"
+        ],
+        [
+          "when"
+        ],
+        [
+          "street",
+          "road"
+        ]
+      ],
+      "free_example": "You must be careful when you cross a busy street."
+    },
+    {
+      "id": "g8-u7-p-23",
+      "review": "approved",
+      "level": 1,
+      "text": "I was not at home when my uncle came to see us.",
+      "meaning_vi": "Tôi không có ở nhà khi chú đến thăm nhà tôi.",
+      "audio": null,
+      "frame": "I was not ___ when my uncle came to see us.",
+      "slot_options": [
+        "at home",
+        "at school"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi không có ở nhà khi chú đến thăm nhà tôi.",
+      "free_required": [
+        [
+          "was not"
+        ],
+        [
+          "at home",
+          "at school"
+        ],
+        [
+          "when"
+        ],
+        [
+          "came"
+        ]
+      ],
+      "free_example": "I was not at home when my uncle came to see us."
+    },
+    {
+      "id": "g8-u7-p-24",
+      "review": "approved",
+      "level": 1,
+      "text": "Make sure you lock the door when you go to bed.",
+      "meaning_vi": "Nhớ khóa cửa khi bạn đi ngủ.",
+      "audio": null,
+      "frame": "Make sure you lock the ___ when you go to bed.",
+      "slot_options": [
+        "door",
+        "gate"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhớ khóa cửa khi bạn đi ngủ.",
+      "free_required": [
+        [
+          "make sure"
+        ],
+        [
+          "lock"
+        ],
+        [
+          "door",
+          "gate"
+        ],
+        [
+          "when"
+        ]
+      ],
+      "free_example": "Make sure you lock the door when you go to bed."
+    },
+    {
+      "id": "g8-u7-p-25",
+      "review": "approved",
+      "level": 1,
+      "text": "You have to show your ticket when you get on the bus.",
+      "meaning_vi": "Bạn phải đưa vé khi lên xe buýt.",
+      "audio": null,
+      "frame": "You have to show your ticket when you get on the ___.",
+      "slot_options": [
+        "bus",
+        "train"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn phải đưa vé khi lên xe buýt.",
+      "free_required": [
+        [
+          "have to"
+        ],
+        [
+          "ticket"
+        ],
+        [
+          "when"
+        ],
+        [
+          "bus",
+          "train"
+        ]
+      ],
+      "free_example": "You have to show your ticket when you get on the bus."
+    },
+    {
+      "id": "g8-u7-p-26",
+      "review": "approved",
+      "level": 1,
+      "text": "Don't use too much water while you are washing the dishes.",
+      "meaning_vi": "Đừng dùng quá nhiều nước khi đang rửa bát.",
+      "audio": null,
+      "frame": "Don't use too much water while you are ___.",
+      "slot_options": [
+        "washing the dishes",
+        "having a shower"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng dùng quá nhiều nước khi đang rửa bát.",
+      "free_required": [
+        [
+          "don't",
+          "do not"
+        ],
+        [
+          "too much water"
+        ],
+        [
+          "while"
+        ],
+        [
+          "washing the dishes",
+          "having a shower"
+        ]
+      ],
+      "free_example": "Don't use too much water while you are washing the dishes."
+    },
+    {
+      "id": "g8-u7-p-27",
+      "review": "approved",
+      "level": 1,
+      "text": "Can you help me lay the table while I am cooking?",
+      "meaning_vi": "Bạn giúp mình dọn bàn ăn trong khi mình nấu nhé?",
+      "audio": null,
+      "frame": "Can you help me lay the table while I am ___?",
+      "slot_options": [
+        "cooking",
+        "making soup"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn giúp mình dọn bàn ăn trong khi mình nấu nhé?",
+      "free_required": [
+        [
+          "can you help me"
+        ],
+        [
+          "lay the table"
+        ],
+        [
+          "while"
+        ],
+        [
+          "cooking",
+          "making soup"
+        ]
+      ],
+      "free_example": "Can you help me lay the table while I am cooking?"
+    },
+    {
+      "id": "g8-u7-p-28",
+      "review": "approved",
+      "level": 1,
+      "text": "I am reading a novel while my brother is reading a cartoon.",
+      "meaning_vi": "Tôi đang đọc tiểu thuyết trong khi em trai tôi đọc truyện tranh.",
+      "audio": null,
+      "frame": "I am reading a ___ while my brother is reading a cartoon.",
+      "slot_options": [
+        "novel",
+        "newspaper"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi đang đọc tiểu thuyết trong khi em trai tôi đọc truyện tranh.",
+      "free_required": [
+        [
+          "reading"
+        ],
+        [
+          "novel",
+          "newspaper"
+        ],
+        [
+          "while"
+        ],
+        [
+          "cartoon"
+        ]
+      ],
+      "free_example": "I am reading a novel while my brother is reading a cartoon."
+    },
+    {
+      "id": "g8-u7-p-29",
+      "review": "approved",
+      "level": 1,
+      "text": "I will wait here until you get back.",
+      "meaning_vi": "Mình sẽ đợi ở đây cho đến khi bạn quay lại.",
+      "audio": null,
+      "frame": "I will wait here ___ you get back.",
+      "slot_options": [
+        "until",
+        "till"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình sẽ đợi ở đây cho đến khi bạn quay lại.",
+      "free_required": [
+        [
+          "wait"
+        ],
+        [
+          "until",
+          "till"
+        ],
+        [
+          "get back"
+        ]
+      ],
+      "free_example": "I will wait here until you get back."
+    },
+    {
+      "id": "g8-u7-p-30",
+      "review": "approved",
+      "level": 1,
+      "text": "You can stay with us until you find a suitable house.",
+      "meaning_vi": "Bạn có thể ở với chúng tôi đến khi tìm được căn nhà phù hợp.",
+      "audio": null,
+      "frame": "You can stay with us until you find a ___ house.",
+      "slot_options": [
+        "suitable",
+        "better"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể ở với chúng tôi đến khi tìm được căn nhà phù hợp.",
+      "free_required": [
+        [
+          "stay with us"
+        ],
+        [
+          "until",
+          "till"
+        ],
+        [
+          "suitable",
+          "better"
+        ],
+        [
+          "house"
+        ]
+      ],
+      "free_example": "You can stay with us until you find a suitable house."
+    },
+    {
+      "id": "g8-u7-p-31",
+      "review": "approved",
+      "level": 1,
+      "text": "I went straight to the gym after I left school.",
+      "meaning_vi": "Tôi đến thẳng phòng tập sau khi rời trường.",
+      "audio": null,
+      "frame": "I went straight to the ___ after I left school.",
+      "slot_options": [
+        "gym",
+        "library"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi đến thẳng phòng tập sau khi rời trường.",
+      "free_required": [
+        [
+          "went straight"
+        ],
+        [
+          "gym",
+          "library"
+        ],
+        [
+          "after"
+        ],
+        [
+          "left"
+        ]
+      ],
+      "free_example": "I went straight to the gym after I left school."
+    },
+    {
+      "id": "g8-u7-p-32",
+      "review": "approved",
+      "level": 1,
+      "text": "Don't forget to turn off the lights before you go to bed.",
+      "meaning_vi": "Đừng quên tắt đèn trước khi đi ngủ.",
+      "audio": null,
+      "frame": "Don't forget to turn off the ___ before you go to bed.",
+      "slot_options": [
+        "lights",
+        "TV",
+        "computer"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng quên tắt đèn trước khi đi ngủ.",
+      "free_required": [
+        [
+          "don't forget",
+          "do not forget"
+        ],
+        [
+          "turn off"
+        ],
+        [
+          "lights",
+          "tv",
+          "computer"
+        ],
+        [
+          "before"
+        ]
+      ],
+      "free_example": "Don't forget to turn off the lights before you go to bed."
+    },
+    {
+      "id": "g8-u7-p-33",
+      "review": "approved",
+      "level": 1,
+      "text": "My father taught me how to use a computer before he bought me one.",
+      "meaning_vi": "Bố dạy tôi cách dùng máy tính trước khi mua cho tôi một chiếc.",
+      "audio": null,
+      "frame": "My father taught me how to use a ___ before he bought me one.",
+      "slot_options": [
+        "computer",
+        "camera"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bố dạy tôi cách dùng máy tính trước khi mua cho tôi một chiếc.",
+      "free_required": [
+        [
+          "taught me how to"
+        ],
+        [
+          "computer",
+          "camera"
+        ],
+        [
+          "before"
+        ],
+        [
+          "bought"
+        ]
+      ],
+      "free_example": "My father taught me how to use a computer before he bought me one."
+    },
+    {
+      "id": "g8-u7-p-34",
+      "review": "approved",
+      "level": 1,
+      "text": "As soon as it stops raining, we will clean up the beach.",
+      "meaning_vi": "Ngay khi trời tạnh mưa, chúng tôi sẽ dọn bãi biển.",
+      "audio": null,
+      "frame": "As soon as it stops raining, we will clean up the ___.",
+      "slot_options": [
+        "beach",
+        "park"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ngay khi trời tạnh mưa, chúng tôi sẽ dọn bãi biển.",
+      "free_required": [
+        [
+          "as soon as"
+        ],
+        [
+          "stops raining"
+        ],
+        [
+          "clean up"
+        ],
+        [
+          "beach",
+          "park"
+        ]
+      ],
+      "free_example": "As soon as it stops raining, we will clean up the beach."
+    },
+    {
+      "id": "g8-u7-p-35",
+      "review": "approved",
+      "level": 1,
+      "text": "I will call you as soon as I arrive at the station.",
+      "meaning_vi": "Mình sẽ gọi bạn ngay khi mình đến ga.",
+      "audio": null,
+      "frame": "I will call you as soon as I arrive at the ___.",
+      "slot_options": [
+        "station",
+        "airport"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình sẽ gọi bạn ngay khi mình đến ga.",
+      "free_required": [
+        [
+          "call you"
+        ],
+        [
+          "as soon as"
+        ],
+        [
+          "arrive"
+        ],
+        [
+          "station",
+          "airport"
+        ]
+      ],
+      "free_example": "I will call you as soon as I arrive at the station."
+    },
+    {
+      "id": "g8-u7-p-36",
+      "review": "approved",
+      "level": 1,
+      "text": "What does 'endangered species' mean?",
+      "meaning_vi": "“Endangered species” nghĩa là gì?",
+      "audio": null,
+      "frame": "What does ___ mean?",
+      "slot_options": [
+        "endangered species",
+        "single-use products",
+        "global warming"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: “Endangered species” nghĩa là gì?",
+      "free_required": [
+        [
+          "what does"
+        ],
+        [
+          "endangered species",
+          "single-use products",
+          "global warming"
+        ],
+        [
+          "mean"
+        ]
+      ],
+      "free_example": "What does 'endangered species' mean?"
+    },
+    {
+      "id": "g8-u7-p-37",
+      "review": "approved",
+      "level": 1,
+      "text": "That means they live in their natural habitats, not in zoos.",
+      "meaning_vi": "Nghĩa là chúng sống trong môi trường tự nhiên, không phải trong sở thú.",
+      "audio": null,
+      "frame": "That means they live in ___, not in zoos.",
+      "slot_options": [
+        "their natural habitats",
+        "the forest",
+        "the sea"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nghĩa là chúng sống trong môi trường tự nhiên, không phải trong sở thú.",
+      "free_required": [
+        [
+          "that means"
+        ],
+        [
+          "natural habitats",
+          "forest",
+          "sea"
+        ],
+        [
+          "not in zoos"
+        ]
+      ],
+      "free_example": "That means they live in their natural habitats, not in zoos."
+    },
+    {
+      "id": "g8-u7-p-38",
+      "review": "approved",
+      "level": 1,
+      "text": "Oh, I get it now. Thanks for your help.",
+      "meaning_vi": "À, giờ mình hiểu rồi. Cảm ơn bạn đã giúp.",
+      "audio": null,
+      "frame": "Oh, I get it now. Thanks for your ___.",
+      "slot_options": [
+        "help",
+        "answer"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: À, giờ mình hiểu rồi. Cảm ơn bạn đã giúp.",
+      "free_required": [
+        [
+          "i get it now"
+        ],
+        [
+          "thanks",
+          "thank you"
+        ],
+        [
+          "help",
+          "answer"
+        ]
+      ],
+      "free_example": "Oh, I get it now. Thanks for your help."
+    },
+    {
+      "id": "g8-u7-p-39",
+      "review": "approved",
+      "level": 1,
+      "text": "By picking up litter, you can help protect nature.",
+      "meaning_vi": "Bằng cách nhặt rác, bạn có thể góp phần bảo vệ thiên nhiên.",
+      "audio": null,
+      "frame": "By ___, you can help protect nature.",
+      "slot_options": [
+        "picking up litter",
+        "planting trees",
+        "recycling paper"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bằng cách nhặt rác, bạn có thể góp phần bảo vệ thiên nhiên.",
+      "free_required": [
+        [
+          "picking up litter",
+          "planting trees",
+          "recycling paper"
+        ],
+        [
+          "help protect"
+        ],
+        [
+          "nature"
+        ]
+      ],
+      "free_example": "By picking up litter, you can help protect nature."
+    },
+    {
+      "id": "g8-u7-p-40",
+      "review": "approved",
+      "level": 1,
+      "text": "More than one billion people take part in Earth Day activities.",
+      "meaning_vi": "Hơn một tỉ người tham gia các hoạt động Ngày Trái Đất.",
+      "audio": null,
+      "frame": "More than one billion people ___ in Earth Day activities.",
+      "slot_options": [
+        "take part",
+        "participate"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hơn một tỉ người tham gia các hoạt động Ngày Trái Đất.",
+      "free_required": [
+        [
+          "more than",
+          "over"
+        ],
+        [
+          "billion"
+        ],
+        [
+          "take part",
+          "participate"
+        ],
+        [
+          "earth day"
+        ]
+      ],
+      "free_example": "More than one billion people take part in Earth Day activities."
+    },
+    {
+      "id": "g8-u7-p-41",
+      "review": "approved",
+      "level": 1,
+      "text": "Earth Day is one of the largest movements in the world.",
+      "meaning_vi": "Ngày Trái Đất là một trong những phong trào lớn nhất thế giới.",
+      "audio": null,
+      "frame": "Earth Day is one of the largest ___ in the world.",
+      "slot_options": [
+        "movements",
+        "events"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ngày Trái Đất là một trong những phong trào lớn nhất thế giới.",
+      "free_required": [
+        [
+          "one of the largest"
+        ],
+        [
+          "movements",
+          "events"
+        ]
+      ],
+      "free_example": "Earth Day is one of the largest movements in the world."
+    },
+    {
+      "id": "g8-u7-p-42",
+      "review": "approved",
+      "level": 1,
+      "text": "What do you do on Earth Day?",
+      "meaning_vi": "Bạn làm gì vào Ngày Trái Đất?",
+      "audio": null,
+      "frame": "What do you do on ___?",
+      "slot_options": [
+        "Earth Day",
+        "Sundays"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn làm gì vào Ngày Trái Đất?",
+      "free_required": [
+        [
+          "what do you do"
+        ],
+        [
+          "earth day",
+          "sundays",
+          "sunday"
+        ]
+      ],
+      "free_example": "What do you do on Earth Day?"
+    },
+    {
+      "id": "g8-u7-p-43",
+      "review": "approved",
+      "level": 1,
+      "text": "We help our neighbours clean the streets.",
+      "meaning_vi": "Chúng tôi giúp hàng xóm quét dọn đường phố.",
+      "audio": null,
+      "frame": "We help our neighbours clean the ___.",
+      "slot_options": [
+        "streets",
+        "park"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi giúp hàng xóm quét dọn đường phố.",
+      "free_required": [
+        [
+          "help our neighbours"
+        ],
+        [
+          "clean"
+        ],
+        [
+          "streets",
+          "street",
+          "park"
+        ]
+      ],
+      "free_example": "We help our neighbours clean the streets."
+    },
+    {
+      "id": "g8-u7-p-44",
+      "review": "approved",
+      "level": 1,
+      "text": "The number of national parks is rising all the time.",
+      "meaning_vi": "Số vườn quốc gia đang tăng lên không ngừng.",
+      "audio": null,
+      "frame": "The number of ___ is rising all the time.",
+      "slot_options": [
+        "national parks",
+        "visitors"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Số vườn quốc gia đang tăng lên không ngừng.",
+      "free_required": [
+        [
+          "the number of"
+        ],
+        [
+          "national parks",
+          "visitors"
+        ],
+        [
+          "rising"
+        ]
+      ],
+      "free_example": "The number of national parks is rising all the time."
+    },
+    {
+      "id": "g8-u7-p-45",
+      "review": "approved",
+      "level": 1,
+      "text": "There are more and more national parks in our country.",
+      "meaning_vi": "Nước ta ngày càng có nhiều vườn quốc gia.",
+      "audio": null,
+      "frame": "There are more and more ___ in our country.",
+      "slot_options": [
+        "national parks",
+        "green products"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nước ta ngày càng có nhiều vườn quốc gia.",
+      "free_required": [
+        [
+          "more and more"
+        ],
+        [
+          "national parks",
+          "green products"
+        ],
+        [
+          "country"
+        ]
+      ],
+      "free_example": "There are more and more national parks in our country."
+    },
+    {
+      "id": "g8-u7-p-46",
+      "review": "approved",
+      "level": 1,
+      "text": "Dolphins as well as sea turtles live around the island.",
+      "meaning_vi": "Cá heo cũng như rùa biển sống quanh hòn đảo.",
+      "audio": null,
+      "frame": "Dolphins as well as ___ live around the island.",
+      "slot_options": [
+        "sea turtles",
+        "dugongs"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cá heo cũng như rùa biển sống quanh hòn đảo.",
+      "free_required": [
+        [
+          "dolphins"
+        ],
+        [
+          "as well as"
+        ],
+        [
+          "sea turtles",
+          "dugongs"
+        ],
+        [
+          "island"
+        ]
+      ],
+      "free_example": "Dolphins as well as sea turtles live around the island."
+    },
+    {
+      "id": "g8-u7-p-47",
+      "review": "approved",
+      "level": 1,
+      "text": "National parks play a key role in saving endangered species.",
+      "meaning_vi": "Vườn quốc gia đóng vai trò then chốt trong việc cứu các loài nguy cấp.",
+      "audio": null,
+      "frame": "National parks play a key role in ___.",
+      "slot_options": [
+        "saving endangered species",
+        "protecting the environment"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vườn quốc gia đóng vai trò then chốt trong việc cứu các loài nguy cấp.",
+      "free_required": [
+        [
+          "national parks"
+        ],
+        [
+          "key role"
+        ],
+        [
+          "saving endangered species",
+          "protecting the environment"
+        ]
+      ],
+      "free_example": "National parks play a key role in saving endangered species."
+    },
+    {
+      "id": "g8-u7-p-48",
+      "review": "approved",
+      "level": 1,
+      "text": "A national park is a special area for protecting wildlife.",
+      "meaning_vi": "Vườn quốc gia là khu vực đặc biệt để bảo vệ động, thực vật hoang dã.",
+      "audio": null,
+      "frame": "A national park is a special area for protecting ___.",
+      "slot_options": [
+        "wildlife",
+        "nature",
+        "marine life"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vườn quốc gia là khu vực đặc biệt để bảo vệ động, thực vật hoang dã.",
+      "free_required": [
+        [
+          "national park"
+        ],
+        [
+          "special area"
+        ],
+        [
+          "wildlife",
+          "nature",
+          "marine life"
+        ]
+      ],
+      "free_example": "A national park is a special area for protecting wildlife."
+    },
+    {
+      "id": "g8-u7-p-49",
+      "review": "approved",
+      "level": 1,
+      "text": "The mission of the park is to protect plants and animals.",
+      "meaning_vi": "Sứ mệnh của vườn quốc gia là bảo vệ cây cối và động vật.",
+      "audio": null,
+      "frame": "The mission of the park is to ___ plants and animals.",
+      "slot_options": [
+        "protect",
+        "save"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Sứ mệnh của vườn quốc gia là bảo vệ cây cối và động vật.",
+      "free_required": [
+        [
+          "mission"
+        ],
+        [
+          "is to"
+        ],
+        [
+          "protect",
+          "save"
+        ],
+        [
+          "plants and animals"
+        ]
+      ],
+      "free_example": "The mission of the park is to protect plants and animals."
+    },
+    {
+      "id": "g8-u7-p-50",
+      "review": "approved",
+      "level": 1,
+      "text": "The dugong is an endangered animal, not a dangerous one.",
+      "meaning_vi": "Bò biển là động vật có nguy cơ tuyệt chủng, không phải động vật nguy hiểm.",
+      "audio": null,
+      "frame": "The ___ is an endangered animal, not a dangerous one.",
+      "slot_options": [
+        "dugong",
+        "saola"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bò biển là động vật có nguy cơ tuyệt chủng, không phải động vật nguy hiểm.",
+      "free_required": [
+        [
+          "dugong",
+          "saola"
+        ],
+        [
+          "endangered animal"
+        ],
+        [
+          "dangerous"
+        ]
+      ],
+      "free_example": "The dugong is an endangered animal, not a dangerous one."
+    },
+    {
+      "id": "g8-u7-p-51",
+      "review": "approved",
+      "level": 1,
+      "text": "Where is Vu Quang National Park?",
+      "meaning_vi": "Vườn quốc gia Vũ Quang ở đâu?",
+      "audio": null,
+      "frame": "Where is ___ National Park?",
+      "slot_options": [
+        "Vu Quang",
+        "Con Dao"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vườn quốc gia Vũ Quang ở đâu?",
+      "free_required": [
+        [
+          "where is"
+        ],
+        [
+          "national park"
+        ]
+      ],
+      "free_example": "Where is Vu Quang National Park?"
+    },
+    {
+      "id": "g8-u7-p-52",
+      "review": "approved",
+      "level": 1,
+      "text": "It opened in 2002 and covers about fifty-five thousand hectares.",
+      "meaning_vi": "Vườn mở cửa năm 2002 và rộng khoảng năm mươi lăm nghìn héc-ta.",
+      "audio": null,
+      "frame": "It opened in ___ and covers about fifty-five thousand hectares.",
+      "slot_options": [
+        "2002"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vườn mở cửa năm 2002 và rộng khoảng năm mươi lăm nghìn héc-ta.",
+      "free_required": [
+        [
+          "opened"
+        ],
+        [
+          "2002"
+        ],
+        [
+          "covers"
+        ],
+        [
+          "hectares"
+        ]
+      ],
+      "free_example": "It opened in 2002 and covers about fifty-five thousand hectares."
+    },
+    {
+      "id": "g8-u7-p-53",
+      "review": "approved",
+      "level": 1,
+      "text": "Water pollution has a harmful effect on our health.",
+      "meaning_vi": "Ô nhiễm nước có ảnh hưởng xấu đến sức khỏe của chúng ta.",
+      "audio": null,
+      "frame": "Water pollution has a harmful effect on our ___.",
+      "slot_options": [
+        "health",
+        "life"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ô nhiễm nước có ảnh hưởng xấu đến sức khỏe của chúng ta.",
+      "free_required": [
+        [
+          "water pollution"
+        ],
+        [
+          "harmful effect"
+        ],
+        [
+          "health",
+          "life"
+        ]
+      ],
+      "free_example": "Water pollution has a harmful effect on our health."
+    },
+    {
+      "id": "g8-u7-p-54",
+      "review": "approved",
+      "level": 1,
+      "text": "How many sources of water pollution are there in your area?",
+      "meaning_vi": "Ở khu vực của bạn có bao nhiêu nguồn gây ô nhiễm nước?",
+      "audio": null,
+      "frame": "How many sources of ___ are there in your area?",
+      "slot_options": [
+        "water pollution",
+        "drinking water"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ở khu vực của bạn có bao nhiêu nguồn gây ô nhiễm nước?",
+      "free_required": [
+        [
+          "how many sources"
+        ],
+        [
+          "water pollution",
+          "drinking water"
+        ],
+        [
+          "your area"
+        ]
+      ],
+      "free_example": "How many sources of water pollution are there in your area?"
+    },
+    {
+      "id": "g8-u7-p-55",
+      "review": "approved",
+      "level": 1,
+      "text": "What products can we use to reduce plastic waste?",
+      "meaning_vi": "Chúng ta có thể dùng sản phẩm nào để giảm rác thải nhựa?",
+      "audio": null,
+      "frame": "What products can we use to reduce ___?",
+      "slot_options": [
+        "plastic waste",
+        "water pollution"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta có thể dùng sản phẩm nào để giảm rác thải nhựa?",
+      "free_required": [
+        [
+          "what products"
+        ],
+        [
+          "can we use"
+        ],
+        [
+          "reduce"
+        ],
+        [
+          "plastic waste",
+          "water pollution"
+        ]
+      ],
+      "free_example": "What products can we use to reduce plastic waste?"
+    },
+    {
+      "id": "g8-u7-p-56",
+      "review": "approved",
+      "level": 1,
+      "text": "Our school is organising a drawing contest about the environment.",
+      "meaning_vi": "Trường chúng tôi đang tổ chức cuộc thi vẽ về môi trường.",
+      "audio": null,
+      "frame": "Our school is organising a ___ contest about the environment.",
+      "slot_options": [
+        "drawing",
+        "writing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trường chúng tôi đang tổ chức cuộc thi vẽ về môi trường.",
+      "free_required": [
+        [
+          "organising",
+          "organizing"
+        ],
+        [
+          "drawing",
+          "writing"
+        ],
+        [
+          "contest"
+        ],
+        [
+          "environment"
+        ]
+      ],
+      "free_example": "Our school is organising a drawing contest about the environment."
+    },
+    {
+      "id": "g8-u7-p-57",
+      "review": "approved",
+      "level": 1,
+      "text": "Interested students should contact the head teacher by March 20th.",
+      "meaning_vi": "Học sinh quan tâm nên liên hệ với hiệu trưởng trước ngày 20 tháng 3.",
+      "audio": null,
+      "frame": "Interested students should contact the ___ by March 20th.",
+      "slot_options": [
+        "head teacher",
+        "school"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Học sinh quan tâm nên liên hệ với hiệu trưởng trước ngày 20 tháng 3.",
+      "free_required": [
+        [
+          "interested students"
+        ],
+        [
+          "contact"
+        ],
+        [
+          "head teacher",
+          "school"
+        ],
+        [
+          "march"
+        ]
+      ],
+      "free_example": "Interested students should contact the head teacher by March 20th."
+    },
+    {
+      "id": "g8-u7-p-58",
+      "review": "approved",
+      "level": 1,
+      "text": "If you have any questions about the contest, please contact us.",
+      "meaning_vi": "Nếu bạn có câu hỏi về cuộc thi, vui lòng liên hệ với chúng tôi.",
+      "audio": null,
+      "frame": "If you have any questions about the ___, please contact us.",
+      "slot_options": [
+        "contest",
+        "notice"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nếu bạn có câu hỏi về cuộc thi, vui lòng liên hệ với chúng tôi.",
+      "free_required": [
+        [
+          "if you have any questions"
+        ],
+        [
+          "contest",
+          "notice"
+        ],
+        [
+          "please contact us"
+        ]
+      ],
+      "free_example": "If you have any questions about the contest, please contact us."
+    },
+    {
+      "id": "g8-u7-p-59",
+      "review": "approved",
+      "level": 1,
+      "text": "A good notice is brief but has all the necessary details.",
+      "meaning_vi": "Một thông báo tốt thì ngắn gọn nhưng có đủ các chi tiết cần thiết.",
+      "audio": null,
+      "frame": "A good notice is brief but has all the necessary ___.",
+      "slot_options": [
+        "details",
+        "information"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một thông báo tốt thì ngắn gọn nhưng có đủ các chi tiết cần thiết.",
+      "free_required": [
+        [
+          "notice"
+        ],
+        [
+          "brief"
+        ],
+        [
+          "necessary"
+        ],
+        [
+          "details",
+          "information"
+        ]
+      ],
+      "free_example": "A good notice is brief but has all the necessary details."
+    },
+    {
+      "id": "g8-u7-p-60",
+      "review": "approved",
+      "level": 2,
+      "text": "He climbed the tree to pick some blackberries.",
+      "meaning_vi": "Cậu ấy trèo lên cây để hái quả mâm xôi đen.",
+      "audio": null,
+      "frame": "He climbed the tree to pick some ___.",
+      "slot_options": [
+        "blackberries",
+        "blossoms"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cậu ấy trèo lên cây để hái quả mâm xôi đen.",
+      "free_required": [
+        [
+          "climbed"
+        ],
+        [
+          "tree"
+        ],
+        [
+          "blackberries",
+          "blossoms"
+        ]
+      ],
+      "free_example": "He climbed the tree to pick some blackberries."
+    },
+    {
+      "id": "g8-u7-p-61",
+      "review": "approved",
+      "level": 2,
+      "text": "Don't blame me for your broken clock.",
+      "meaning_vi": "Đừng đổ lỗi cho tôi về chiếc đồng hồ hỏng của bạn.",
+      "audio": null,
+      "frame": "Don't blame me for your broken ___.",
+      "slot_options": [
+        "clock",
+        "ankle"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng đổ lỗi cho tôi về chiếc đồng hồ hỏng của bạn.",
+      "free_required": [
+        [
+          "don't",
+          "do not"
+        ],
+        [
+          "blame me"
+        ],
+        [
+          "broken"
+        ],
+        [
+          "clock",
+          "ankle"
+        ]
+      ],
+      "free_example": "Don't blame me for your broken clock."
+    },
+    {
+      "id": "g8-u7-p-62",
+      "review": "approved",
+      "level": 2,
+      "text": "She posts photos and video clips on her blog.",
+      "meaning_vi": "Cô ấy đăng ảnh và đoạn phim lên blog của mình.",
+      "audio": null,
+      "frame": "She posts photos and ___ on her blog.",
+      "slot_options": [
+        "video clips",
+        "messages"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy đăng ảnh và đoạn phim lên blog của mình.",
+      "free_required": [
+        [
+          "posts"
+        ],
+        [
+          "video clips",
+          "messages"
+        ],
+        [
+          "blog"
+        ]
+      ],
+      "free_example": "She posts photos and video clips on her blog."
+    },
+    {
+      "id": "g8-u7-p-63",
+      "review": "approved",
+      "level": 2,
+      "text": "The blonde girl is buying some pickles.",
+      "meaning_vi": "Cô gái tóc vàng đang mua dưa muối.",
+      "audio": null,
+      "frame": "The blonde girl is buying some ___.",
+      "slot_options": [
+        "pickles",
+        "blackberries"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô gái tóc vàng đang mua dưa muối.",
+      "free_required": [
+        [
+          "blonde"
+        ],
+        [
+          "buying"
+        ],
+        [
+          "pickles",
+          "blackberries"
+        ]
+      ],
+      "free_example": "The blonde girl is buying some pickles."
+    },
+    {
+      "id": "g8-u7-p-64",
+      "review": "approved",
+      "level": 2,
+      "text": "Nomadic people live in close interaction with nature.",
+      "meaning_vi": "Người du mục sống gắn bó với thiên nhiên.",
+      "audio": null,
+      "frame": "Nomadic people live in close interaction with ___.",
+      "slot_options": [
+        "nature",
+        "animals"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Người du mục sống gắn bó với thiên nhiên.",
+      "free_required": [
+        [
+          "nomadic"
+        ],
+        [
+          "interaction with"
+        ],
+        [
+          "nature",
+          "animals"
+        ]
+      ],
+      "free_example": "Nomadic people live in close interaction with nature."
+    },
+    {
+      "id": "g8-u7-p-65",
+      "review": "approved",
+      "level": 2,
+      "text": "My sister works as a volunteer for an animal protection organisation.",
+      "meaning_vi": "Chị tôi làm tình nguyện viên cho một tổ chức bảo vệ động vật.",
+      "audio": null,
+      "frame": "My sister works as a ___ for an animal protection organisation.",
+      "slot_options": [
+        "volunteer",
+        "doctor"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chị tôi làm tình nguyện viên cho một tổ chức bảo vệ động vật.",
+      "free_required": [
+        [
+          "works as"
+        ],
+        [
+          "volunteer",
+          "doctor"
+        ],
+        [
+          "organisation",
+          "organization"
+        ]
+      ],
+      "free_example": "My sister works as a volunteer for an animal protection organisation."
+    },
+    {
+      "id": "g8-u7-p-66",
+      "review": "approved",
+      "level": 2,
+      "text": "Building a new factory here would be environmentally disastrous.",
+      "meaning_vi": "Xây nhà máy mới ở đây sẽ là thảm họa cho môi trường.",
+      "audio": null,
+      "frame": "Building a new ___ here would be environmentally disastrous.",
+      "slot_options": [
+        "factory",
+        "road"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Xây nhà máy mới ở đây sẽ là thảm họa cho môi trường.",
+      "free_required": [
+        [
+          "building"
+        ],
+        [
+          "factory",
+          "road"
+        ],
+        [
+          "would be"
+        ],
+        [
+          "environmentally"
+        ]
+      ],
+      "free_example": "Building a new factory here would be environmentally disastrous."
+    },
+    {
+      "id": "g8-u7-p-67",
+      "review": "approved",
+      "level": 2,
+      "text": "Saving natural resources is of great importance.",
+      "meaning_vi": "Tiết kiệm tài nguyên thiên nhiên có tầm quan trọng lớn.",
+      "audio": null,
+      "frame": "Saving ___ is of great importance.",
+      "slot_options": [
+        "natural resources",
+        "water"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tiết kiệm tài nguyên thiên nhiên có tầm quan trọng lớn.",
+      "free_required": [
+        [
+          "saving"
+        ],
+        [
+          "natural resources",
+          "water"
+        ],
+        [
+          "great importance"
+        ]
+      ],
+      "free_example": "Saving natural resources is of great importance."
+    },
+    {
+      "id": "g8-u7-p-68",
+      "review": "approved",
+      "level": 2,
+      "text": "We need a balance between what humans and animals need.",
+      "meaning_vi": "Chúng ta cần sự cân bằng giữa nhu cầu của con người và động vật.",
+      "audio": null,
+      "frame": "We need a balance between what humans and ___ need.",
+      "slot_options": [
+        "animals",
+        "plants"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta cần sự cân bằng giữa nhu cầu của con người và động vật.",
+      "free_required": [
+        [
+          "balance between"
+        ],
+        [
+          "humans"
+        ],
+        [
+          "animals",
+          "plants"
+        ]
+      ],
+      "free_example": "We need a balance between what humans and animals need."
+    },
+    {
+      "id": "g8-u7-p-69",
+      "review": "approved",
+      "level": 2,
+      "text": "It is unbelievable how fast robots are changing our world.",
+      "meaning_vi": "Thật khó tin rô-bốt đang thay đổi thế giới nhanh thế nào.",
+      "audio": null,
+      "frame": "It is unbelievable how fast ___ are changing our world.",
+      "slot_options": [
+        "robots",
+        "computers"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thật khó tin rô-bốt đang thay đổi thế giới nhanh thế nào.",
+      "free_required": [
+        [
+          "unbelievable"
+        ],
+        [
+          "robots",
+          "computers"
+        ],
+        [
+          "changing"
+        ],
+        [
+          "world"
+        ]
+      ],
+      "free_example": "It is unbelievable how fast robots are changing our world."
+    },
+    {
+      "id": "g8-u7-p-70",
+      "review": "approved",
+      "level": 2,
+      "text": "AI is bringing technological changes to our lives.",
+      "meaning_vi": "Trí tuệ nhân tạo đang mang thay đổi công nghệ đến cuộc sống của chúng ta.",
+      "audio": null,
+      "frame": "AI is bringing ___ to our lives.",
+      "slot_options": [
+        "technological changes",
+        "new problems"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trí tuệ nhân tạo đang mang thay đổi công nghệ đến cuộc sống của chúng ta.",
+      "free_required": [
+        [
+          "bringing"
+        ],
+        [
+          "technological changes",
+          "new problems"
+        ],
+        [
+          "lives",
+          "life"
+        ]
+      ],
+      "free_example": "AI is bringing technological changes to our lives."
+    },
+    {
+      "id": "g8-u7-p-71",
+      "review": "approved",
+      "level": 2,
+      "text": "Polluted water can be treated before it goes into rivers.",
+      "meaning_vi": "Nước ô nhiễm có thể được xử lý trước khi chảy ra sông.",
+      "audio": null,
+      "frame": "Polluted water can be treated before it goes into ___.",
+      "slot_options": [
+        "rivers",
+        "the sea"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nước ô nhiễm có thể được xử lý trước khi chảy ra sông.",
+      "free_required": [
+        [
+          "polluted water"
+        ],
+        [
+          "can be treated"
+        ],
+        [
+          "before"
+        ],
+        [
+          "rivers",
+          "sea"
+        ]
+      ],
+      "free_example": "Polluted water can be treated before it goes into rivers."
+    },
+    {
+      "id": "g8-u7-p-72",
+      "review": "approved",
+      "level": 2,
+      "text": "Planting trees makes the world a better place.",
+      "meaning_vi": "Trồng cây làm cho thế giới tốt đẹp hơn.",
+      "audio": null,
+      "frame": "___ makes the world a better place.",
+      "slot_options": [
+        "Planting trees",
+        "Saving energy"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trồng cây làm cho thế giới tốt đẹp hơn.",
+      "free_required": [
+        [
+          "planting trees",
+          "saving energy"
+        ],
+        [
+          "makes"
+        ],
+        [
+          "better place"
+        ]
+      ],
+      "free_example": "Planting trees makes the world a better place."
+    },
+    {
+      "id": "g8-u7-p-73",
+      "review": "approved",
+      "level": 2,
+      "text": "We were planting trees while our friends were collecting rubbish.",
+      "meaning_vi": "Chúng tôi đang trồng cây trong khi các bạn đang nhặt rác.",
+      "audio": null,
+      "frame": "We were planting trees while our friends were ___.",
+      "slot_options": [
+        "collecting rubbish",
+        "watering flowers"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi đang trồng cây trong khi các bạn đang nhặt rác.",
+      "free_required": [
+        [
+          "were planting"
+        ],
+        [
+          "while"
+        ],
+        [
+          "collecting rubbish",
+          "watering flowers"
+        ]
+      ],
+      "free_example": "We were planting trees while our friends were collecting rubbish."
+    },
+    {
+      "id": "g8-u7-p-74",
+      "review": "approved",
+      "level": 2,
+      "text": "The choir practised for an hour before they went on stage.",
+      "meaning_vi": "Đội hợp xướng tập một tiếng trước khi lên sân khấu.",
+      "audio": null,
+      "frame": "The choir practised for ___ before they went on stage.",
+      "slot_options": [
+        "an hour",
+        "half an hour",
+        "two hours"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đội hợp xướng tập một tiếng trước khi lên sân khấu.",
+      "free_required": [
+        [
+          "practised"
+        ],
+        [
+          "hour",
+          "hours"
+        ],
+        [
+          "before"
+        ],
+        [
+          "stage"
+        ]
+      ],
+      "free_example": "The choir practised for an hour before they went on stage."
+    },
+    {
+      "id": "g8-u7-p-75",
+      "review": "approved",
+      "level": 2,
+      "text": "When the bell rang, everyone ran out of the classroom.",
+      "meaning_vi": "Khi chuông reo, mọi người chạy ra khỏi lớp.",
+      "audio": null,
+      "frame": "When the bell rang, everyone ran out of the ___.",
+      "slot_options": [
+        "classroom",
+        "school"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi chuông reo, mọi người chạy ra khỏi lớp.",
+      "free_required": [
+        [
+          "when"
+        ],
+        [
+          "bell rang"
+        ],
+        [
+          "ran out"
+        ],
+        [
+          "classroom",
+          "school"
+        ]
+      ],
+      "free_example": "When the bell rang, everyone ran out of the classroom."
+    },
+    {
+      "id": "g8-u7-p-76",
+      "review": "approved",
+      "level": 2,
+      "text": "Don't leave until you finish cleaning up this place.",
+      "meaning_vi": "Đừng về khi bạn chưa dọn xong chỗ này.",
+      "audio": null,
+      "frame": "Don't leave until you finish ___ this place.",
+      "slot_options": [
+        "cleaning up",
+        "painting"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng về khi bạn chưa dọn xong chỗ này.",
+      "free_required": [
+        [
+          "don't leave",
+          "do not leave"
+        ],
+        [
+          "until"
+        ],
+        [
+          "finish"
+        ],
+        [
+          "cleaning up",
+          "painting"
+        ]
+      ],
+      "free_example": "Don't leave until you finish cleaning up this place."
+    },
+    {
+      "id": "g8-u7-p-77",
+      "review": "approved",
+      "level": 2,
+      "text": "Whenever my sister makes a mess, she has to weed the garden.",
+      "meaning_vi": "Hễ em gái tôi bày bừa là em phải nhổ cỏ vườn.",
+      "audio": null,
+      "frame": "Whenever my sister makes a mess, she has to ___.",
+      "slot_options": [
+        "weed the garden",
+        "clean the house"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hễ em gái tôi bày bừa là em phải nhổ cỏ vườn.",
+      "free_required": [
+        [
+          "whenever"
+        ],
+        [
+          "makes a mess"
+        ],
+        [
+          "weed the garden",
+          "clean the house"
+        ]
+      ],
+      "free_example": "Whenever my sister makes a mess, she has to weed the garden."
+    },
+    {
+      "id": "g8-u7-p-78",
+      "review": "approved",
+      "level": 2,
+      "text": "Wherever you go, you should keep the place clean.",
+      "meaning_vi": "Dù đi đâu, bạn cũng nên giữ nơi đó sạch sẽ.",
+      "audio": null,
+      "frame": "Wherever you go, you should keep the ___ clean.",
+      "slot_options": [
+        "place",
+        "beach"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Dù đi đâu, bạn cũng nên giữ nơi đó sạch sẽ.",
+      "free_required": [
+        [
+          "wherever you go"
+        ],
+        [
+          "keep"
+        ],
+        [
+          "place",
+          "beach"
+        ],
+        [
+          "clean"
+        ]
+      ],
+      "free_example": "Wherever you go, you should keep the place clean."
+    },
+    {
+      "id": "g8-u7-p-79",
+      "review": "approved",
+      "level": 2,
+      "text": "While I was watering the flowers, it started to rain.",
+      "meaning_vi": "Khi tôi đang tưới hoa thì trời bắt đầu mưa.",
+      "audio": null,
+      "frame": "While I was ___, it started to rain.",
+      "slot_options": [
+        "watering the flowers",
+        "planting trees"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi tôi đang tưới hoa thì trời bắt đầu mưa.",
+      "free_required": [
+        [
+          "while"
+        ],
+        [
+          "was"
+        ],
+        [
+          "watering the flowers",
+          "planting trees"
+        ],
+        [
+          "rain"
+        ]
+      ],
+      "free_example": "While I was watering the flowers, it started to rain."
+    },
+    {
+      "id": "g8-u7-p-80",
+      "review": "approved",
+      "level": 2,
+      "text": "We had a hard time finding our hotel when we arrived.",
+      "meaning_vi": "Chúng tôi rất vất vả tìm khách sạn khi vừa đến nơi.",
+      "audio": null,
+      "frame": "We had a hard time finding our ___ when we arrived.",
+      "slot_options": [
+        "hotel",
+        "campsite"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi rất vất vả tìm khách sạn khi vừa đến nơi.",
+      "free_required": [
+        [
+          "had a hard time"
+        ],
+        [
+          "finding"
+        ],
+        [
+          "hotel",
+          "campsite"
+        ],
+        [
+          "when"
+        ]
+      ],
+      "free_example": "We had a hard time finding our hotel when we arrived."
+    },
+    {
+      "id": "g8-u7-p-81",
+      "review": "approved",
+      "level": 2,
+      "text": "We were impressed by the beautiful buildings in London.",
+      "meaning_vi": "Chúng tôi rất ấn tượng với những tòa nhà đẹp ở London.",
+      "audio": null,
+      "frame": "We were impressed by the beautiful ___ in London.",
+      "slot_options": [
+        "buildings",
+        "parks"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi rất ấn tượng với những tòa nhà đẹp ở London.",
+      "free_required": [
+        [
+          "were impressed by"
+        ],
+        [
+          "buildings",
+          "parks"
+        ]
+      ],
+      "free_example": "We were impressed by the beautiful buildings in London."
+    },
+    {
+      "id": "g8-u7-p-82",
+      "review": "approved",
+      "level": 2,
+      "text": "If the temperature keeps rising, the ice caps will melt.",
+      "meaning_vi": "Nếu nhiệt độ cứ tăng, các chỏm băng sẽ tan.",
+      "audio": null,
+      "frame": "If the temperature keeps rising, the ___ will melt.",
+      "slot_options": [
+        "ice caps",
+        "ice"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nếu nhiệt độ cứ tăng, các chỏm băng sẽ tan.",
+      "free_required": [
+        [
+          "if"
+        ],
+        [
+          "temperature"
+        ],
+        [
+          "keeps rising"
+        ],
+        [
+          "melt"
+        ]
+      ],
+      "free_example": "If the temperature keeps rising, the ice caps will melt."
+    },
+    {
+      "id": "g8-u7-p-83",
+      "review": "approved",
+      "level": 2,
+      "text": "Because of air pollution, bicycles may replace cars some day.",
+      "meaning_vi": "Vì ô nhiễm không khí, một ngày nào đó xe đạp có thể thay ô tô.",
+      "audio": null,
+      "frame": "Because of ___, bicycles may replace cars some day.",
+      "slot_options": [
+        "air pollution",
+        "smog"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì ô nhiễm không khí, một ngày nào đó xe đạp có thể thay ô tô.",
+      "free_required": [
+        [
+          "because of"
+        ],
+        [
+          "air pollution",
+          "smog"
+        ],
+        [
+          "may replace"
+        ]
+      ],
+      "free_example": "Because of air pollution, bicycles may replace cars some day."
+    },
+    {
+      "id": "g8-u7-p-84",
+      "review": "approved",
+      "level": 2,
+      "text": "Many people think that global warming will cause serious problems.",
+      "meaning_vi": "Nhiều người nghĩ sự nóng lên toàn cầu sẽ gây ra vấn đề nghiêm trọng.",
+      "audio": null,
+      "frame": "Many people think that ___ will cause serious problems.",
+      "slot_options": [
+        "global warming",
+        "climate change"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhiều người nghĩ sự nóng lên toàn cầu sẽ gây ra vấn đề nghiêm trọng.",
+      "free_required": [
+        [
+          "think that"
+        ],
+        [
+          "global warming",
+          "climate change"
+        ],
+        [
+          "will cause"
+        ]
+      ],
+      "free_example": "Many people think that global warming will cause serious problems."
+    },
+    {
+      "id": "g8-u7-p-85",
+      "review": "approved",
+      "level": 2,
+      "text": "We saw many beautiful birds while we were fishing.",
+      "meaning_vi": "Chúng tôi thấy nhiều chim đẹp khi đang câu cá.",
+      "audio": null,
+      "frame": "We saw many beautiful birds while we were ___.",
+      "slot_options": [
+        "fishing",
+        "walking"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi thấy nhiều chim đẹp khi đang câu cá.",
+      "free_required": [
+        [
+          "saw"
+        ],
+        [
+          "birds"
+        ],
+        [
+          "while"
+        ],
+        [
+          "fishing",
+          "walking"
+        ]
+      ],
+      "free_example": "We saw many beautiful birds while we were fishing."
+    },
+    {
+      "id": "g8-u7-p-86",
+      "review": "approved",
+      "level": 2,
+      "text": "The environment won't help us if we disturb it.",
+      "meaning_vi": "Môi trường sẽ không giúp ta nếu ta phá rối nó.",
+      "audio": null,
+      "frame": "The environment won't help us if we ___ it.",
+      "slot_options": [
+        "disturb",
+        "destroy"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Môi trường sẽ không giúp ta nếu ta phá rối nó.",
+      "free_required": [
+        [
+          "won't",
+          "will not"
+        ],
+        [
+          "help us"
+        ],
+        [
+          "if"
+        ],
+        [
+          "disturb",
+          "destroy"
+        ]
+      ],
+      "free_example": "The environment won't help us if we disturb it."
+    },
+    {
+      "id": "g8-u7-p-87",
+      "review": "approved",
+      "level": 2,
+      "text": "We should avoid buying things we do not need.",
+      "meaning_vi": "Chúng ta nên tránh mua những thứ không cần.",
+      "audio": null,
+      "frame": "We should avoid buying ___ we do not need.",
+      "slot_options": [
+        "things",
+        "clothes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ta nên tránh mua những thứ không cần.",
+      "free_required": [
+        [
+          "avoid buying"
+        ],
+        [
+          "things",
+          "clothes"
+        ],
+        [
+          "need"
+        ]
+      ],
+      "free_example": "We should avoid buying things we do not need."
+    },
+    {
+      "id": "g8-u7-p-88",
+      "review": "approved",
+      "level": 2,
+      "text": "London is much cleaner than it was in the past.",
+      "meaning_vi": "London sạch hơn nhiều so với trước đây.",
+      "audio": null,
+      "frame": "London is much ___ than it was in the past.",
+      "slot_options": [
+        "cleaner",
+        "bigger"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: London sạch hơn nhiều so với trước đây.",
+      "free_required": [
+        [
+          "london"
+        ],
+        [
+          "much"
+        ],
+        [
+          "cleaner",
+          "bigger"
+        ],
+        [
+          "than"
+        ]
+      ],
+      "free_example": "London is much cleaner than it was in the past."
+    },
+    {
+      "id": "g8-u7-p-89",
+      "review": "approved",
+      "level": 2,
+      "text": "Some cities have bicycle lanes, so many people cycle to work.",
+      "meaning_vi": "Vài thành phố có làn xe đạp nên nhiều người đạp xe đi làm.",
+      "audio": null,
+      "frame": "Some cities have ___, so many people cycle to work.",
+      "slot_options": [
+        "bicycle lanes",
+        "bike lanes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vài thành phố có làn xe đạp nên nhiều người đạp xe đi làm.",
+      "free_required": [
+        [
+          "bicycle lanes",
+          "bike lanes"
+        ],
+        [
+          "so"
+        ],
+        [
+          "cycle to work"
+        ]
+      ],
+      "free_example": "Some cities have bicycle lanes, so many people cycle to work."
+    },
+    {
+      "id": "g8-u7-p-90",
+      "review": "approved",
+      "level": 2,
+      "text": "There was little wind; as a result, pollution increased.",
+      "meaning_vi": "Trời ít gió; vì vậy ô nhiễm tăng lên.",
+      "audio": null,
+      "frame": "There was little ___; as a result, pollution increased.",
+      "slot_options": [
+        "wind",
+        "rain"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trời ít gió; vì vậy ô nhiễm tăng lên.",
+      "free_required": [
+        [
+          "little"
+        ],
+        [
+          "wind",
+          "rain"
+        ],
+        [
+          "as a result"
+        ],
+        [
+          "increased"
+        ]
+      ],
+      "free_example": "There was little wind; as a result, pollution increased."
+    },
+    {
+      "id": "g8-u7-p-91",
+      "review": "approved",
+      "level": 2,
+      "text": "The glass keeps the heat from escaping.",
+      "meaning_vi": "Lớp kính giữ cho hơi nóng không thoát ra.",
+      "audio": null,
+      "frame": "The ___ keeps the heat from escaping.",
+      "slot_options": [
+        "glass",
+        "roof"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lớp kính giữ cho hơi nóng không thoát ra.",
+      "free_required": [
+        [
+          "glass",
+          "roof"
+        ],
+        [
+          "keeps"
+        ],
+        [
+          "heat"
+        ],
+        [
+          "escaping"
+        ]
+      ],
+      "free_example": "The glass keeps the heat from escaping."
+    },
+    {
+      "id": "g8-u7-p-92",
+      "review": "approved",
+      "level": 2,
+      "text": "The Earth is surrounded by a blanket of gases.",
+      "meaning_vi": "Trái Đất được bao quanh bởi một lớp khí.",
+      "audio": null,
+      "frame": "The Earth is surrounded by a blanket of ___.",
+      "slot_options": [
+        "gases",
+        "air"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trái Đất được bao quanh bởi một lớp khí.",
+      "free_required": [
+        [
+          "earth"
+        ],
+        [
+          "surrounded by"
+        ],
+        [
+          "gases",
+          "air"
+        ]
+      ],
+      "free_example": "The Earth is surrounded by a blanket of gases."
+    },
+    {
+      "id": "g8-u7-p-93",
+      "review": "approved",
+      "level": 2,
+      "text": "Some places will become too hot to live in.",
+      "meaning_vi": "Một số nơi sẽ trở nên quá nóng, không thể sống được.",
+      "audio": null,
+      "frame": "Some places will become too ___ to live in.",
+      "slot_options": [
+        "hot",
+        "dry"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một số nơi sẽ trở nên quá nóng, không thể sống được.",
+      "free_required": [
+        [
+          "will become"
+        ],
+        [
+          "too"
+        ],
+        [
+          "hot",
+          "dry"
+        ],
+        [
+          "to live in"
+        ]
+      ],
+      "free_example": "Some places will become too hot to live in."
+    },
+    {
+      "id": "g8-u7-p-94",
+      "review": "approved",
+      "level": 2,
+      "text": "That is why we must stop the greenhouse effect.",
+      "meaning_vi": "Đó là lý do chúng ta phải chặn hiệu ứng nhà kính.",
+      "audio": null,
+      "frame": "That is why we must stop the ___.",
+      "slot_options": [
+        "greenhouse effect",
+        "smog"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đó là lý do chúng ta phải chặn hiệu ứng nhà kính.",
+      "free_required": [
+        [
+          "that is why"
+        ],
+        [
+          "must stop"
+        ],
+        [
+          "greenhouse effect",
+          "smog"
+        ]
+      ],
+      "free_example": "That is why we must stop the greenhouse effect."
+    },
+    {
+      "id": "g8-u7-p-95",
+      "review": "approved",
+      "level": 2,
+      "text": "Forests are being cut down to make way for farms.",
+      "meaning_vi": "Rừng đang bị chặt để lấy chỗ làm nông trại.",
+      "audio": null,
+      "frame": "Forests are being cut down to make way for ___.",
+      "slot_options": [
+        "farms",
+        "houses"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Rừng đang bị chặt để lấy chỗ làm nông trại.",
+      "free_required": [
+        [
+          "are being cut down"
+        ],
+        [
+          "make way for"
+        ],
+        [
+          "farms",
+          "houses"
+        ]
+      ],
+      "free_example": "Forests are being cut down to make way for farms."
+    },
+    {
+      "id": "g8-u7-p-96",
+      "review": "approved",
+      "level": 2,
+      "text": "Many plants and insects are in danger of extinction.",
+      "meaning_vi": "Nhiều loài cây và côn trùng có nguy cơ tuyệt chủng.",
+      "audio": null,
+      "frame": "Many plants and ___ are in danger of extinction.",
+      "slot_options": [
+        "insects",
+        "animals"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhiều loài cây và côn trùng có nguy cơ tuyệt chủng.",
+      "free_required": [
+        [
+          "insects",
+          "animals"
+        ],
+        [
+          "in danger of"
+        ],
+        [
+          "extinction"
+        ]
+      ],
+      "free_example": "Many plants and insects are in danger of extinction."
+    },
+    {
+      "id": "g8-u7-p-97",
+      "review": "approved",
+      "level": 2,
+      "text": "Many species will become extinct unless we protect their habitats.",
+      "meaning_vi": "Nhiều loài sẽ tuyệt chủng nếu ta không bảo vệ môi trường sống của chúng.",
+      "audio": null,
+      "frame": "Many species will become extinct unless we protect ___.",
+      "slot_options": [
+        "their habitats",
+        "the forest"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhiều loài sẽ tuyệt chủng nếu ta không bảo vệ môi trường sống của chúng.",
+      "free_required": [
+        [
+          "species"
+        ],
+        [
+          "become extinct"
+        ],
+        [
+          "unless"
+        ],
+        [
+          "their habitats",
+          "forest"
+        ]
+      ],
+      "free_example": "Many species will become extinct unless we protect their habitats."
+    },
+    {
+      "id": "g8-u7-p-98",
+      "review": "approved",
+      "level": 2,
+      "text": "A fire started as soon as the boys left the campsite.",
+      "meaning_vi": "Đám cháy bùng lên ngay khi các cậu bé rời khu cắm trại.",
+      "audio": null,
+      "frame": "A fire started as soon as the boys left the ___.",
+      "slot_options": [
+        "campsite",
+        "forest"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đám cháy bùng lên ngay khi các cậu bé rời khu cắm trại.",
+      "free_required": [
+        [
+          "fire started"
+        ],
+        [
+          "as soon as"
+        ],
+        [
+          "left"
+        ],
+        [
+          "campsite",
+          "forest"
+        ]
+      ],
+      "free_example": "A fire started as soon as the boys left the campsite."
+    },
+    {
+      "id": "g8-u7-p-99",
+      "review": "approved",
+      "level": 2,
+      "text": "It was not until midnight that the noise stopped.",
+      "meaning_vi": "Mãi đến nửa đêm tiếng ồn mới dứt.",
+      "audio": null,
+      "frame": "It was not until midnight that the ___ stopped.",
+      "slot_options": [
+        "noise",
+        "rain"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mãi đến nửa đêm tiếng ồn mới dứt.",
+      "free_required": [
+        [
+          "was not until midnight"
+        ],
+        [
+          "noise",
+          "rain"
+        ],
+        [
+          "stopped"
+        ]
+      ],
+      "free_example": "It was not until midnight that the noise stopped."
+    },
+    {
+      "id": "g8-u7-p-100",
+      "review": "approved",
+      "level": 2,
+      "text": "After travelling across India, they flew to Japan.",
+      "meaning_vi": "Sau khi đi khắp Ấn Độ, họ bay sang Nhật Bản.",
+      "audio": null,
+      "frame": "After travelling across India, they flew to ___.",
+      "slot_options": [
+        "Japan",
+        "Thailand"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Sau khi đi khắp Ấn Độ, họ bay sang Nhật Bản.",
+      "free_required": [
+        [
+          "after"
+        ],
+        [
+          "travelling",
+          "traveling"
+        ],
+        [
+          "flew"
+        ],
+        [
+          "japan",
+          "thailand"
+        ]
+      ],
+      "free_example": "After travelling across India, they flew to Japan."
+    },
+    {
+      "id": "g8-u7-p-101",
+      "review": "approved",
+      "level": 2,
+      "text": "To help protect the environment, my father cycles to work.",
+      "meaning_vi": "Để góp phần bảo vệ môi trường, bố tôi đạp xe đi làm.",
+      "audio": null,
+      "frame": "To help protect the environment, my father ___.",
+      "slot_options": [
+        "cycles to work",
+        "saves water"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Để góp phần bảo vệ môi trường, bố tôi đạp xe đi làm.",
+      "free_required": [
+        [
+          "protect the environment"
+        ],
+        [
+          "my father"
+        ],
+        [
+          "cycles to work",
+          "saves water"
+        ]
+      ],
+      "free_example": "To help protect the environment, my father cycles to work."
+    },
+    {
+      "id": "g8-u7-p-102",
+      "review": "approved",
+      "level": 2,
+      "text": "Cuc Phuong is Viet Nam's first national park.",
+      "meaning_vi": "Cúc Phương là vườn quốc gia đầu tiên của Việt Nam.",
+      "audio": null,
+      "frame": "Cuc Phuong is Viet Nam's ___ national park.",
+      "slot_options": [
+        "first",
+        "oldest"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cúc Phương là vườn quốc gia đầu tiên của Việt Nam.",
+      "free_required": [
+        [
+          "first",
+          "oldest"
+        ],
+        [
+          "national park"
+        ]
+      ],
+      "free_example": "Cuc Phuong is Viet Nam's first national park."
+    },
+    {
+      "id": "g8-u7-p-103",
+      "review": "approved",
+      "level": 3,
+      "text": "My father always plays with me even though he is busy.",
+      "meaning_vi": "Bố luôn chơi với tôi dù bố bận.",
+      "audio": null,
+      "frame": "My father always plays with me even though he is ___.",
+      "slot_options": [
+        "busy",
+        "tired"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bố luôn chơi với tôi dù bố bận.",
+      "free_required": [
+        [
+          "always"
+        ],
+        [
+          "even though"
+        ],
+        [
+          "busy",
+          "tired"
+        ]
+      ],
+      "free_example": "My father always plays with me even though he is busy."
+    },
+    {
+      "id": "g8-u7-p-104",
+      "review": "approved",
+      "level": 3,
+      "text": "As I was walking home, it began to rain.",
+      "meaning_vi": "Khi tôi đang đi bộ về nhà thì trời bắt đầu mưa.",
+      "audio": null,
+      "frame": "As I was ___, it began to rain.",
+      "slot_options": [
+        "walking home",
+        "watering the plants"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi tôi đang đi bộ về nhà thì trời bắt đầu mưa.",
+      "free_required": [
+        [
+          "as"
+        ],
+        [
+          "was"
+        ],
+        [
+          "walking home",
+          "watering the plants"
+        ],
+        [
+          "rain"
+        ]
+      ],
+      "free_example": "As I was walking home, it began to rain."
+    },
+    {
+      "id": "g8-u7-p-105",
+      "review": "approved",
+      "level": 3,
+      "text": "We were having dinner when our aunt came.",
+      "meaning_vi": "Chúng tôi đang ăn tối thì dì đến.",
+      "audio": null,
+      "frame": "We were ___ when our aunt came.",
+      "slot_options": [
+        "having dinner",
+        "watching TV"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi đang ăn tối thì dì đến.",
+      "free_required": [
+        [
+          "were"
+        ],
+        [
+          "having dinner",
+          "watching tv"
+        ],
+        [
+          "when"
+        ],
+        [
+          "came"
+        ]
+      ],
+      "free_example": "We were having dinner when our aunt came."
+    },
+    {
+      "id": "g8-u7-p-106",
+      "review": "approved",
+      "level": 3,
+      "text": "She has played the piano since she was seven.",
+      "meaning_vi": "Cô ấy chơi piano từ khi bảy tuổi.",
+      "audio": null,
+      "frame": "She has ___ since she was seven.",
+      "slot_options": [
+        "played the piano",
+        "learned English"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy chơi piano từ khi bảy tuổi.",
+      "free_required": [
+        [
+          "has"
+        ],
+        [
+          "played the piano",
+          "learned english"
+        ],
+        [
+          "since"
+        ],
+        [
+          "seven"
+        ]
+      ],
+      "free_example": "She has played the piano since she was seven."
+    },
+    {
+      "id": "g8-u7-p-107",
+      "review": "approved",
+      "level": 3,
+      "text": "I haven't seen Linda since she left school.",
+      "meaning_vi": "Tôi chưa gặp lại Linda từ khi bạn ấy ra trường.",
+      "audio": null,
+      "frame": "I haven't seen Linda since she ___.",
+      "slot_options": [
+        "left school",
+        "moved to London"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi chưa gặp lại Linda từ khi bạn ấy ra trường.",
+      "free_required": [
+        [
+          "haven't seen",
+          "have not seen"
+        ],
+        [
+          "since"
+        ],
+        [
+          "left school",
+          "moved to london"
+        ]
+      ],
+      "free_example": "I haven't seen Linda since she left school."
+    },
+    {
+      "id": "g8-u7-p-108",
+      "review": "approved",
+      "level": 3,
+      "text": "Ever since I was a child, I have been afraid of dogs.",
+      "meaning_vi": "Từ khi còn nhỏ, tôi đã sợ chó.",
+      "audio": null,
+      "frame": "Ever since I was a child, I have been afraid of ___.",
+      "slot_options": [
+        "dogs",
+        "snakes"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Từ khi còn nhỏ, tôi đã sợ chó.",
+      "free_required": [
+        [
+          "ever since"
+        ],
+        [
+          "child"
+        ],
+        [
+          "have been afraid of"
+        ],
+        [
+          "dogs",
+          "snakes"
+        ]
+      ],
+      "free_example": "Ever since I was a child, I have been afraid of dogs."
+    },
+    {
+      "id": "g8-u7-p-109",
+      "review": "approved",
+      "level": 3,
+      "text": "By the time we arrived, the bus had already left.",
+      "meaning_vi": "Khi chúng tôi đến thì xe buýt đã chạy rồi.",
+      "audio": null,
+      "frame": "By the time we arrived, the ___ had already left.",
+      "slot_options": [
+        "bus",
+        "train"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi chúng tôi đến thì xe buýt đã chạy rồi.",
+      "free_required": [
+        [
+          "by the time"
+        ],
+        [
+          "arrived"
+        ],
+        [
+          "bus",
+          "train"
+        ],
+        [
+          "had already left"
+        ]
+      ],
+      "free_example": "By the time we arrived, the bus had already left."
+    },
+    {
+      "id": "g8-u7-p-110",
+      "review": "approved",
+      "level": 3,
+      "text": "She got a job after she had finished university.",
+      "meaning_vi": "Cô ấy có việc làm sau khi học xong đại học.",
+      "audio": null,
+      "frame": "She got a job after she had finished ___.",
+      "slot_options": [
+        "university",
+        "school"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy có việc làm sau khi học xong đại học.",
+      "free_required": [
+        [
+          "got a job"
+        ],
+        [
+          "after"
+        ],
+        [
+          "had finished"
+        ],
+        [
+          "university",
+          "school"
+        ]
+      ],
+      "free_example": "She got a job after she had finished university."
+    },
+    {
+      "id": "g8-u7-p-111",
+      "review": "approved",
+      "level": 3,
+      "text": "He had explained everything before we started our work.",
+      "meaning_vi": "Anh ấy đã giải thích mọi thứ trước khi chúng tôi bắt đầu làm.",
+      "audio": null,
+      "frame": "He had explained everything before we started our ___.",
+      "slot_options": [
+        "work",
+        "test"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Anh ấy đã giải thích mọi thứ trước khi chúng tôi bắt đầu làm.",
+      "free_required": [
+        [
+          "had explained"
+        ],
+        [
+          "before"
+        ],
+        [
+          "started"
+        ],
+        [
+          "work",
+          "test"
+        ]
+      ],
+      "free_example": "He had explained everything before we started our work."
+    },
+    {
+      "id": "g8-u7-p-112",
+      "review": "approved",
+      "level": 3,
+      "text": "I will go to bed after I have finished my homework.",
+      "meaning_vi": "Tôi sẽ đi ngủ sau khi làm xong bài tập.",
+      "audio": null,
+      "frame": "I will ___ after I have finished my homework.",
+      "slot_options": [
+        "go to bed",
+        "call you"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi sẽ đi ngủ sau khi làm xong bài tập.",
+      "free_required": [
+        [
+          "will"
+        ],
+        [
+          "go to bed",
+          "call you"
+        ],
+        [
+          "after"
+        ],
+        [
+          "have finished"
+        ]
+      ],
+      "free_example": "I will go to bed after I have finished my homework."
+    },
+    {
+      "id": "g8-u7-p-113",
+      "review": "approved",
+      "level": 3,
+      "text": "When John comes, we will give him your letter.",
+      "meaning_vi": "Khi John đến, chúng tôi sẽ đưa thư của bạn cho anh ấy.",
+      "audio": null,
+      "frame": "When John comes, we will give him your ___.",
+      "slot_options": [
+        "letter",
+        "gift"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi John đến, chúng tôi sẽ đưa thư của bạn cho anh ấy.",
+      "free_required": [
+        [
+          "when"
+        ],
+        [
+          "comes"
+        ],
+        [
+          "will give"
+        ],
+        [
+          "letter",
+          "gift"
+        ]
+      ],
+      "free_example": "When John comes, we will give him your letter."
+    },
+    {
+      "id": "g8-u7-p-114",
+      "review": "approved",
+      "level": 3,
+      "text": "I am going to wait here until Jessica comes back.",
+      "meaning_vi": "Tôi sẽ đợi ở đây cho đến khi Jessica quay lại.",
+      "audio": null,
+      "frame": "I am going to wait here until Jessica ___.",
+      "slot_options": [
+        "comes back",
+        "calls me"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tôi sẽ đợi ở đây cho đến khi Jessica quay lại.",
+      "free_required": [
+        [
+          "going to wait"
+        ],
+        [
+          "until"
+        ],
+        [
+          "comes back",
+          "calls me"
+        ]
+      ],
+      "free_example": "I am going to wait here until Jessica comes back."
+    },
+    {
+      "id": "g8-u7-p-115",
+      "review": "approved",
+      "level": 3,
+      "text": "By the time he comes, we will have left.",
+      "meaning_vi": "Trước lúc anh ấy đến, chúng tôi đã đi rồi.",
+      "audio": null,
+      "frame": "By the time he comes, we will have ___.",
+      "slot_options": [
+        "left",
+        "finished"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trước lúc anh ấy đến, chúng tôi đã đi rồi.",
+      "free_required": [
+        [
+          "by the time"
+        ],
+        [
+          "comes"
+        ],
+        [
+          "will have"
+        ],
+        [
+          "left",
+          "finished"
+        ]
+      ],
+      "free_example": "By the time he comes, we will have left."
+    },
+    {
+      "id": "g8-u7-p-116",
+      "review": "approved",
+      "level": 3,
+      "text": "Once you finish the housework, you can go out.",
+      "meaning_vi": "Ngay khi xong việc nhà, bạn có thể đi chơi.",
+      "audio": null,
+      "frame": "Once you finish the ___, you can go out.",
+      "slot_options": [
+        "housework",
+        "report"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ngay khi xong việc nhà, bạn có thể đi chơi.",
+      "free_required": [
+        [
+          "once"
+        ],
+        [
+          "finish"
+        ],
+        [
+          "housework",
+          "report"
+        ],
+        [
+          "go out"
+        ]
+      ],
+      "free_example": "Once you finish the housework, you can go out."
+    },
+    {
+      "id": "g8-u7-p-117",
+      "review": "approved",
+      "level": 3,
+      "text": "I will never forget this trip as long as I live.",
+      "meaning_vi": "Chừng nào còn sống, tôi sẽ không bao giờ quên chuyến đi này.",
+      "audio": null,
+      "frame": "I will never forget this ___ as long as I live.",
+      "slot_options": [
+        "trip",
+        "day"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chừng nào còn sống, tôi sẽ không bao giờ quên chuyến đi này.",
+      "free_required": [
+        [
+          "never forget"
+        ],
+        [
+          "trip",
+          "day"
+        ],
+        [
+          "as long as",
+          "so long as"
+        ],
+        [
+          "live"
+        ]
+      ],
+      "free_example": "I will never forget this trip as long as I live."
+    },
+    {
+      "id": "g8-u7-p-118",
+      "review": "approved",
+      "level": 3,
+      "text": "The next time I go to Ha Noi, I am going to visit a museum.",
+      "meaning_vi": "Lần tới ra Hà Nội, tôi sẽ đi thăm một bảo tàng.",
+      "audio": null,
+      "frame": "The next time I go to Ha Noi, I am going to visit ___.",
+      "slot_options": [
+        "a museum",
+        "my friend"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Lần tới ra Hà Nội, tôi sẽ đi thăm một bảo tàng.",
+      "free_required": [
+        [
+          "next time"
+        ],
+        [
+          "going to visit"
+        ],
+        [
+          "museum",
+          "my friend"
+        ]
+      ],
+      "free_example": "The next time I go to Ha Noi, I am going to visit a museum."
+    },
+    {
+      "id": "g8-u7-p-119",
+      "review": "approved",
+      "level": 3,
+      "text": "When Dad gets home, the children will be playing in the yard.",
+      "meaning_vi": "Khi bố về đến nhà, bọn trẻ sẽ đang chơi ngoài sân.",
+      "audio": null,
+      "frame": "When Dad gets home, the children will be playing in the ___.",
+      "slot_options": [
+        "yard",
+        "garden"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi bố về đến nhà, bọn trẻ sẽ đang chơi ngoài sân.",
+      "free_required": [
+        [
+          "when"
+        ],
+        [
+          "gets home"
+        ],
+        [
+          "will be playing"
+        ],
+        [
+          "yard",
+          "garden"
+        ]
+      ],
+      "free_example": "When Dad gets home, the children will be playing in the yard."
+    },
+    {
+      "id": "g8-u7-p-120",
+      "review": "approved",
+      "level": 3,
+      "text": "Just as she got home, the phone rang.",
+      "meaning_vi": "Cô ấy vừa về đến nhà thì điện thoại reo.",
+      "audio": null,
+      "frame": "Just as she got home, the ___ rang.",
+      "slot_options": [
+        "phone",
+        "bell"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cô ấy vừa về đến nhà thì điện thoại reo.",
+      "free_required": [
+        [
+          "just as"
+        ],
+        [
+          "got home"
+        ],
+        [
+          "phone",
+          "bell"
+        ],
+        [
+          "rang"
+        ]
+      ],
+      "free_example": "Just as she got home, the phone rang."
+    },
+    {
+      "id": "g8-u7-p-121",
+      "review": "approved",
+      "level": 3,
+      "text": "While walking home from work, I saw an old friend.",
+      "meaning_vi": "Khi đi bộ từ chỗ làm về, tôi gặp một người bạn cũ.",
+      "audio": null,
+      "frame": "While walking home from ___, I saw an old friend.",
+      "slot_options": [
+        "work",
+        "school"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi đi bộ từ chỗ làm về, tôi gặp một người bạn cũ.",
+      "free_required": [
+        [
+          "while walking home"
+        ],
+        [
+          "work",
+          "school"
+        ],
+        [
+          "saw"
+        ],
+        [
+          "friend"
+        ]
+      ],
+      "free_example": "While walking home from work, I saw an old friend."
+    },
+    {
+      "id": "g8-u7-p-122",
+      "review": "approved",
+      "level": 3,
+      "text": "Before leaving the house, I turned off all the lights.",
+      "meaning_vi": "Trước khi ra khỏi nhà, tôi tắt hết đèn.",
+      "audio": null,
+      "frame": "Before leaving the house, I turned off all the ___.",
+      "slot_options": [
+        "lights",
+        "devices"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trước khi ra khỏi nhà, tôi tắt hết đèn.",
+      "free_required": [
+        [
+          "before leaving"
+        ],
+        [
+          "turned off"
+        ],
+        [
+          "lights",
+          "devices"
+        ]
+      ],
+      "free_example": "Before leaving the house, I turned off all the lights."
+    },
+    {
+      "id": "g8-u7-p-123",
+      "review": "approved",
+      "level": 3,
+      "text": "Since moving to Da Nang, Linda has made many friends.",
+      "meaning_vi": "Từ khi chuyển đến Đà Nẵng, Linda đã có nhiều bạn.",
+      "audio": null,
+      "frame": "Since moving to Da Nang, Linda has made many ___.",
+      "slot_options": [
+        "friends",
+        "trips"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Từ khi chuyển đến Đà Nẵng, Linda đã có nhiều bạn.",
+      "free_required": [
+        [
+          "since moving"
+        ],
+        [
+          "has made"
+        ],
+        [
+          "friends",
+          "trips"
+        ]
+      ],
+      "free_example": "Since moving to Da Nang, Linda has made many friends."
+    },
+    {
+      "id": "g8-u7-p-124",
+      "review": "approved",
+      "level": 3,
+      "text": "Upon reaching the beach, they started to pick up litter.",
+      "meaning_vi": "Vừa đến bãi biển, họ bắt đầu nhặt rác.",
+      "audio": null,
+      "frame": "Upon reaching the ___, they started to pick up litter.",
+      "slot_options": [
+        "beach",
+        "park"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vừa đến bãi biển, họ bắt đầu nhặt rác.",
+      "free_required": [
+        [
+          "upon reaching",
+          "on reaching"
+        ],
+        [
+          "beach",
+          "park"
+        ],
+        [
+          "pick up litter"
+        ]
+      ],
+      "free_example": "Upon reaching the beach, they started to pick up litter."
+    },
+    {
+      "id": "g8-u7-p-125",
+      "review": "approved",
+      "level": 3,
+      "text": "Hiking through the forest, we saw many deer.",
+      "meaning_vi": "Khi đi bộ xuyên rừng, chúng tôi thấy nhiều hươu.",
+      "audio": null,
+      "frame": "Hiking through the forest, we saw many ___.",
+      "slot_options": [
+        "deer",
+        "birds"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi đi bộ xuyên rừng, chúng tôi thấy nhiều hươu.",
+      "free_required": [
+        [
+          "hiking"
+        ],
+        [
+          "forest"
+        ],
+        [
+          "saw"
+        ],
+        [
+          "deer",
+          "birds"
+        ]
+      ],
+      "free_example": "Hiking through the forest, we saw many deer."
+    },
+    {
+      "id": "g8-u7-p-126",
+      "review": "approved",
+      "level": 3,
+      "text": "The lake is so clear that you can see the fish.",
+      "meaning_vi": "Hồ trong đến mức bạn nhìn thấy cá.",
+      "audio": null,
+      "frame": "The lake is so clear that you can see the ___.",
+      "slot_options": [
+        "fish",
+        "rocks"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hồ trong đến mức bạn nhìn thấy cá.",
+      "free_required": [
+        [
+          "so clear that"
+        ],
+        [
+          "see"
+        ],
+        [
+          "fish",
+          "rocks"
+        ]
+      ],
+      "free_example": "The lake is so clear that you can see the fish."
+    },
+    {
+      "id": "g8-u7-p-127",
+      "review": "approved",
+      "level": 3,
+      "text": "He wore a blue blazer to the wedding.",
+      "meaning_vi": "Anh ấy mặc áo khoác xanh đến đám cưới.",
+      "audio": null,
+      "frame": "He wore a ___ blazer to the wedding.",
+      "slot_options": [
+        "blue",
+        "black"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Anh ấy mặc áo khoác xanh đến đám cưới.",
+      "free_required": [
+        [
+          "wore"
+        ],
+        [
+          "blue",
+          "black"
+        ],
+        [
+          "blazer"
+        ],
+        [
+          "wedding"
+        ]
+      ],
+      "free_example": "He wore a blue blazer to the wedding."
+    },
+    {
+      "id": "g8-u7-p-128",
+      "review": "approved",
+      "level": 3,
+      "text": "The blizzard covered the whole town with snow.",
+      "meaning_vi": "Trận bão tuyết phủ trắng cả thị trấn.",
+      "audio": null,
+      "frame": "The blizzard covered the whole ___ with snow.",
+      "slot_options": [
+        "town",
+        "village"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trận bão tuyết phủ trắng cả thị trấn.",
+      "free_required": [
+        [
+          "blizzard"
+        ],
+        [
+          "covered"
+        ],
+        [
+          "town",
+          "village"
+        ],
+        [
+          "snow"
+        ]
+      ],
+      "free_example": "The blizzard covered the whole town with snow."
+    },
+    {
+      "id": "g8-u7-p-129",
+      "review": "approved",
+      "level": 3,
+      "text": "The audience clapped when the musician finished playing.",
+      "meaning_vi": "Khán giả vỗ tay khi nhạc sĩ chơi xong.",
+      "audio": null,
+      "frame": "The audience clapped when the ___ finished playing.",
+      "slot_options": [
+        "musician",
+        "band"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khán giả vỗ tay khi nhạc sĩ chơi xong.",
+      "free_required": [
+        [
+          "audience"
+        ],
+        [
+          "clapped"
+        ],
+        [
+          "musician",
+          "band"
+        ],
+        [
+          "finished playing"
+        ]
+      ],
+      "free_example": "The audience clapped when the musician finished playing."
+    },
+    {
+      "id": "g8-u7-p-130",
+      "review": "approved",
+      "level": 3,
+      "text": "The cut on his hand started to bleed.",
+      "meaning_vi": "Vết cắt trên tay cậu ấy bắt đầu chảy máu.",
+      "audio": null,
+      "frame": "The cut on his ___ started to bleed.",
+      "slot_options": [
+        "hand",
+        "leg"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vết cắt trên tay cậu ấy bắt đầu chảy máu.",
+      "free_required": [
+        [
+          "cut"
+        ],
+        [
+          "hand",
+          "leg"
+        ],
+        [
+          "bleed"
+        ]
+      ],
+      "free_example": "The cut on his hand started to bleed."
+    },
+    {
+      "id": "g8-u7-p-131",
+      "review": "approved",
+      "level": 3,
+      "text": "Don't blink, or you will miss the eclipse.",
+      "meaning_vi": "Đừng chớp mắt, kẻo bạn lỡ mất nguyệt thực.",
+      "audio": null,
+      "frame": "Don't blink, or you will miss the ___.",
+      "slot_options": [
+        "eclipse",
+        "clue"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng chớp mắt, kẻo bạn lỡ mất nguyệt thực.",
+      "free_required": [
+        [
+          "don't blink",
+          "do not blink"
+        ],
+        [
+          "miss"
+        ],
+        [
+          "eclipse",
+          "clue"
+        ]
+      ],
+      "free_example": "Don't blink, or you will miss the eclipse."
+    },
+    {
+      "id": "g8-u7-p-132",
+      "review": "approved",
+      "level": 3,
+      "text": "Pink blossoms are blowing down from the cliff.",
+      "meaning_vi": "Những cánh hoa hồng đang bay xuống từ vách đá.",
+      "audio": null,
+      "frame": "Pink blossoms are blowing down from the ___.",
+      "slot_options": [
+        "cliff",
+        "tree"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Những cánh hoa hồng đang bay xuống từ vách đá.",
+      "free_required": [
+        [
+          "blossoms"
+        ],
+        [
+          "blowing"
+        ],
+        [
+          "cliff",
+          "tree"
+        ]
+      ],
+      "free_example": "Pink blossoms are blowing down from the cliff."
+    },
+    {
+      "id": "g8-u7-p-133",
+      "review": "approved",
+      "level": 3,
+      "text": "The blind man heard the glasses clink.",
+      "meaning_vi": "Người đàn ông khiếm thị nghe tiếng ly chạm nhau.",
+      "audio": null,
+      "frame": "The blind man heard the ___ clink.",
+      "slot_options": [
+        "glasses",
+        "bottles"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Người đàn ông khiếm thị nghe tiếng ly chạm nhau.",
+      "free_required": [
+        [
+          "blind man"
+        ],
+        [
+          "heard"
+        ],
+        [
+          "glasses",
+          "bottles"
+        ],
+        [
+          "clink"
+        ]
+      ],
+      "free_example": "The blind man heard the glasses clink."
+    },
+    {
+      "id": "g8-u7-p-134",
+      "review": "approved",
+      "level": 3,
+      "text": "Blend the colours, but do not blur the picture.",
+      "meaning_vi": "Hãy pha các màu, nhưng đừng làm nhòe bức tranh.",
+      "audio": null,
+      "frame": "Blend the colours, but do not blur the ___.",
+      "slot_options": [
+        "picture",
+        "line"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hãy pha các màu, nhưng đừng làm nhòe bức tranh.",
+      "free_required": [
+        [
+          "blend"
+        ],
+        [
+          "colours"
+        ],
+        [
+          "blur"
+        ],
+        [
+          "picture",
+          "line"
+        ]
+      ],
+      "free_example": "Blend the colours, but do not blur the picture."
+    },
+    {
+      "id": "g8-u7-p-135",
+      "review": "approved",
+      "level": 3,
+      "text": "Circle the time clause in this classic story.",
+      "meaning_vi": "Khoanh tròn mệnh đề thời gian trong truyện cổ điển này.",
+      "audio": null,
+      "frame": "Circle the time clause in this classic ___.",
+      "slot_options": [
+        "story",
+        "poem"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khoanh tròn mệnh đề thời gian trong truyện cổ điển này.",
+      "free_required": [
+        [
+          "circle"
+        ],
+        [
+          "clause"
+        ],
+        [
+          "classic"
+        ],
+        [
+          "story",
+          "poem"
+        ]
+      ],
+      "free_example": "Circle the time clause in this classic story."
+    },
+    {
+      "id": "g8-u7-p-136",
+      "review": "approved",
+      "level": 3,
+      "text": "The tropical climate in this region is hot and humid.",
+      "meaning_vi": "Khí hậu nhiệt đới ở vùng này nóng và ẩm.",
+      "audio": null,
+      "frame": "The tropical climate in this region is ___.",
+      "slot_options": [
+        "hot and humid",
+        "warm and wet"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khí hậu nhiệt đới ở vùng này nóng và ẩm.",
+      "free_required": [
+        [
+          "tropical climate"
+        ],
+        [
+          "hot and humid",
+          "warm and wet"
+        ]
+      ],
+      "free_example": "The tropical climate in this region is hot and humid."
+    },
+    {
+      "id": "g8-u7-p-137",
+      "review": "approved",
+      "level": 3,
+      "text": "Many wild animals are on the margin of extinction.",
+      "meaning_vi": "Nhiều động vật hoang dã đang bên bờ tuyệt chủng.",
+      "audio": null,
+      "frame": "Many ___ are on the margin of extinction.",
+      "slot_options": [
+        "wild animals",
+        "sea animals"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhiều động vật hoang dã đang bên bờ tuyệt chủng.",
+      "free_required": [
+        [
+          "wild animals",
+          "sea animals"
+        ],
+        [
+          "margin of",
+          "verge of",
+          "brink of"
+        ],
+        [
+          "extinction"
+        ]
+      ],
+      "free_example": "Many wild animals are on the margin of extinction."
+    },
+    {
+      "id": "g8-u7-p-138",
+      "review": "approved",
+      "level": 3,
+      "text": "The dodo bird died out due to hunting and habitat loss.",
+      "meaning_vi": "Chim dodo tuyệt chủng do bị săn bắt và mất môi trường sống.",
+      "audio": null,
+      "frame": "The dodo bird died out due to ___ and habitat loss.",
+      "slot_options": [
+        "hunting",
+        "poaching"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chim dodo tuyệt chủng do bị săn bắt và mất môi trường sống.",
+      "free_required": [
+        [
+          "died out"
+        ],
+        [
+          "due to"
+        ],
+        [
+          "hunting",
+          "poaching"
+        ],
+        [
+          "habitat loss"
+        ]
+      ],
+      "free_example": "The dodo bird died out due to hunting and habitat loss."
+    },
+    {
+      "id": "g8-u7-p-139",
+      "review": "approved",
+      "level": 3,
+      "text": "Hunting has led to the endangerment of many species.",
+      "meaning_vi": "Săn bắt đã khiến nhiều loài lâm vào tình trạng nguy cấp.",
+      "audio": null,
+      "frame": "___ has led to the endangerment of many species.",
+      "slot_options": [
+        "Hunting",
+        "Poaching"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Săn bắt đã khiến nhiều loài lâm vào tình trạng nguy cấp.",
+      "free_required": [
+        [
+          "hunting",
+          "poaching"
+        ],
+        [
+          "has led to"
+        ],
+        [
+          "endangerment"
+        ],
+        [
+          "species"
+        ]
+      ],
+      "free_example": "Hunting has led to the endangerment of many species."
+    },
+    {
+      "id": "g8-u7-p-140",
+      "review": "approved",
+      "level": 3,
+      "text": "Global warming has been caused by our use of fossil fuels.",
+      "meaning_vi": "Sự nóng lên toàn cầu là do con người dùng nhiên liệu hóa thạch.",
+      "audio": null,
+      "frame": "Global warming has been caused by our use of ___.",
+      "slot_options": [
+        "fossil fuels",
+        "coal"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Sự nóng lên toàn cầu là do con người dùng nhiên liệu hóa thạch.",
+      "free_required": [
+        [
+          "global warming"
+        ],
+        [
+          "has been caused by"
+        ],
+        [
+          "fossil fuels",
+          "coal"
+        ]
+      ],
+      "free_example": "Global warming has been caused by our use of fossil fuels."
+    },
+    {
+      "id": "g8-u7-p-141",
+      "review": "approved",
+      "level": 3,
+      "text": "Green education will result in greater awareness.",
+      "meaning_vi": "Giáo dục xanh sẽ giúp nâng cao nhận thức.",
+      "audio": null,
+      "frame": "Green education will result in ___.",
+      "slot_options": [
+        "greater awareness",
+        "less waste"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Giáo dục xanh sẽ giúp nâng cao nhận thức.",
+      "free_required": [
+        [
+          "education"
+        ],
+        [
+          "result in"
+        ],
+        [
+          "greater awareness",
+          "less waste"
+        ]
+      ],
+      "free_example": "Green education will result in greater awareness."
+    },
+    {
+      "id": "g8-u7-p-142",
+      "review": "approved",
+      "level": 3,
+      "text": "Thousands of tonnes of waste are dumped along the coast.",
+      "meaning_vi": "Hàng nghìn tấn rác bị đổ dọc bờ biển.",
+      "audio": null,
+      "frame": "Thousands of tonnes of waste are dumped along the ___.",
+      "slot_options": [
+        "coast",
+        "river"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hàng nghìn tấn rác bị đổ dọc bờ biển.",
+      "free_required": [
+        [
+          "thousands"
+        ],
+        [
+          "waste"
+        ],
+        [
+          "are dumped"
+        ],
+        [
+          "coast",
+          "river"
+        ]
+      ],
+      "free_example": "Thousands of tonnes of waste are dumped along the coast."
+    },
+    {
+      "id": "g8-u7-p-143",
+      "review": "approved",
+      "level": 3,
+      "text": "Rivers are used not only for transport but also for electricity.",
+      "meaning_vi": "Sông không chỉ dùng để đi lại mà còn để làm ra điện.",
+      "audio": null,
+      "frame": "Rivers are used not only for transport but also for ___.",
+      "slot_options": [
+        "electricity",
+        "farming"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Sông không chỉ dùng để đi lại mà còn để làm ra điện.",
+      "free_required": [
+        [
+          "rivers"
+        ],
+        [
+          "not only"
+        ],
+        [
+          "but also"
+        ],
+        [
+          "electricity",
+          "farming"
+        ]
+      ],
+      "free_example": "Rivers are used not only for transport but also for electricity."
+    },
+    {
+      "id": "g8-u7-p-144",
+      "review": "approved",
+      "level": 3,
+      "text": "It is necessary to keep our rivers clean.",
+      "meaning_vi": "Cần phải giữ cho sông ngòi của chúng ta sạch sẽ.",
+      "audio": null,
+      "frame": "It is necessary to keep our ___ clean.",
+      "slot_options": [
+        "rivers",
+        "beaches"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cần phải giữ cho sông ngòi của chúng ta sạch sẽ.",
+      "free_required": [
+        [
+          "necessary to"
+        ],
+        [
+          "keep"
+        ],
+        [
+          "rivers",
+          "beaches"
+        ],
+        [
+          "clean"
+        ]
+      ],
+      "free_example": "It is necessary to keep our rivers clean."
+    },
+    {
+      "id": "g8-u7-p-145",
+      "review": "approved",
+      "level": 3,
+      "text": "People are becoming more aware of air pollution.",
+      "meaning_vi": "Mọi người ngày càng nhận thức rõ hơn về ô nhiễm không khí.",
+      "audio": null,
+      "frame": "People are becoming more aware of ___.",
+      "slot_options": [
+        "air pollution",
+        "climate change"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mọi người ngày càng nhận thức rõ hơn về ô nhiễm không khí.",
+      "free_required": [
+        [
+          "becoming"
+        ],
+        [
+          "aware of"
+        ],
+        [
+          "air pollution",
+          "climate change"
+        ]
+      ],
+      "free_example": "People are becoming more aware of air pollution."
+    },
+    {
+      "id": "g8-u7-p-146",
+      "review": "approved",
+      "level": 3,
+      "text": "Smoke from vehicles makes it hard for us to breathe.",
+      "meaning_vi": "Khói xe làm chúng ta khó thở.",
+      "audio": null,
+      "frame": "___ makes it hard for us to breathe.",
+      "slot_options": [
+        "Smoke from vehicles",
+        "Dust",
+        "Smog"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khói xe làm chúng ta khó thở.",
+      "free_required": [
+        [
+          "smoke",
+          "dust",
+          "smog"
+        ],
+        [
+          "makes it hard"
+        ],
+        [
+          "breathe"
+        ]
+      ],
+      "free_example": "Smoke from vehicles makes it hard for us to breathe."
+    },
+    {
+      "id": "g8-u7-p-147",
+      "review": "approved",
+      "level": 3,
+      "text": "Without the efforts of all countries, we cannot improve the air.",
+      "meaning_vi": "Thiếu nỗ lực của mọi quốc gia, ta không thể cải thiện không khí.",
+      "audio": null,
+      "frame": "Without the efforts of all ___, we cannot improve the air.",
+      "slot_options": [
+        "countries",
+        "people"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thiếu nỗ lực của mọi quốc gia, ta không thể cải thiện không khí.",
+      "free_required": [
+        [
+          "without"
+        ],
+        [
+          "efforts"
+        ],
+        [
+          "countries",
+          "people"
+        ],
+        [
+          "improve"
+        ]
+      ],
+      "free_example": "Without the efforts of all countries, we cannot improve the air."
+    },
+    {
+      "id": "g8-u7-p-148",
+      "review": "approved",
+      "level": 3,
+      "text": "What can be done to stop this pollution?",
+      "meaning_vi": "Có thể làm gì để ngăn tình trạng ô nhiễm này?",
+      "audio": null,
+      "frame": "What can be done to stop ___?",
+      "slot_options": [
+        "this pollution",
+        "overfishing"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Có thể làm gì để ngăn tình trạng ô nhiễm này?",
+      "free_required": [
+        [
+          "what can be done"
+        ],
+        [
+          "stop"
+        ],
+        [
+          "pollution",
+          "overfishing"
+        ]
+      ],
+      "free_example": "What can be done to stop this pollution?"
+    },
+    {
+      "id": "g8-u7-p-149",
+      "review": "approved",
+      "level": 3,
+      "text": "Take short showers instead of baths to save water.",
+      "meaning_vi": "Hãy tắm vòi sen nhanh thay vì tắm bồn để tiết kiệm nước.",
+      "audio": null,
+      "frame": "Take short showers instead of baths to save ___.",
+      "slot_options": [
+        "water",
+        "energy"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hãy tắm vòi sen nhanh thay vì tắm bồn để tiết kiệm nước.",
+      "free_required": [
+        [
+          "short showers"
+        ],
+        [
+          "instead of"
+        ],
+        [
+          "save"
+        ],
+        [
+          "water",
+          "energy"
+        ]
+      ],
+      "free_example": "Take short showers instead of baths to save water."
+    },
+    {
+      "id": "g8-u7-p-150",
+      "review": "approved",
+      "level": 3,
+      "text": "Recycling allows us to use products again and again.",
+      "meaning_vi": "Tái chế cho phép ta dùng sản phẩm nhiều lần.",
+      "audio": null,
+      "frame": "Recycling allows us to use ___ again and again.",
+      "slot_options": [
+        "products",
+        "bottles"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tái chế cho phép ta dùng sản phẩm nhiều lần.",
+      "free_required": [
+        [
+          "recycling"
+        ],
+        [
+          "allows us to"
+        ],
+        [
+          "products",
+          "bottles"
+        ],
+        [
+          "again"
+        ]
+      ],
+      "free_example": "Recycling allows us to use products again and again."
+    },
+    {
+      "id": "g8-u7-p-151",
+      "review": "approved",
+      "level": 3,
+      "text": "If we all do our part, the planet will be less polluted.",
+      "meaning_vi": "Nếu ai cũng góp sức, hành tinh sẽ bớt ô nhiễm.",
+      "audio": null,
+      "frame": "If we all do our part, ___ will be less polluted.",
+      "slot_options": [
+        "the planet",
+        "our city"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nếu ai cũng góp sức, hành tinh sẽ bớt ô nhiễm.",
+      "free_required": [
+        [
+          "if"
+        ],
+        [
+          "do our part"
+        ],
+        [
+          "planet",
+          "city"
+        ],
+        [
+          "less polluted"
+        ]
+      ],
+      "free_example": "If we all do our part, the planet will be less polluted."
+    },
+    {
+      "id": "g8-u7-p-152",
+      "review": "approved",
+      "level": 3,
+      "text": "Noise which is harmful to humans is called noise pollution.",
+      "meaning_vi": "Tiếng ồn có hại cho con người gọi là ô nhiễm tiếng ồn.",
+      "audio": null,
+      "frame": "Noise which is harmful to ___ is called noise pollution.",
+      "slot_options": [
+        "humans",
+        "animals"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tiếng ồn có hại cho con người gọi là ô nhiễm tiếng ồn.",
+      "free_required": [
+        [
+          "noise which"
+        ],
+        [
+          "harmful to"
+        ],
+        [
+          "humans",
+          "animals"
+        ],
+        [
+          "noise pollution"
+        ]
+      ],
+      "free_example": "Noise which is harmful to humans is called noise pollution."
+    },
+    {
+      "id": "g8-u7-p-153",
+      "review": "approved",
+      "level": 3,
+      "text": "We were surprised at the dramatic changes in our village.",
+      "meaning_vi": "Chúng tôi ngạc nhiên trước những thay đổi lớn ở làng mình.",
+      "audio": null,
+      "frame": "We were surprised at the dramatic changes in our ___.",
+      "slot_options": [
+        "village",
+        "town"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng tôi ngạc nhiên trước những thay đổi lớn ở làng mình.",
+      "free_required": [
+        [
+          "surprised at"
+        ],
+        [
+          "dramatic changes"
+        ],
+        [
+          "village",
+          "town"
+        ]
+      ],
+      "free_example": "We were surprised at the dramatic changes in our village."
+    },
+    {
+      "id": "g8-u7-p-154",
+      "review": "approved",
+      "level": 3,
+      "text": "My mother advised me to be careful in my choice of friends.",
+      "meaning_vi": "Mẹ khuyên tôi cẩn thận khi chọn bạn.",
+      "audio": null,
+      "frame": "My mother advised me to be careful in my choice of ___.",
+      "slot_options": [
+        "friends",
+        "books"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mẹ khuyên tôi cẩn thận khi chọn bạn.",
+      "free_required": [
+        [
+          "advised me to"
+        ],
+        [
+          "careful"
+        ],
+        [
+          "choice of"
+        ],
+        [
+          "friends",
+          "books"
+        ]
+      ],
+      "free_example": "My mother advised me to be careful in my choice of friends."
+    },
+    {
+      "id": "g8-u7-p-155",
+      "review": "approved",
+      "level": 3,
+      "text": "Please lower your voice; I can hear you from next door.",
+      "meaning_vi": "Bạn nói nhỏ lại nhé; ở nhà bên mình còn nghe thấy.",
+      "audio": null,
+      "frame": "Please lower your ___; I can hear you from next door.",
+      "slot_options": [
+        "voice",
+        "music"
+      ],
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn nói nhỏ lại nhé; ở nhà bên mình còn nghe thấy.",
+      "free_required": [
+        [
+          "please lower"
+        ],
+        [
+          "voice",
+          "music"
+        ],
+        [
+          "next door"
+        ]
+      ],
+      "free_example": "Please lower your voice; I can hear you from next door."
+    }
+  ],
+  "dialogues": [
+    {
+      "id": "g8-u7-d-1",
+      "review": "approved",
+      "level": 1,
+      "title": "At the green club",
+      "title_vi": "Ở câu lạc bộ môi trường",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "What are our serious environmental problems now?",
+          "hint_vi": "Những vấn đề môi trường nghiêm trọng của chúng ta hiện nay là gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I think they are pollution and habitat loss.",
+          "hint_vi": "Mình nghĩ là ô nhiễm và mất môi trường sống.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "I agree. The air quality is getting worse and worse.",
+          "hint_vi": "Mình đồng ý. Chất lượng không khí ngày càng tệ đi.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "So what should we do to help?",
+          "hint_vi": "Vậy chúng ta nên làm gì để giúp đỡ?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "We can reduce our carbon footprint at home.",
+          "hint_vi": "Chúng ta có thể giảm dấu chân các-bon ngay ở nhà.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "What do you mean by 'carbon footprint'?",
+          "hint_vi": "“Dấu chân các-bon” nghĩa là gì vậy?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "It's the amount of carbon dioxide we release.",
+          "hint_vi": "Đó là lượng khí các-bô-níc chúng ta thải ra.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I see. So we can turn off devices and plant more trees.",
+          "hint_vi": "Mình hiểu rồi. Vậy chúng ta có thể tắt thiết bị và trồng thêm cây.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u7-d-2",
+      "review": "approved",
+      "level": 1,
+      "title": "What does it mean?",
+      "title_vi": "Từ này nghĩa là gì?",
+      "roles": [
+        "Mai",
+        "Alex"
+      ],
+      "turns": [
+        {
+          "speaker": "Mai",
+          "text": "Hey, Alex. What does 'single-use products' mean?",
+          "hint_vi": "Alex ơi, “single-use products” nghĩa là gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "They are things we use only once, like plastic bags.",
+          "hint_vi": "Đó là những thứ mình chỉ dùng một lần, như túi ni lông.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "And what do you mean by 'global warming'?",
+          "hint_vi": "Thế “global warming” nghĩa là gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "That means the earth is getting hotter and hotter.",
+          "hint_vi": "Nghĩa là trái đất ngày càng nóng lên.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Oh, I get it now. Thanks, Alex.",
+          "hint_vi": "À, giờ mình hiểu rồi. Cảm ơn Alex.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "You're welcome. Let's use fewer plastic bags!",
+          "hint_vi": "Không có gì. Mình cùng dùng ít túi ni lông hơn nhé!",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u7-d-3",
+      "review": "approved",
+      "level": 2,
+      "title": "Soil pollution and climate change",
+      "title_vi": "Ô nhiễm đất và biến đổi khí hậu",
+      "roles": [
+        "Mai",
+        "Alex"
+      ],
+      "turns": [
+        {
+          "speaker": "Mai",
+          "text": "Alex, what does 'soil pollution' mean?",
+          "hint_vi": "Alex ơi, “soil pollution” nghĩa là gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "It means the soil has harmful substances in it.",
+          "hint_vi": "Nghĩa là trong đất có các chất độc hại.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "And what do you mean by 'climate change'?",
+          "hint_vi": "Thế “climate change” nghĩa là gì?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "That means the weather on Earth is changing over many years.",
+          "hint_vi": "Nghĩa là thời tiết trên Trái Đất đang thay đổi qua nhiều năm.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "I see. Are they serious problems?",
+          "hint_vi": "Mình hiểu rồi. Chúng có nghiêm trọng không?",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "Yes, they are. If we do nothing, crops will not grow.",
+          "hint_vi": "Có chứ. Nếu ta không làm gì, cây trồng sẽ không lớn được.",
+          "audio": null
+        }
+      ]
+    },
+    {
+      "id": "g8-u7-d-4",
+      "review": "approved",
+      "level": 3,
+      "title": "Finding solutions",
+      "title_vi": "Cùng tìm giải pháp",
+      "roles": [
+        "Alex",
+        "Mai"
+      ],
+      "turns": [
+        {
+          "speaker": "Alex",
+          "text": "The air in our city is getting worse. Do you have any solutions?",
+          "hint_vi": "Không khí ở thành phố mình ngày càng tệ. Bạn có giải pháp nào không?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "People should use buses and trains instead of private transport.",
+          "hint_vi": "Mọi người nên đi xe buýt và tàu hỏa thay vì phương tiện cá nhân.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "What about the factories near the river?",
+          "hint_vi": "Còn các nhà máy gần sông thì sao?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "They must treat their waste before they discharge it.",
+          "hint_vi": "Họ phải xử lý chất thải trước khi xả ra.",
+          "audio": null
+        },
+        {
+          "speaker": "Alex",
+          "text": "And how can we use less power in summer?",
+          "hint_vi": "Vậy mùa hè làm sao để dùng ít điện hơn?",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "We can plant more trees and turn off the air conditioner when we go out.",
+          "hint_vi": "Mình có thể trồng thêm cây và tắt điều hòa khi ra ngoài.",
+          "audio": null
+        }
+      ]
+    }
+  ],
+  "roleplays": [
+    {
+      "id": "g8-u7-r-1",
+      "review": "approved",
+      "level": 1,
+      "title": "Earth Day activities",
+      "situation_vi": "Trò chuyện với bạn về những việc bạn làm vào Ngày Trái Đất",
+      "bot_name": "Alex",
+      "ai_role": "friend",
+      "goal": "Talk about what you do on Earth Day.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What do you do on Earth Day?",
+          "expect_any": [
+            "litter",
+            "rubbish",
+            "trees",
+            "streets",
+            "recycle",
+            "green products"
+          ],
+          "hint": "We pick up litter and clean the streets."
+        },
+        {
+          "bot": "Who do you do it with?",
+          "expect_any": [
+            "friends",
+            "classmates",
+            "family",
+            "neighbours",
+            "teachers"
+          ],
+          "hint": "I do it with my classmates."
+        },
+        {
+          "bot": "How do you save electricity at home?",
+          "expect_any": [
+            "lights",
+            "tv",
+            "devices",
+            "turn off",
+            "fan",
+            "computer"
+          ],
+          "hint": "I turn off the lights before I go out."
+        },
+        {
+          "bot": "Do you use plastic bags when you go shopping?",
+          "expect_any": [
+            "yes",
+            "no",
+            "paper bag",
+            "reuse",
+            "cloth bag"
+          ],
+          "hint": "No, I don't. I use a paper bag."
+        }
+      ],
+      "closing": "Great! You are helping to protect our planet."
+    },
+    {
+      "id": "g8-u7-r-2",
+      "review": "approved",
+      "level": 1,
+      "title": "Vu Quang National Park",
+      "situation_vi": "Giới thiệu Vườn quốc gia Vũ Quang cho một người bạn",
+      "bot_name": "Alex",
+      "ai_role": "visitor",
+      "goal": "Give information about a national park.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Where is Vu Quang National Park?",
+          "expect_any": [
+            "ha tinh",
+            "province",
+            "viet nam"
+          ],
+          "hint": "It is in Ha Tinh Province."
+        },
+        {
+          "bot": "When did the park open?",
+          "expect_any": [
+            "2002"
+          ],
+          "hint": "It opened in 2002."
+        },
+        {
+          "bot": "How big is the park?",
+          "expect_any": [
+            "hectares",
+            "thousand",
+            "large",
+            "big"
+          ],
+          "hint": "It is about fifty-five thousand hectares."
+        },
+        {
+          "bot": "What animals live there?",
+          "expect_any": [
+            "saola",
+            "saolas",
+            "black deer",
+            "deer"
+          ],
+          "hint": "Saolas and black deer live there."
+        },
+        {
+          "bot": "What plants can you find there?",
+          "expect_any": [
+            "wood",
+            "woods",
+            "medicinal plants",
+            "valuable"
+          ],
+          "hint": "You can find valuable woods and medicinal plants."
+        }
+      ],
+      "closing": "Thank you! I want to visit it one day."
+    },
+    {
+      "id": "g8-u7-r-3",
+      "review": "approved",
+      "level": 2,
+      "title": "A class interview",
+      "situation_vi": "Trả lời phỏng vấn về việc bạn làm để giúp môi trường nơi bạn sống",
+      "bot_name": "Alex",
+      "ai_role": "class reporter",
+      "goal": "Talk about what you do to help the environment.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "What do you do to help the environment?",
+          "expect_any": [
+            "rubbish",
+            "trees",
+            "recycle",
+            "reuse",
+            "litter",
+            "water",
+            "electricity"
+          ],
+          "hint": "I help to pick up rubbish in my neighbourhood."
+        },
+        {
+          "bot": "Who do you do it with?",
+          "expect_any": [
+            "friends",
+            "classmates",
+            "family",
+            "neighbours",
+            "parents"
+          ],
+          "hint": "I do it with my friends."
+        },
+        {
+          "bot": "How often do you do it?",
+          "expect_any": [
+            "week",
+            "month",
+            "day",
+            "weekend",
+            "often"
+          ],
+          "hint": "I do it once a week."
+        },
+        {
+          "bot": "What are the benefits of this activity?",
+          "expect_any": [
+            "clean",
+            "cleaner",
+            "healthy",
+            "health",
+            "beautiful",
+            "pollution"
+          ],
+          "hint": "It makes our neighbourhood cleaner."
+        }
+      ],
+      "closing": "Thank you for the interview. Keep up the good work!"
+    },
+    {
+      "id": "g8-u7-r-4",
+      "review": "approved",
+      "level": 3,
+      "title": "Solutions for our town",
+      "situation_vi": "Nêu nguyên nhân và giải pháp cho các vấn đề môi trường nơi bạn sống",
+      "bot_name": "Alex",
+      "ai_role": "radio reporter",
+      "goal": "Give reasons and solutions for environmental problems.",
+      "mode": "scripted",
+      "turns": [
+        {
+          "bot": "Why is it hard to breathe on busy roads?",
+          "expect_any": [
+            "smoke",
+            "dust",
+            "vehicles",
+            "smog",
+            "cars",
+            "pollution"
+          ],
+          "hint": "It is hard to breathe because there is a lot of smoke and dust."
+        },
+        {
+          "bot": "What should factories do with their waste?",
+          "expect_any": [
+            "treat",
+            "treated",
+            "waste",
+            "wastewater",
+            "recycle"
+          ],
+          "hint": "They should treat their waste before they discharge it."
+        },
+        {
+          "bot": "How can we save water at home?",
+          "expect_any": [
+            "shower",
+            "showers",
+            "tap",
+            "taps",
+            "leaky",
+            "bath"
+          ],
+          "hint": "We can take short showers and repair leaky taps."
+        },
+        {
+          "bot": "What can people do with food scraps?",
+          "expect_any": [
+            "compost",
+            "plants",
+            "garden"
+          ],
+          "hint": "They can make compost for their plants."
+        }
+      ],
+      "closing": "Thank you! Your ideas are very useful for our town."
+    }
+  ]
+}

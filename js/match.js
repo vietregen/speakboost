@@ -67,7 +67,7 @@ const hasPhrase = (hay, phrase) => {
 // Chữ tiếng Anh đi kèm (Bay, Island, Mount) vẫn được chấm. Viết dạng không dấu, thường, cách chữ như normalize().
 export const VN_NAMES = ['ha long', 'ganh da dia', 'phu yen', 'fansipan', 'lao cai', 'ban gioc', 'cao bang', 'phong nha', 'tuan chau',
   'mui ne', 'phu quoc', 'ly son', 'trang an', 'sa pa', 'nha trang', 'da nang', 'hoi an', 'ha noi', 'ha giang', 'ninh binh', 'quang ninh',
-  'quang binh', 'con dao', 'cat ba', 'bai tu long', 'tam coc', 'ba be', 'cuc phuong', 'phu tho', 'da lat'];
+  'quang binh', 'con dao', 'cat ba', 'bai tu long', 'tam coc', 'ba be', 'cuc phuong', 'phu tho', 'da lat', 'vu quang', 'ha tinh'];
 const NAME_TOKENS = VN_NAMES.map((n) => n.split(' '));
 // Vị trí các chữ thuộc địa danh trong một dãy chữ.
 function nameMask(t) {
