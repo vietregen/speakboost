@@ -90,6 +90,10 @@ $Say = [ordered]@{
   '\bVu Quang\b'   = 'Voo Kwahng'
   '\bCon Dao\b'    = 'Cone Dow'
   '\bCuc Phuong\b' = 'Cook Foo-ung'
+  # live (truc tiep) doc /laiv/; dong tu live (song) giu nguyen; content (noi dung) khi dung rieng
+  '^live$'         = 'lighve'
+  "(\bit's|\bmatch) live\b" = '$1 lighve'
+  '^content$'      = 'kontent'
 }
 function Get-Spoken([string]$t) { foreach ($k in $Say.Keys) { $t = $t -replace $k, $Say[$k] }; $t }
 
