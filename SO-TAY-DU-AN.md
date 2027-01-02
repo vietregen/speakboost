@@ -3,7 +3,7 @@
 Ứng dụng luyện nói tiếng Anh THCS (Global Success) cho sáng kiến kinh nghiệm của thầy Hồ Quỳnh Đức.
 Tệp này giúp bắt đầu một phiên làm việc mới mà không cần đọc lại lịch sử. **Khi mở phiên mới, hãy yêu cầu Claude đọc tệp này trước.**
 
-Cập nhật lần cuối: 31/12/2026 (thêm Lớp 8 · Unit 7; 8 bài đã duyệt, 1004 mục, 1900 câu âm thanh; sửa lỗi emoji khi đọc Excel, thêm âm thanh Unit 7).
+Cập nhật lần cuối: 02/01/2027 (thêm Lớp 6 · Unit 7 Television; 9 bài đã duyệt, 1332 mục, 1900 câu âm thanh; Unit 7 lớp 6 chưa có âm thanh mẫu).
 
 ---
 
@@ -91,6 +91,7 @@ Không có bước build. Từ 16/12/2026 máy của thầy **đã có Node và 
 | 3 | Lớp 6 · Unit 3 · My Friends | unit-03.json | 131 mục (45/78/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 198 câu |
 | 4 | Lớp 6 · Unit 4 · My Neighbourhood | unit-04.json | 95 mục (57/30/4/4), 13 ảnh | 223 câu |
 | 5 | Lớp 6 · Unit 5 · Natural Wonders of Viet Nam | unit-05.json | 86 mục (18/60/4/4), 10 ảnh; đã duyệt cả bài (05/12/2026) | 150 câu |
+| 7 | Lớp 6 · Unit 7 · Television | unit-07.json | 328 mục (155/165/4/4), 24 từ có emoji, chưa có ảnh; duyệt gộp cả bài theo yêu cầu của thầy (02/01/2027), trước khi thầy đọc | chưa có (cần 531 câu) |
 | 803 | Lớp 8 · Unit 3 · Teenagers | unit-803.json | 125 mục (45/72/4/4), 45 ảnh; đã duyệt cả bài (16/12/2026) | 217 câu (16/12/2026) |
 | 804 | Lớp 8 · Unit 4 · Ethnic Groups of Viet Nam | unit-804.json | 93 mục (43/42/4/4), 14 ảnh (13 hình SVG) | 223 câu |
 | 805 | Lớp 8 · Unit 5 · Our Customs and Traditions | unit-805.json | 98 mục (42/48/4/4), 21 ảnh | 220 câu |
@@ -229,6 +230,7 @@ Lưu ý: cột "Từ bắt buộc" của MauCau không cần ghi dấu câu; t�
 - Lớp 8 · Unit 3 (16/12/2026): câu `g8-u3-p-56` đã sửa thành "Teens can get advice from peers on forums; however, the advice is not always good." (từ bắt buộc peers | forums | however | advice), nhưng **Excel gốc của thầy vẫn là câu cũ** (tính đến 16/12/2026): sửa Excel trước khi nhập lại, kẻo ghi đè câu mới. Đóng vai có nghĩa tiếng Việt trong dữ liệu (`bot_vi`, `hint_vi` cho 16 lượt, `closing_vi` cho 4 câu kết) nhưng app.js, excel.js, teacher.js chưa đọc các trường này; thầy chưa đồng ý sửa mã để hiện nghĩa. 217 câu âm thanh mẫu đã lên web (16/12/2026 18:19), thầy chưa nghe thử.
 - Lớp 8 · Unit 5 (30/12/2026): `monk`, `custom`, `blossom branch` đổi từ emoji sang hình vẽ `assets/g8-u5-monk.webp` (nhà sư), `g8-u5-custom.webp` (ông đồ cho chữ đầu năm), `g8-u5-blossom-branch.webp` (cành hoa đào); `contestant`, `table manners`, `ancestor` cũng vậy: `g8-u5-contestant.webp` (thí sinh đứng bục thi), `g8-u5-table-manners.webp` (cháu mời ông ăn cơm), `g8-u5-ancestor.webp` (ảnh thờ hai cụ). **Excel gốc của thầy vẫn ghi emoji** ở 6 từ này; nếu nạp lại từ Excel thì sửa cột "Ảnh" trước.
 - Lớp 8 · Unit 7 (31/12/2026): SpeakUp = SGK tr. 72–79 (71 từ, 59 mẫu câu), SpeakBoost thêm từ SBT (40/43), SpeakSmart thêm từ file -HS (42/53). Bài dài gấp đôi các bài khác (SpeakSmart 318 nhiệm vụ). **Đã duyệt gộp theo yêu cầu của thầy khi thầy chưa đọc nội dung**; muốn bỏ bớt thì đổi `review` của mục đó thành `needs_fix`. 140 từ chưa có hình (hiện nghĩa tiếng Việt). 521 câu âm thanh mẫu đã tạo (31/12/2026), thầy chưa nghe thử. Đã sửa trong JSON nghĩa của resident, inhabitant, sewage, wastewater, bush fire (tránh nhầm trong Thử thách) và 3 câu dịch (musician, by March 20th, eclipse); **Excel gốc vẫn là chữ cũ**, sửa Excel trước khi nhập lại. SGK còn thiếu Looking Back, Project. Đã thêm `vu quang`, `ha tinh` vào `VN_NAMES`.
+- Lớp 6 · Unit 7 (02/01/2027): SpeakUp = SGK tr. 6–15 (58 từ, 66 mẫu câu), SpeakBoost thêm từ SBT tr. 3–8 (32/48), SpeakSmart thêm từ file -HS (65/51); số nhiệm vụ 134 / 214 / 330, dài hơn hẳn các bài lớp 6 khác. **Đã duyệt gộp theo yêu cầu của thầy khi thầy chưa đọc nội dung**; muốn bỏ bớt thì đổi `review` của mục đó thành `needs_fix`. Chưa có âm thanh mẫu (app dùng giọng máy): chạy `tools\make-audio.ps1 -Unit 7`. 131 từ chưa có hình (hiện nghĩa tiếng Việt). Không có lời bài nghe của SGK và file -HS nên chưa phủ phần nghe. Excel, bảng đối chiếu và mã dựng ở thư mục dự án `speakboost/goi-lop6-unit7/`.
 - `supabase/08-teacher-speed.sql` (15/12/2026) còn chờ thầy chạy trên Supabase (xem mục 7).
 - Trang duyệt nội dung chưa có đăng nhập và chưa lưu trạng thái duyệt lên máy chủ.
 - 4 hình giao diện chưa dùng: `flag.png`, `ribbon-blue.png`, `ribbon-purple.png`, `frame.png`.
