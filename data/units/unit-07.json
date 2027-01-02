@@ -9,7 +9,7 @@
     "unit": 7,
     "title": "Television",
     "title_vi": "Truyền hình",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "note": "Mức 1 SpeakUp: SGK tr. 6–15. Mức 2 SpeakBoost: SBT tr. 3–8. Mức 3 SpeakSmart: file -HS (22 trang). Ưu tiên nguyên câu gốc trong nguồn, xem bảng đối chiếu riêng.",
     "display_label": "Lớp 6 · Unit 7",
     "review_note": "Duyệt gộp cả bài theo yêu cầu của thầy ngày 02/01/2027, trước khi thầy đọc nội dung."
@@ -1269,7 +1269,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Television is educationally useful, but education starts at home.",
+      "example": "Education is important for every child.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1308,7 +1308,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The attractiveness of the show comes from its attractive stage.",
+      "example": "The show has an attractive stage.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1321,7 +1321,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The old stage was unattractive and unloved, so they decorated it attractively.",
+      "example": "The old stage was unattractive, so they decorated it.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1375,7 +1375,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Dad speaks reasonably and gives us a reasonable time for TV.",
+      "example": "One hour of TV a day is reasonable.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1416,7 +1416,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Our dependence on TV is growing. Don't be dependent on it.",
+      "example": "Don't be too dependent on TV.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1442,7 +1442,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "A dependable friend can help you break a dependency on TV.",
+      "example": "My best friend is kind and dependable.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1470,7 +1470,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The repeated songs make the show repetitive and unenjoyable.",
+      "example": "This show is repetitive. They play the same songs every week.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1483,7 +1483,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The game is repeatable, so he played it repeatedly on the train.",
+      "example": "He watched the funny clip repeatedly.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1509,7 +1509,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We spent the evening enjoyably. The film gave us a lot of enjoyment.",
+      "example": "The film gave us a lot of enjoyment.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1613,7 +1613,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The loving mother smiles lovingly at her lovable baby.",
+      "example": "My grandmother is a kind and loving person.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2104,7 +2104,7 @@
       "word": "eyesight",
       "ipa": "/ˈaɪsaɪt/",
       "meaning_vi": "thị lực",
-      "emoji": "👀",
+      "emoji": null,
       "image": null,
       "audio": null,
       "example": "Watching too much television can cause problems like poor eyesight.",
@@ -4534,7 +4534,7 @@
       "review": "approved",
       "level": 2,
       "text": "Where is Studio 1? On the second floor.",
-      "meaning_vi": "Trường quay số 1 ở đâu? Ở trên tầng hai.",
+      "meaning_vi": "Trường quay số 1 ở đâu? Ở trên tầng ba.",
       "audio": null,
       "frame": "Where is Studio 1? On the ___ floor.",
       "slot_options": [
@@ -4542,7 +4542,7 @@
         "first",
         "third"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Trường quay số 1 ở đâu? Ở trên tầng hai.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trường quay số 1 ở đâu? Ở trên tầng ba.",
       "free_required": [
         [
           "where is"
@@ -6399,16 +6399,16 @@
       "id": "u7-p-143",
       "review": "approved",
       "level": 3,
-      "text": "The documentary last night was amazing! I couldn't agree more!",
-      "meaning_vi": "Phim tài liệu tối qua hay tuyệt! Mình hoàn toàn đồng ý!",
+      "text": "The documentary last night was amazing!",
+      "meaning_vi": "Phim tài liệu tối qua hay tuyệt!",
       "audio": null,
-      "frame": "The ___ last night was amazing! I couldn't agree more!",
+      "frame": "The ___ last night was amazing!",
       "slot_options": [
         "documentary",
         "film",
         "show"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Phim tài liệu tối qua hay tuyệt! Mình hoàn toàn đồng ý!",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phim tài liệu tối qua hay tuyệt!",
       "free_required": [
         [
           "documentary",
@@ -6420,28 +6420,24 @@
         ],
         [
           "amazing"
-        ],
-        [
-          "couldn't agree more",
-          "could not agree more"
         ]
       ],
-      "free_example": "The documentary last night was amazing! I couldn't agree more!"
+      "free_example": "The documentary last night was amazing!"
     },
     {
       "id": "u7-p-144",
       "review": "approved",
       "level": 3,
-      "text": "Do you mind if I change the channel? No, go ahead.",
-      "meaning_vi": "Bạn có phiền nếu mình chuyển kênh không? Không, cứ tự nhiên.",
+      "text": "Do you mind if I change the channel?",
+      "meaning_vi": "Bạn có phiền nếu mình chuyển kênh không?",
       "audio": null,
-      "frame": "Do you mind if I ___? No, go ahead.",
+      "frame": "Do you mind if I ___?",
       "slot_options": [
         "change the channel",
         "turn off the TV",
         "turn down the volume"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có phiền nếu mình chuyển kênh không? Không, cứ tự nhiên.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có phiền nếu mình chuyển kênh không?",
       "free_required": [
         [
           "do you mind if"
@@ -6450,15 +6446,9 @@
           "change the channel",
           "turn off the tv",
           "turn down the volume"
-        ],
-        [
-          "no"
-        ],
-        [
-          "go ahead"
         ]
       ],
-      "free_example": "Do you mind if I change the channel? No, go ahead."
+      "free_example": "Do you mind if I change the channel?"
     },
     {
       "id": "u7-p-145",
@@ -6499,16 +6489,16 @@
       "id": "u7-p-146",
       "review": "approved",
       "level": 3,
-      "text": "Thanks for recommending that comedy show! Don't mention it.",
-      "meaning_vi": "Cảm ơn bạn đã giới thiệu chương trình hài đó! Không có gì đâu.",
+      "text": "Thanks for recommending that comedy show!",
+      "meaning_vi": "Cảm ơn bạn đã giới thiệu chương trình hài đó!",
       "audio": null,
-      "frame": "Thanks for recommending that ___! Don't mention it.",
+      "frame": "Thanks for recommending that ___!",
       "slot_options": [
         "comedy show",
         "film",
         "book"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Cảm ơn bạn đã giới thiệu chương trình hài đó! Không có gì đâu.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cảm ơn bạn đã giới thiệu chương trình hài đó!",
       "free_required": [
         [
           "thanks for",
@@ -6521,12 +6511,9 @@
           "comedy show",
           "film",
           "book"
-        ],
-        [
-          "do not mention it"
         ]
       ],
-      "free_example": "Thanks for recommending that comedy show! Don't mention it."
+      "free_example": "Thanks for recommending that comedy show!"
     },
     {
       "id": "u7-p-147",
