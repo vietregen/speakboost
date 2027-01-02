@@ -9,8 +9,8 @@
     "unit": 7,
     "title": "Television",
     "title_vi": "Truyền hình",
-    "version": "1.0.0",
-    "note": "Mức 1 SpeakUp: SGK tr. 6–15. Mức 2 SpeakBoost: SBT tr. 3–8. Mức 3 SpeakSmart: file -HS (22 trang). Câu phỏng theo nguồn, xem bảng đối chiếu riêng.",
+    "version": "1.1.0",
+    "note": "Mức 1 SpeakUp: SGK tr. 6–15. Mức 2 SpeakBoost: SBT tr. 3–8. Mức 3 SpeakSmart: file -HS (22 trang). Ưu tiên nguyên câu gốc trong nguồn, xem bảng đối chiếu riêng.",
     "display_label": "Lớp 6 · Unit 7",
     "review_note": "Duyệt gộp cả bài theo yêu cầu của thầy ngày 02/01/2027, trước khi thầy đọc nội dung."
   },
@@ -54,7 +54,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This TV programme is for children.",
+      "example": "Let's Learn is an educational TV programme.",
       "level": 1,
       "accepted_variants": [
         "TV program",
@@ -71,7 +71,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This channel has many good programmes.",
+      "example": "The most popular channel for children is the Cartoon Network.",
       "level": 1,
       "accepted_variants": []
     },
@@ -84,7 +84,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "My little brother loves this cartoon.",
+      "example": "Hello Fatty is a popular TV cartoon.",
       "level": 1,
       "accepted_variants": []
     },
@@ -97,7 +97,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I like animated films about animals.",
+      "example": "I like animated films like The Lion King.",
       "level": 1,
       "accepted_variants": []
     },
@@ -110,7 +110,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "A comedy makes people laugh.",
+      "example": "Is The Fox Teacher a comedy?",
       "level": 1,
       "accepted_variants": []
     },
@@ -123,7 +123,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "You answer questions in this game show.",
+      "example": "Game shows are both fun and educational.",
       "level": 1,
       "accepted_variants": []
     },
@@ -136,7 +136,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "She sings in a music talent show.",
+      "example": "That music talent show is very interesting.",
       "level": 1,
       "accepted_variants": []
     },
@@ -149,7 +149,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "An educational programme teaches maths or English.",
+      "example": "An educational programme is a programme which teaches maths and English.",
       "level": 1,
       "accepted_variants": [
         "educational program"
@@ -164,7 +164,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We can see tigers in an animal programme.",
+      "example": "I like animal programmes, and my brother likes them, too.",
       "level": 1,
       "accepted_variants": [
         "animal program"
@@ -179,7 +179,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Dad watches football on a sports programme.",
+      "example": "People watch races or football matches on sports programmes.",
       "level": 1,
       "accepted_variants": [
         "sports program",
@@ -196,7 +196,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The science programme is about the sea.",
+      "example": "What is the topic of the Science programme?",
       "level": 1,
       "accepted_variants": [
         "science program"
@@ -211,7 +211,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "It is a famous TV series.",
+      "example": "Along the Coast is a famous TV series, but I don't like it.",
       "level": 1,
       "accepted_variants": [
         "television series"
@@ -241,7 +241,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I want to learn about wildlife.",
+      "example": "What's in the Wildlife programme?",
       "level": 1,
       "accepted_variants": []
     },
@@ -254,7 +254,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Who is your favourite character?",
+      "example": "Which character do you prefer: Jerry the mouse or Tom the cat?",
       "level": 1,
       "accepted_variants": []
     },
@@ -267,7 +267,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This programme has viewers in many countries.",
+      "example": "It has viewers from 80 countries.",
       "level": 1,
       "accepted_variants": []
     },
@@ -280,7 +280,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "They choose the best performer.",
+      "example": "A talent show is a competition to choose the best performer.",
       "level": 1,
       "accepted_variants": []
     },
@@ -293,7 +293,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "A talent show is a competition.",
+      "example": "A talent show is a competition to choose the best performer.",
       "level": 1,
       "accepted_variants": []
     },
@@ -306,7 +306,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "My favourite programme is on today.",
+      "example": "What's your favourite TV programme?",
       "level": 1,
       "accepted_variants": []
     },
@@ -319,7 +319,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I like films, but he prefers cartoons.",
+      "example": "I often watch them with my little brother, but he prefers cartoons.",
       "level": 1,
       "accepted_variants": [
         "prefers"
@@ -334,7 +334,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The cartoon is funny and educational.",
+      "example": "When a programme teaches you something, it's educational.",
       "level": 1,
       "accepted_variants": []
     },
@@ -347,7 +347,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The game show is very interesting.",
+      "example": "Join this game show today and try to answer interesting questions about pets.",
       "level": 1,
       "accepted_variants": []
     },
@@ -360,7 +360,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The songs in this film are wonderful.",
+      "example": "I love them, too. They're wonderful.",
       "level": 1,
       "accepted_variants": []
     },
@@ -373,7 +373,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The mouse in the cartoon is so funny.",
+      "example": "My father often watches comedies. They're so funny.",
       "level": 1,
       "accepted_variants": []
     },
@@ -386,7 +386,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "It is about a clever fox.",
+      "example": "Jerry's a clever character.",
       "level": 1,
       "accepted_variants": []
     },
@@ -399,7 +399,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Dolphins are intelligent animals.",
+      "example": "Watch funny and interesting clips of intelligent dolphins in their natural life – the sea.",
       "level": 1,
       "accepted_variants": []
     },
@@ -412,7 +412,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This channel is popular with children.",
+      "example": "A popular programme has a lot of viewers.",
       "level": 1,
       "accepted_variants": []
     },
@@ -425,7 +425,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The film is boring. I don't want to watch it.",
+      "example": "This film is very boring. I don't want to watch it.",
       "level": 1,
       "accepted_variants": []
     },
@@ -438,7 +438,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The little cat is a cute character.",
+      "example": "Cat Kitty is a very cute character. Children love her.",
       "level": 1,
       "accepted_variants": []
     },
@@ -451,7 +451,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We are watching the match live.",
+      "example": "You can watch this programme at the same time it happens. It's live.",
       "level": 1,
       "accepted_variants": []
     },
@@ -464,7 +464,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The pig race is very exciting.",
+      "example": "Watch the cute pigs compete in the most exciting races. Who wins?",
       "level": 1,
       "accepted_variants": []
     },
@@ -477,7 +477,7 @@
       "emoji": "🌈",
       "image": null,
       "audio": null,
-      "example": "Watch the colourful world of flowers.",
+      "example": "Watch the colourful world of plants, flowers, and animals in their real life.",
       "level": 1,
       "accepted_variants": []
     },
@@ -490,7 +490,7 @@
       "emoji": "😂",
       "image": null,
       "audio": null,
-      "example": "We laugh a lot when we watch it.",
+      "example": "Comedies are funny. People laugh a lot when they watch them.",
       "level": 1,
       "accepted_variants": [
         "laughs"
@@ -505,7 +505,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The cute pigs compete in a race.",
+      "example": "Watch the cute pigs compete in the most exciting races. Who wins?",
       "level": 1,
       "accepted_variants": [
         "competes"
@@ -520,7 +520,7 @@
       "emoji": "🏁",
       "image": null,
       "audio": null,
-      "example": "Who wins the race?",
+      "example": "People watch races or football matches on sports programmes.",
       "level": 1,
       "accepted_variants": []
     },
@@ -533,7 +533,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Good programmes attract many viewers.",
+      "example": "It attracts many viewers because it has interesting programmes.",
       "level": 1,
       "accepted_variants": [
         "attracts"
@@ -548,7 +548,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Children and parents enjoy this programme.",
+      "example": "Children around the world enjoy this programme.",
       "level": 1,
       "accepted_variants": [
         "enjoys"
@@ -563,7 +563,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Watch a funny clip about dolphins.",
+      "example": "Watch funny and interesting clips of intelligent dolphins in their natural life – the sea.",
       "level": 1,
       "accepted_variants": []
     },
@@ -576,7 +576,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The topic of the programme is pets.",
+      "example": "What is the topic of the Science programme?",
       "level": 1,
       "accepted_variants": []
     },
@@ -615,7 +615,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We get information from television.",
+      "example": "Where do you prefer to get information from?",
       "level": 1,
       "accepted_variants": []
     },
@@ -628,7 +628,7 @@
       "emoji": "🦊",
       "image": null,
       "audio": null,
-      "example": "A fox teacher has many students.",
+      "example": "Have a lot of fun with a fox teacher and his students.",
       "level": 1,
       "accepted_variants": []
     },
@@ -641,7 +641,7 @@
       "emoji": "🐭",
       "image": null,
       "audio": null,
-      "example": "The mouse is a clever character.",
+      "example": "Which character do you prefer: Jerry the mouse or Tom the cat?",
       "level": 1,
       "accepted_variants": [
         "mice"
@@ -656,7 +656,7 @@
       "emoji": "🐬",
       "image": null,
       "audio": null,
-      "example": "Dolphins live in the sea.",
+      "example": "Watch funny and interesting clips of intelligent dolphins in their natural life – the sea.",
       "level": 1,
       "accepted_variants": []
     },
@@ -669,7 +669,7 @@
       "emoji": "🦒",
       "image": null,
       "audio": null,
-      "example": "We can see giraffes in nature.",
+      "example": "The animal programmes show tigers and giraffes in nature.",
       "level": 1,
       "accepted_variants": []
     },
@@ -682,7 +682,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I have two pets, a dog and a cat.",
+      "example": "He wants to know more about pets.",
       "level": 1,
       "accepted_variants": []
     },
@@ -695,7 +695,7 @@
       "emoji": "🎭",
       "image": null,
       "audio": null,
-      "example": "The new theatre is near my house.",
+      "example": "The new theatre opens on Thursday the third.",
       "level": 1,
       "accepted_variants": []
     },
@@ -708,7 +708,7 @@
       "emoji": "🌤️",
       "image": null,
       "audio": null,
-      "example": "The weather is nice today.",
+      "example": "They are thinking about the weather there.",
       "level": 1,
       "accepted_variants": []
     },
@@ -721,7 +721,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We are going to a book exhibition.",
+      "example": "I'm going to a book exhibition.",
       "level": 1,
       "accepted_variants": []
     },
@@ -734,7 +734,7 @@
       "emoji": "🏟️",
       "image": null,
       "audio": null,
-      "example": "The match is at the stadium.",
+      "example": "I'll get up early tomorrow, so I can be at the stadium on time.",
       "level": 1,
       "accepted_variants": []
     },
@@ -747,7 +747,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Football is an outdoor activity.",
+      "example": "We love outdoor activities, so we spend every Saturday playing sports.",
       "level": 1,
       "accepted_variants": []
     },
@@ -760,7 +760,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I am helping my mum decorate the house.",
+      "example": "I'm helping decorate the house, and my brother is busy cooking.",
       "level": 1,
       "accepted_variants": []
     },
@@ -773,7 +773,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Please follow these instructions.",
+      "example": "I'll write him some instructions, and I hope he'll follow them.",
       "level": 1,
       "accepted_variants": []
     },
@@ -786,7 +786,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I read books in my free time.",
+      "example": "What do you do in your free time?",
       "level": 1,
       "accepted_variants": []
     },
@@ -838,7 +838,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I am thirsty after the race.",
+      "example": "The Haunted Theatre is about a thirsty ghost.",
       "level": 2,
       "accepted_variants": []
     },
@@ -890,7 +890,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "They make TV shows in this studio.",
+      "example": "There are thirty people in the studio.",
       "level": 2,
       "accepted_variants": []
     },
@@ -903,7 +903,7 @@
       "emoji": "👻",
       "image": null,
       "audio": null,
-      "example": "The ghost in this film is very funny.",
+      "example": "The Haunted Theatre is about a thirsty ghost.",
       "level": 2,
       "accepted_variants": []
     },
@@ -916,7 +916,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Jerry is a famous cartoon character.",
+      "example": "They enjoy the funny and colourful cartoon characters.",
       "level": 2,
       "accepted_variants": []
     },
@@ -929,7 +929,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "A wildlife programme shows animals in nature.",
+      "example": "A wildlife programme is a programme about nature.",
       "level": 2,
       "accepted_variants": [
         "wildlife program"
@@ -959,7 +959,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "My favourite actor is in this film.",
+      "example": "There are stars for famous actors and actresses like Marilyn Monroe.",
       "level": 2,
       "accepted_variants": []
     },
@@ -972,7 +972,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The actress plays a kind teacher.",
+      "example": "There are stars for famous actors and actresses like Marilyn Monroe.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1000,7 +1000,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The audience laughed at the clown.",
+      "example": "Who makes up the largest TV audience in the USA?",
       "level": 2,
       "accepted_variants": []
     },
@@ -1052,7 +1052,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The comedian makes everyone laugh.",
+      "example": "They can laugh with the comedians.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1065,7 +1065,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "He is a famous actor.",
+      "example": "Who do you think is the most famous cartoon character?",
       "level": 2,
       "accepted_variants": []
     },
@@ -1078,7 +1078,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The inventor made one of the first televisions.",
+      "example": "The inventor of television did not allow his children to watch TV.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1104,7 +1104,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Too much TV can harm your eyes.",
+      "example": "What part of the body does watching too much TV harm?",
       "level": 2,
       "accepted_variants": [
         "harms"
@@ -1119,9 +1119,12 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Children should take part in outdoor activities.",
+      "example": "It keeps children from taking part in outdoor activities.",
       "level": 2,
-      "accepted_variants": []
+      "accepted_variants": [
+        "taking part in",
+        "takes part in"
+      ]
     },
     {
       "id": "u7-v-82",
@@ -1145,7 +1148,7 @@
       "emoji": "🌕",
       "image": null,
       "audio": null,
-      "example": "In 1969, millions of people watched the first walk on the Moon.",
+      "example": "When man first walked on the Moon, over 600 million people watched the programme.",
       "level": 2,
       "accepted_variants": [
         "moon"
@@ -1160,7 +1163,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Many people work in the film industry.",
+      "example": "Hollywood is now known as the centre of the American film industry.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1173,7 +1176,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "You can see many movie stars in Hollywood.",
+      "example": "Hollywood, in Los Angeles, is full of movie studios and movie stars.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1186,7 +1189,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The ghost film is frightening.",
+      "example": "The Haunted Theatre is frightening, but children love it.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1199,7 +1202,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The idea of the show is original.",
+      "example": "I like it because it's funny, exciting and original.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1212,7 +1215,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We become creative when we make things.",
+      "example": "I like it because we become creative.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1225,7 +1228,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This programme is interesting and useful.",
+      "example": "I like it because it's interesting and useful.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1238,7 +1241,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Don't throw away these old boxes.",
+      "example": "We learn to save and make things from items we throw away.",
       "level": 2,
       "accepted_variants": []
     },
@@ -1251,7 +1254,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Good programmes educate young viewers about green activism.",
+      "example": "Good programmes educate nature lovers about green activism.",
       "level": 3,
       "accepted_variants": [
         "educates"
@@ -1292,7 +1295,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The main attraction of the show is its prizes.",
+      "example": "The attraction of this game show is its exciting prizes.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1318,7 +1321,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The old stage was unattractive, so they decorated it attractively.",
+      "example": "The old stage was unattractive and unloved, so they decorated it attractively.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1359,7 +1362,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The science video is short but instructive.",
+      "example": "The science video is short, intelligible and instructive.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1372,7 +1375,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "One hour of TV a day is reasonable.",
+      "example": "Dad speaks reasonably and gives us a reasonable time for TV.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1385,7 +1388,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "It is unreasonable to say no when she asks reasonably.",
+      "example": "It's unreasonable to expect children not to watch any TV.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1398,7 +1401,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "My TV time depends on my homework.",
+      "example": "My TV viewing time depends on my homework completion.",
       "level": 3,
       "accepted_variants": [
         "depends on"
@@ -1467,7 +1470,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The repeated songs make the show repetitive.",
+      "example": "The repeated songs make the show repetitive and unenjoyable.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1480,7 +1483,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The game is repeatable, so he played it repeatedly.",
+      "example": "The game is repeatable, so he played it repeatedly on the train.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1493,7 +1496,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I hate the repetition of advertisements.",
+      "example": "I hate the repetition of advertisements during movies.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1506,7 +1509,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "A boring film is unenjoyable. It gives us no enjoyment.",
+      "example": "We spent the evening enjoyably. The film gave us a lot of enjoyment.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1519,7 +1522,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We spent the evening enjoyably with an enjoyable film.",
+      "example": "Weekend TV programmes are very enjoyable for our family.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1545,7 +1548,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Her answers are intelligible, and she speaks intelligently.",
+      "example": "She answered the quiz questions intelligently.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1558,7 +1561,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Active children actively take part in outdoor games.",
+      "example": "Children become active when playing video games on TV.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1571,7 +1574,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Watching TV all day makes you inactive.",
+      "example": "Don't be inactive. Actively take part in outdoor games.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1597,7 +1600,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "That lovable puppy on TV looks lovely.",
+      "example": "That puppy on the TV commercial looks so lovely!",
       "level": 3,
       "accepted_variants": []
     },
@@ -1610,7 +1613,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The loving mother smiles lovingly at her baby.",
+      "example": "The loving mother smiles lovingly at her lovable baby.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1623,7 +1626,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Animal lovers enjoy this documentary.",
+      "example": "They are watching a documentary about animals.",
       "level": 3,
       "accepted_variants": [
         "documentaries"
@@ -1666,7 +1669,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Clever contestants win the quiz show.",
+      "example": "The quiz show host is very clever and knows many things.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1679,7 +1682,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "My grandmother enjoys watching cooking shows.",
+      "example": "My grandmother enjoys watching cooking shows in the afternoon.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1692,7 +1695,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Some families watch the same soap opera for years.",
+      "example": "In Brazil, people watch soap operas every day.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1705,7 +1708,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The drama is about an unloved child.",
+      "example": "In Korea, people love drama shows.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1718,7 +1721,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I don't like horror films because they are scary.",
+      "example": "She doesn't like horror films because they are too scary.",
       "level": 3,
       "accepted_variants": [
         "horror movie"
@@ -1733,10 +1736,12 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Jenny likes action films and adventure stories.",
+      "example": "Jenny likes action movies, and she also enjoys romantic films.",
       "level": 3,
       "accepted_variants": [
-        "action movie"
+        "action movie",
+        "action films",
+        "action movies"
       ]
     },
     {
@@ -1748,7 +1753,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "She also enjoys romantic films.",
+      "example": "Jenny likes action movies, and she also enjoys romantic films.",
       "level": 3,
       "accepted_variants": [
         "romantic movie"
@@ -1763,7 +1768,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Each episode is forty-five minutes long.",
+      "example": "How long is each episode of this series? 45 minutes.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1776,7 +1781,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This contestant has a special singing ability.",
+      "example": "Quiz shows depend on having smart contestants.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1789,7 +1794,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The reporter is standing in a busy street.",
+      "example": "The reporter is standing on a busy street for the live news.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1802,7 +1807,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "The presenter reads the news at seven.",
+      "example": "The presenter has a special ability to read the news clearly.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1815,7 +1820,7 @@
       "emoji": "🎬",
       "image": null,
       "audio": null,
-      "example": "The director tells the actors what to do.",
+      "example": "The director tells the actors what to do in the adventure film.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1828,7 +1833,7 @@
       "emoji": "🎥",
       "image": null,
       "audio": null,
-      "example": "The camera films animals from many angles.",
+      "example": "The camera person films animals from many angles.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1841,7 +1846,7 @@
       "emoji": "📡",
       "image": null,
       "audio": null,
-      "example": "They broadcast the final match live.",
+      "example": "They broadcast the final match live, not a violent film.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1854,7 +1859,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "I can't find the remote control.",
+      "example": "I cannot find the remote control.",
       "level": 3,
       "accepted_variants": [
         "remote"
@@ -1869,7 +1874,7 @@
       "emoji": "🔋",
       "image": null,
       "audio": null,
-      "example": "The batteries of the remote control are dead.",
+      "example": "The batteries might be dead. Try changing them.",
       "level": 3,
       "accepted_variants": [
         "batteries"
@@ -1884,7 +1889,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Don't sit too close to the screen.",
+      "example": "Children should not sit too close to the screen.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1897,7 +1902,7 @@
       "emoji": "🔊",
       "image": null,
       "audio": null,
-      "example": "Dad turns down the volume when I study.",
+      "example": "My father always turns down the volume when I study.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1910,7 +1915,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Turn on the TV. The picture quality is very good.",
+      "example": "How do you turn on the TV? Press the power button.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1936,7 +1941,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Please turn down the music. It is too loud.",
+      "example": "The TV is very loud, so please turn down the volume.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1949,7 +1954,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "We didn't have cable TV last year.",
+      "example": "I don't have cable TV, so I can't watch that channel.",
       "level": 3,
       "accepted_variants": [
         "cable television"
@@ -1964,7 +1969,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "This film has Vietnamese subtitles.",
+      "example": "Subtitles are available.",
       "level": 3,
       "accepted_variants": []
     },
@@ -1977,7 +1982,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "There are too many advertisements during the film.",
+      "example": "Bright colours on TV ads attract children's attention.",
       "level": 3,
       "accepted_variants": [
         "advert",
@@ -1994,7 +1999,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Television is a popular form of entertainment.",
+      "example": "Television is one of the most popular forms of entertainment in modern life.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2007,7 +2012,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Prime time is between seven and ten in the evening.",
+      "example": "The time between 7 PM and 10 PM is called prime time.",
       "level": 3,
       "accepted_variants": [
         "primetime"
@@ -2022,7 +2027,7 @@
       "emoji": "🗳️",
       "image": null,
       "audio": null,
-      "example": "Viewers vote for their favourite singer by phone.",
+      "example": "People at home vote for their favourite performer by phone.",
       "level": 3,
       "accepted_variants": [
         "votes"
@@ -2037,7 +2042,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Many people follow actors on social media.",
+      "example": "Many people follow their favourite actors on social media.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2050,7 +2055,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Mum learns new recipes from cooking shows.",
+      "example": "My mother loves cooking shows. She learns new recipes from them.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2063,7 +2068,7 @@
       "emoji": "🍿",
       "image": null,
       "audio": null,
-      "example": "We eat popcorn when we watch films.",
+      "example": "Many Americans eat popcorn when they watch TV.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2076,7 +2081,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "That film is too scary for me.",
+      "example": "Why don't you like horror movies? Because they're scary.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2089,7 +2094,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Mr Bean is a humorous character.",
+      "example": "Mr. Bean is a humorous TV character who makes everyone laugh.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2102,7 +2107,7 @@
       "emoji": "👀",
       "image": null,
       "audio": null,
-      "example": "Too much TV is bad for your eyesight.",
+      "example": "Watching too much television can cause problems like poor eyesight.",
       "level": 3,
       "accepted_variants": []
     },
@@ -2115,7 +2120,7 @@
       "emoji": null,
       "image": null,
       "audio": null,
-      "example": "Parents should limit TV time and violent programmes.",
+      "example": "However, it's important to limit screen time and balance it with other activities.",
       "level": 3,
       "accepted_variants": [
         "limits"
@@ -2184,33 +2189,33 @@
       "id": "u7-p-03",
       "review": "approved",
       "level": 1,
-      "text": "I like films, but my brother prefers cartoons.",
-      "meaning_vi": "Mình thích phim, nhưng em trai mình thích phim hoạt hình hơn.",
+      "text": "I like watching cartoons, but my brother likes watching sports.",
+      "meaning_vi": "Mình thích xem phim hoạt hình, nhưng em trai mình thích xem thể thao.",
       "audio": null,
-      "frame": "I like films, but my brother prefers ___.",
+      "frame": "I like watching cartoons, but my brother likes watching ___.",
       "slot_options": [
-        "cartoons",
         "sports",
-        "comedies"
+        "comedies",
+        "game shows"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích phim, nhưng em trai mình thích phim hoạt hình hơn.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích xem phim hoạt hình, nhưng em trai mình thích xem thể thao.",
       "free_required": [
         [
-          "i like films"
+          "i like watching cartoons"
         ],
         [
           "but"
         ],
         [
-          "prefers"
+          "likes watching"
         ],
         [
-          "cartoons",
           "sports",
-          "comedies"
+          "comedies",
+          "game shows"
         ]
       ],
-      "free_example": "I like films, but my brother prefers cartoons."
+      "free_example": "I like watching cartoons, but my brother likes watching sports."
     },
     {
       "id": "u7-p-04",
@@ -2282,16 +2287,16 @@
       "id": "u7-p-06",
       "review": "approved",
       "level": 1,
-      "text": "In our group, Mai likes sports programmes.",
-      "meaning_vi": "Trong nhóm mình, Mai thích các chương trình thể thao.",
+      "text": "In our group, Mai likes sports programmes on TV.",
+      "meaning_vi": "Trong nhóm mình, Mai thích các chương trình thể thao trên ti vi.",
       "audio": null,
-      "frame": "In our group, Mai likes ___.",
+      "frame": "In our group, Mai likes ___ on TV.",
       "slot_options": [
         "sports programmes",
         "animated films",
         "talent shows"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Trong nhóm mình, Mai thích các chương trình thể thao.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Trong nhóm mình, Mai thích các chương trình thể thao trên ti vi.",
       "free_required": [
         [
           "in our group"
@@ -2304,24 +2309,27 @@
           "sports programs",
           "animated films",
           "talent shows"
+        ],
+        [
+          "on tv"
         ]
       ],
-      "free_example": "In our group, Mai likes sports programmes."
+      "free_example": "In our group, Mai likes sports programmes on TV."
     },
     {
       "id": "u7-p-07",
       "review": "approved",
       "level": 1,
-      "text": "You can watch this programme live on TV.",
-      "meaning_vi": "Bạn có thể xem trực tiếp chương trình này trên ti vi.",
+      "text": "You can watch this programme at the same time it happens.",
+      "meaning_vi": "Bạn có thể xem chương trình này cùng lúc nó diễn ra.",
       "audio": null,
-      "frame": "You can watch this ___ live on TV.",
+      "frame": "You can watch this ___ at the same time it happens.",
       "slot_options": [
         "programme",
         "match",
         "race"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể xem trực tiếp chương trình này trên ti vi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể xem chương trình này cùng lúc nó diễn ra.",
       "free_required": [
         [
           "you can watch"
@@ -2333,19 +2341,22 @@
           "race"
         ],
         [
-          "live"
+          "same time"
+        ],
+        [
+          "happens"
         ]
       ],
-      "free_example": "You can watch this programme live on TV."
+      "free_example": "You can watch this programme at the same time it happens."
     },
     {
       "id": "u7-p-08",
       "review": "approved",
       "level": 1,
-      "text": "A comedy is a film that makes people laugh.",
+      "text": "A comedy is a film which makes people laugh.",
       "meaning_vi": "Phim hài là bộ phim làm mọi người cười.",
       "audio": null,
-      "frame": "A ___ is a film that makes people laugh.",
+      "frame": "A ___ is a film which makes people laugh.",
       "slot_options": [
         "comedy"
       ],
@@ -2361,7 +2372,7 @@
           "makes people laugh"
         ]
       ],
-      "free_example": "A comedy is a film that makes people laugh."
+      "free_example": "A comedy is a film which makes people laugh."
     },
     {
       "id": "u7-p-09",
@@ -2394,16 +2405,19 @@
       "id": "u7-p-10",
       "review": "approved",
       "level": 1,
-      "text": "The theatre opens on the third Thursday of this month.",
-      "meaning_vi": "Nhà hát mở cửa vào ngày thứ Năm thứ ba của tháng này.",
+      "text": "The new theatre opens on Thursday the third.",
+      "meaning_vi": "Nhà hát mới mở cửa vào thứ Năm, ngày mồng ba.",
       "audio": null,
-      "frame": "The ___ opens on the third Thursday of this month.",
+      "frame": "The new ___ opens on Thursday the third.",
       "slot_options": [
         "theatre",
         "stadium"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà hát mở cửa vào ngày thứ Năm thứ ba của tháng này.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà hát mới mở cửa vào thứ Năm, ngày mồng ba.",
       "free_required": [
+        [
+          "the new"
+        ],
         [
           "theatre",
           "stadium"
@@ -2412,13 +2426,13 @@
           "opens"
         ],
         [
-          "third thursday"
+          "thursday"
         ],
         [
-          "month"
+          "third"
         ]
       ],
-      "free_example": "The theatre opens on the third Thursday of this month."
+      "free_example": "The new theatre opens on Thursday the third."
     },
     {
       "id": "u7-p-11",
@@ -2536,10 +2550,10 @@
       "id": "u7-p-15",
       "review": "approved",
       "level": 1,
-      "text": "I am going to a book exhibition.",
+      "text": "I'm going to a book exhibition.",
       "meaning_vi": "Mình sắp đi triển lãm sách.",
       "audio": null,
-      "frame": "I am going to a ___.",
+      "frame": "I'm going to a ___.",
       "slot_options": [
         "book exhibition",
         "talent show",
@@ -2556,31 +2570,36 @@
           "theatre"
         ]
       ],
-      "free_example": "I am going to a book exhibition."
+      "free_example": "I'm going to a book exhibition."
     },
     {
       "id": "u7-p-16",
       "review": "approved",
       "level": 1,
-      "text": "How long is the exhibition on?",
-      "meaning_vi": "Triển lãm diễn ra trong bao lâu?",
+      "text": "How long is it on?",
+      "meaning_vi": "Nó diễn ra trong bao lâu?",
       "audio": null,
-      "frame": "How long is the ___ on?",
+      "frame": "How long is ___ on?",
       "slot_options": [
-        "exhibition",
-        "competition"
+        "it",
+        "the exhibition",
+        "the competition"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Triển lãm diễn ra trong bao lâu?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nó diễn ra trong bao lâu?",
       "free_required": [
         [
-          "how long"
+          "how long is"
         ],
         [
+          "it",
           "exhibition",
           "competition"
+        ],
+        [
+          "on"
         ]
       ],
-      "free_example": "How long is the exhibition on?"
+      "free_example": "How long is it on?"
     },
     {
       "id": "u7-p-17",
@@ -2673,16 +2692,16 @@
       "id": "u7-p-20",
       "review": "approved",
       "level": 1,
-      "text": "It depends, but I like talent shows the most.",
-      "meaning_vi": "Cũng tùy, nhưng mình thích chương trình tìm kiếm tài năng nhất.",
+      "text": "It depends. But I like talent shows the most.",
+      "meaning_vi": "Cũng tùy. Nhưng mình thích chương trình tìm kiếm tài năng nhất.",
       "audio": null,
-      "frame": "It depends, but I like ___ the most.",
+      "frame": "It depends. But I like ___ the most.",
       "slot_options": [
         "talent shows",
         "comedies",
         "game shows"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Cũng tùy, nhưng mình thích chương trình tìm kiếm tài năng nhất.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cũng tùy. Nhưng mình thích chương trình tìm kiếm tài năng nhất.",
       "free_required": [
         [
           "it depends"
@@ -2699,22 +2718,22 @@
           "the most"
         ]
       ],
-      "free_example": "It depends, but I like talent shows the most."
+      "free_example": "It depends. But I like talent shows the most."
     },
     {
       "id": "u7-p-21",
       "review": "approved",
       "level": 1,
-      "text": "Who do you like the most in this cartoon?",
-      "meaning_vi": "Bạn thích ai nhất trong phim hoạt hình này?",
+      "text": "Who do you like the most in Doraemon?",
+      "meaning_vi": "Bạn thích ai nhất trong phim Doraemon?",
       "audio": null,
-      "frame": "Who do you like the most in this ___?",
+      "frame": "Who do you like the most in ___?",
       "slot_options": [
-        "cartoon",
-        "film",
-        "comedy"
+        "Doraemon",
+        "this cartoon",
+        "this film"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn thích ai nhất trong phim hoạt hình này?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn thích ai nhất trong phim Doraemon?",
       "free_required": [
         [
           "who do you like"
@@ -2723,12 +2742,12 @@
           "the most"
         ],
         [
-          "cartoon",
-          "film",
-          "comedy"
+          "doraemon",
+          "this cartoon",
+          "this film"
         ]
       ],
-      "free_example": "Who do you like the most in this cartoon?"
+      "free_example": "Who do you like the most in Doraemon?"
     },
     {
       "id": "u7-p-22",
@@ -2758,25 +2777,26 @@
       "id": "u7-p-23",
       "review": "approved",
       "level": 1,
-      "text": "Where do you play football?",
-      "meaning_vi": "Bạn chơi bóng đá ở đâu?",
+      "text": "Where do you play?",
+      "meaning_vi": "Bạn chơi ở đâu?",
       "audio": null,
       "frame": "Where do you ___?",
       "slot_options": [
-        "play football",
-        "watch films"
+        "play",
+        "watch films",
+        "play football"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn chơi bóng đá ở đâu?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn chơi ở đâu?",
       "free_required": [
         [
           "where do you"
         ],
         [
-          "play football",
+          "play",
           "watch films"
         ]
       ],
-      "free_example": "Where do you play football?"
+      "free_example": "Where do you play?"
     },
     {
       "id": "u7-p-24",
@@ -2839,18 +2859,18 @@
       "id": "u7-p-26",
       "review": "approved",
       "level": 1,
-      "text": "I love sports, so I spend a lot of time outdoors.",
-      "meaning_vi": "Mình rất thích thể thao, nên mình dành nhiều thời gian ngoài trời.",
+      "text": "I enjoy sports, so I spend a lot of time outdoors.",
+      "meaning_vi": "Mình thích thể thao, nên mình dành nhiều thời gian ngoài trời.",
       "audio": null,
-      "frame": "I love ___, so I spend a lot of time outdoors.",
+      "frame": "I enjoy ___, so I spend a lot of time outdoors.",
       "slot_options": [
         "sports",
         "football"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình rất thích thể thao, nên mình dành nhiều thời gian ngoài trời.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích thể thao, nên mình dành nhiều thời gian ngoài trời.",
       "free_required": [
         [
-          "i love"
+          "i enjoy"
         ],
         [
           "sports",
@@ -2863,28 +2883,31 @@
           "outdoors"
         ]
       ],
-      "free_example": "I love sports, so I spend a lot of time outdoors."
+      "free_example": "I enjoy sports, so I spend a lot of time outdoors."
     },
     {
       "id": "u7-p-27",
       "review": "approved",
       "level": 1,
-      "text": "I am decorating the room, and my sister is busy cooking.",
-      "meaning_vi": "Mình đang trang trí căn phòng, còn chị mình đang bận nấu ăn.",
+      "text": "I'm helping decorate the house, and my brother is busy cooking.",
+      "meaning_vi": "Mình đang giúp trang trí nhà, còn anh mình đang bận nấu ăn.",
       "audio": null,
-      "frame": "I am decorating the ___, and my sister is busy cooking.",
+      "frame": "I'm helping decorate the ___, and my brother is busy cooking.",
       "slot_options": [
-        "room",
-        "house"
+        "house",
+        "room"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình đang trang trí căn phòng, còn chị mình đang bận nấu ăn.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình đang giúp trang trí nhà, còn anh mình đang bận nấu ăn.",
       "free_required": [
         [
-          "decorating"
+          "helping"
         ],
         [
-          "room",
-          "house"
+          "decorate"
+        ],
+        [
+          "house",
+          "room"
         ],
         [
           "and"
@@ -2893,41 +2916,40 @@
           "busy cooking"
         ]
       ],
-      "free_example": "I am decorating the room, and my sister is busy cooking."
+      "free_example": "I'm helping decorate the house, and my brother is busy cooking."
     },
     {
       "id": "u7-p-28",
       "review": "approved",
       "level": 1,
-      "text": "I will get up early, so I can be on time.",
-      "meaning_vi": "Mình sẽ dậy sớm để có thể đến đúng giờ.",
+      "text": "I'll get up early tomorrow, so I can be at the stadium on time.",
+      "meaning_vi": "Mai mình sẽ dậy sớm để có thể đến sân vận động đúng giờ.",
       "audio": null,
-      "frame": "I will get up ___, so I can be on time.",
+      "frame": "I'll get up early tomorrow, so I can be at the ___ on time.",
       "slot_options": [
-        "early",
-        "at six"
+        "stadium",
+        "theatre"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình sẽ dậy sớm để có thể đến đúng giờ.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mai mình sẽ dậy sớm để có thể đến sân vận động đúng giờ.",
       "free_required": [
         [
-          "will",
-          "i'll"
+          "get up early"
         ],
         [
-          "get up"
-        ],
-        [
-          "early",
-          "at six"
+          "tomorrow"
         ],
         [
           "so"
         ],
         [
+          "stadium",
+          "theatre"
+        ],
+        [
           "on time"
         ]
       ],
-      "free_example": "I will get up early, so I can be on time."
+      "free_example": "I'll get up early tomorrow, so I can be at the stadium on time."
     },
     {
       "id": "u7-p-29",
@@ -2994,10 +3016,10 @@
       "id": "u7-p-31",
       "review": "approved",
       "level": 1,
-      "text": "I'm tired, so I will go to bed early.",
+      "text": "I'm tired, so I'll go to bed early.",
       "meaning_vi": "Mình mệt, nên mình sẽ đi ngủ sớm.",
       "audio": null,
-      "frame": "I'm ___, so I will go to bed early.",
+      "frame": "I'm ___, so I'll go to bed early.",
       "slot_options": [
         "tired",
         "busy tomorrow"
@@ -3015,28 +3037,27 @@
           "go to bed early"
         ]
       ],
-      "free_example": "I'm tired, so I will go to bed early."
+      "free_example": "I'm tired, so I'll go to bed early."
     },
     {
       "id": "u7-p-32",
       "review": "approved",
       "level": 1,
-      "text": "We trained hard, and we won the game.",
-      "meaning_vi": "Chúng mình tập luyện chăm chỉ, và chúng mình đã thắng trận.",
+      "text": "We trained hard, so we won the game.",
+      "meaning_vi": "Chúng mình tập luyện chăm chỉ, nên chúng mình đã thắng trận.",
       "audio": null,
-      "frame": "We trained hard, and we won the ___.",
+      "frame": "We trained hard, so we won the ___.",
       "slot_options": [
         "game",
         "race",
         "competition"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình tập luyện chăm chỉ, và chúng mình đã thắng trận.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình tập luyện chăm chỉ, nên chúng mình đã thắng trận.",
       "free_required": [
         [
           "trained hard"
         ],
         [
-          "and",
           "so"
         ],
         [
@@ -3048,16 +3069,16 @@
           "competition"
         ]
       ],
-      "free_example": "We trained hard, and we won the game."
+      "free_example": "We trained hard, so we won the game."
     },
     {
       "id": "u7-p-33",
       "review": "approved",
       "level": 1,
-      "text": "The programme is interesting, but it is too long.",
+      "text": "The programme is interesting, but it's too long.",
       "meaning_vi": "Chương trình thú vị, nhưng quá dài.",
       "audio": null,
-      "frame": "The programme is ___, but it is too long.",
+      "frame": "The programme is ___, but it's too long.",
       "slot_options": [
         "interesting",
         "funny",
@@ -3081,22 +3102,25 @@
           "too long"
         ]
       ],
-      "free_example": "The programme is interesting, but it is too long."
+      "free_example": "The programme is interesting, but it's too long."
     },
     {
       "id": "u7-p-34",
       "review": "approved",
       "level": 1,
-      "text": "I will write some instructions, and I hope he will follow them.",
-      "meaning_vi": "Mình sẽ viết vài lời hướng dẫn, và mình hi vọng bạn ấy sẽ làm theo.",
+      "text": "I'll write him some instructions, and I hope he'll follow them.",
+      "meaning_vi": "Mình sẽ viết cho bạn ấy vài lời hướng dẫn, và mình hi vọng bạn ấy sẽ làm theo.",
       "audio": null,
-      "frame": "I will write some ___, and I hope he will follow them.",
+      "frame": "I'll write him some ___, and I hope he'll follow them.",
       "slot_options": [
         "instructions",
         "notes"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình sẽ viết vài lời hướng dẫn, và mình hi vọng bạn ấy sẽ làm theo.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình sẽ viết cho bạn ấy vài lời hướng dẫn, và mình hi vọng bạn ấy sẽ làm theo.",
       "free_required": [
+        [
+          "write him"
+        ],
         [
           "instructions",
           "notes"
@@ -3111,16 +3135,16 @@
           "follow them"
         ]
       ],
-      "free_example": "I will write some instructions, and I hope he will follow them."
+      "free_example": "I'll write him some instructions, and I hope he'll follow them."
     },
     {
       "id": "u7-p-35",
       "review": "approved",
       "level": 1,
-      "text": "My sister is good at school, but I am not.",
+      "text": "My sister is good at school, but I'm not.",
       "meaning_vi": "Chị mình học giỏi ở trường, còn mình thì không.",
       "audio": null,
-      "frame": "My sister is good at ___, but I am not.",
+      "frame": "My sister is good at ___, but I'm not.",
       "slot_options": [
         "school",
         "maths",
@@ -3140,11 +3164,10 @@
           "but"
         ],
         [
-          "i am not",
-          "i'm not"
+          "i am not"
         ]
       ],
-      "free_example": "My sister is good at school, but I am not."
+      "free_example": "My sister is good at school, but I'm not."
     },
     {
       "id": "u7-p-36",
@@ -3181,46 +3204,52 @@
       "id": "u7-p-37",
       "review": "approved",
       "level": 1,
-      "text": "Why do you like this programme?",
-      "meaning_vi": "Vì sao bạn thích chương trình này?",
+      "text": "Why do you like the Wildlife programme?",
+      "meaning_vi": "Vì sao bạn thích chương trình Thế giới hoang dã?",
       "audio": null,
-      "frame": "Why do you like this ___?",
+      "frame": "Why do you like the ___ programme?",
       "slot_options": [
-        "programme",
-        "cartoon",
-        "channel"
+        "Wildlife",
+        "Science",
+        "Sports"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Vì sao bạn thích chương trình này?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì sao bạn thích chương trình Thế giới hoang dã?",
       "free_required": [
         [
           "why do you like"
         ],
         [
+          "wildlife",
+          "science",
+          "sports"
+        ],
+        [
           "programme",
-          "program",
-          "cartoon",
-          "channel"
+          "program"
         ]
       ],
-      "free_example": "Why do you like this programme?"
+      "free_example": "Why do you like the Wildlife programme?"
     },
     {
       "id": "u7-p-38",
       "review": "approved",
       "level": 1,
-      "text": "I like it because I can see animals in real life.",
-      "meaning_vi": "Mình thích vì có thể thấy động vật trong đời sống thật.",
+      "text": "Because I can see the animals in their real life.",
+      "meaning_vi": "Vì mình có thể thấy các con vật trong đời sống thật của chúng.",
       "audio": null,
-      "frame": "I like it because I can see ___ in real life.",
+      "frame": "Because I can see the ___ in their real life.",
       "slot_options": [
         "animals",
         "dolphins",
         "tigers"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích vì có thể thấy động vật trong đời sống thật.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì mình có thể thấy các con vật trong đời sống thật của chúng.",
       "free_required": [
         [
-          "i like it because"
+          "because"
+        ],
+        [
+          "i can see"
         ],
         [
           "animals",
@@ -3231,22 +3260,22 @@
           "real life"
         ]
       ],
-      "free_example": "I like it because I can see animals in real life."
+      "free_example": "Because I can see the animals in their real life."
     },
     {
       "id": "u7-p-39",
       "review": "approved",
       "level": 1,
-      "text": "Many cartoons on TV are from Japan.",
-      "meaning_vi": "Nhiều phim hoạt hình trên ti vi đến từ Nhật Bản.",
+      "text": "Pokémon cartoons are from Japan.",
+      "meaning_vi": "Phim hoạt hình Pokémon là của Nhật Bản.",
       "audio": null,
-      "frame": "Many cartoons on TV are from ___.",
+      "frame": "___ cartoons are from Japan.",
       "slot_options": [
-        "Japan",
-        "the USA",
-        "Viet Nam"
+        "Pokémon",
+        "Many",
+        "These"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Nhiều phim hoạt hình trên ti vi đến từ Nhật Bản.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phim hoạt hình Pokémon là của Nhật Bản.",
       "free_required": [
         [
           "cartoons"
@@ -3255,28 +3284,26 @@
           "are from"
         ],
         [
-          "japan",
-          "the usa",
-          "viet nam"
+          "japan"
         ]
       ],
-      "free_example": "Many cartoons on TV are from Japan."
+      "free_example": "Pokémon cartoons are from Japan."
     },
     {
       "id": "u7-p-40",
       "review": "approved",
       "level": 1,
-      "text": "In the past, there was no TV on Thursdays in Iceland.",
-      "meaning_vi": "Ngày trước, ở Iceland không có ti vi vào thứ Năm.",
+      "text": "In Iceland, there was no TV on Thursdays before 1986.",
+      "meaning_vi": "Ở Iceland, trước năm 1986 không có ti vi vào thứ Năm.",
       "audio": null,
-      "frame": "In the past, there was no TV on ___ in Iceland.",
+      "frame": "In Iceland, there was no TV on ___ before 1986.",
       "slot_options": [
         "Thursdays"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Ngày trước, ở Iceland không có ti vi vào thứ Năm.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ở Iceland, trước năm 1986 không có ti vi vào thứ Năm.",
       "free_required": [
         [
-          "in the past"
+          "iceland"
         ],
         [
           "there was no tv"
@@ -3284,58 +3311,60 @@
         [
           "thursdays",
           "thursday"
+        ],
+        [
+          "before"
         ]
       ],
-      "free_example": "In the past, there was no TV on Thursdays in Iceland."
+      "free_example": "In Iceland, there was no TV on Thursdays before 1986."
     },
     {
       "id": "u7-p-41",
       "review": "approved",
       "level": 1,
-      "text": "People in eighty countries watch this programme today.",
-      "meaning_vi": "Ngày nay người dân ở tám mươi nước xem chương trình này.",
+      "text": "People in 80 countries watch it today.",
+      "meaning_vi": "Ngày nay người dân ở 80 nước xem chương trình này.",
       "audio": null,
-      "frame": "People in ___ countries watch this programme today.",
+      "frame": "People in ___ countries watch it today.",
       "slot_options": [
-        "eighty",
+        "80",
         "many"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Ngày nay người dân ở tám mươi nước xem chương trình này.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ngày nay người dân ở 80 nước xem chương trình này.",
       "free_required": [
         [
-          "people"
+          "people in"
         ],
         [
-          "eighty",
+          "80",
           "many"
         ],
         [
           "countries"
         ],
         [
-          "watch"
+          "watch it"
         ]
       ],
-      "free_example": "People in eighty countries watch this programme today."
+      "free_example": "People in 80 countries watch it today."
     },
     {
       "id": "u7-p-42",
       "review": "approved",
       "level": 1,
-      "text": "It is about a clever fox and his friend.",
-      "meaning_vi": "Phim kể về một con cáo lanh lợi và bạn của nó.",
+      "text": "It's about a clever fox called Fatty and his friend.",
+      "meaning_vi": "Phim kể về một con cáo lanh lợi tên là Fatty và bạn của nó.",
       "audio": null,
-      "frame": "It is about a clever ___ and his friend.",
+      "frame": "It's about a clever ___ called Fatty and his friend.",
       "slot_options": [
         "fox",
         "mouse",
         "dolphin"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Phim kể về một con cáo lanh lợi và bạn của nó.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phim kể về một con cáo lanh lợi tên là Fatty và bạn của nó.",
       "free_required": [
         [
-          "it is about",
-          "it's about"
+          "it is about"
         ],
         [
           "clever"
@@ -3349,7 +3378,7 @@
           "friend"
         ]
       ],
-      "free_example": "It is about a clever fox and his friend."
+      "free_example": "It's about a clever fox called Fatty and his friend."
     },
     {
       "id": "u7-p-43",
@@ -3388,18 +3417,21 @@
       "id": "u7-p-44",
       "review": "approved",
       "level": 1,
-      "text": "I like it because it has cute characters and fun songs.",
-      "meaning_vi": "Mình thích vì phim có nhân vật dễ thương và bài hát vui nhộn.",
+      "text": "I like Let's Learn because it has cute characters and fun songs.",
+      "meaning_vi": "Mình thích Let's Learn vì chương trình có nhân vật dễ thương và bài hát vui nhộn.",
       "audio": null,
-      "frame": "I like it because it has ___ and fun songs.",
+      "frame": "I like Let's Learn because it has ___ and fun songs.",
       "slot_options": [
         "cute characters",
         "funny clips"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích vì phim có nhân vật dễ thương và bài hát vui nhộn.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích Let's Learn vì chương trình có nhân vật dễ thương và bài hát vui nhộn.",
       "free_required": [
         [
-          "i like it because"
+          "i like"
+        ],
+        [
+          "because it has"
         ],
         [
           "cute characters",
@@ -3409,100 +3441,97 @@
           "fun songs"
         ]
       ],
-      "free_example": "I like it because it has cute characters and fun songs."
+      "free_example": "I like Let's Learn because it has cute characters and fun songs."
     },
     {
       "id": "u7-p-45",
       "review": "approved",
       "level": 1,
-      "text": "What time is the sports programme on?",
-      "meaning_vi": "Mấy giờ chiếu chương trình thể thao?",
+      "text": "What time is the Sports programme?",
+      "meaning_vi": "Chương trình Thể thao chiếu lúc mấy giờ?",
       "audio": null,
-      "frame": "What time is the ___ programme on?",
+      "frame": "What time is the ___ programme?",
       "slot_options": [
-        "sports",
-        "science",
-        "animal"
+        "Sports",
+        "Science",
+        "Wildlife"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mấy giờ chiếu chương trình thể thao?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình Thể thao chiếu lúc mấy giờ?",
       "free_required": [
         [
-          "what time"
+          "what time is"
         ],
         [
           "sports",
           "science",
-          "animal"
+          "wildlife"
         ],
         [
           "programme",
           "program"
         ]
       ],
-      "free_example": "What time is the sports programme on?"
+      "free_example": "What time is the Sports programme?"
     },
     {
       "id": "u7-p-46",
       "review": "approved",
       "level": 1,
-      "text": "The comedy is on at nine, and the game show is on at eleven.",
-      "meaning_vi": "Phim hài chiếu lúc chín giờ, còn trò chơi truyền hình chiếu lúc mười một giờ.",
+      "text": "Ocean Life is on at seven thirty, and Laughing out Loud comes next at eight.",
+      "meaning_vi": "Ocean Life chiếu lúc bảy giờ rưỡi, tiếp theo là Laughing out Loud lúc tám giờ.",
       "audio": null,
-      "frame": "The comedy is on at nine, and the ___ is on at eleven.",
+      "frame": "___ is on at seven thirty, and Laughing out Loud comes next at eight.",
       "slot_options": [
-        "game show",
-        "talent show",
-        "animal programme"
+        "Ocean Life",
+        "The comedy",
+        "The game show"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Phim hài chiếu lúc chín giờ, còn trò chơi truyền hình chiếu lúc mười một giờ.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ocean Life chiếu lúc bảy giờ rưỡi, tiếp theo là Laughing out Loud lúc tám giờ.",
       "free_required": [
         [
-          "comedy"
+          "is on at"
         ],
         [
-          "at nine"
+          "seven thirty"
         ],
         [
           "and"
         ],
         [
-          "game show",
-          "talent show",
-          "animal programme",
-          "animal program"
+          "comes next"
         ],
         [
-          "eleven"
+          "eight"
         ]
       ],
-      "free_example": "The comedy is on at nine, and the game show is on at eleven."
+      "free_example": "Ocean Life is on at seven thirty, and Laughing out Loud comes next at eight."
     },
     {
       "id": "u7-p-47",
       "review": "approved",
       "level": 1,
-      "text": "I want to know more about plants and animals.",
-      "meaning_vi": "Mình muốn biết thêm về cây cối và động vật.",
+      "text": "He wants to know more about dogs and cats.",
+      "meaning_vi": "Bạn ấy muốn biết thêm về chó và mèo.",
       "audio": null,
-      "frame": "I want to know more about ___.",
+      "frame": "He wants to know more about ___.",
       "slot_options": [
-        "plants and animals",
-        "dogs and cats"
+        "dogs and cats",
+        "plants and animals"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình muốn biết thêm về cây cối và động vật.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn ấy muốn biết thêm về chó và mèo.",
       "free_required": [
         [
-          "i want to"
+          "he wants to"
         ],
         [
           "know more about"
         ],
         [
-          "plants and animals",
-          "dogs and cats"
+          "dogs and cats",
+          "plants and animals"
         ]
       ],
-      "free_example": "I want to know more about plants and animals."
+      "free_example": "He wants to know more about dogs and cats."
     },
     {
       "id": "u7-p-48",
@@ -3825,88 +3854,84 @@
       "id": "u7-p-59",
       "review": "approved",
       "level": 1,
-      "text": "I have a lot of homework, so I can't watch the film tonight.",
-      "meaning_vi": "Mình có nhiều bài tập về nhà, nên tối nay không xem phim được.",
+      "text": "I have a lot of homework tonight, so I can't watch Eight Feet Below.",
+      "meaning_vi": "Tối nay mình có nhiều bài tập về nhà, nên mình không xem phim Eight Feet Below được.",
       "audio": null,
-      "frame": "I have a lot of homework, so I can't watch the ___ tonight.",
+      "frame": "I have a lot of homework tonight, so I can't watch ___.",
       "slot_options": [
-        "film",
-        "talent show",
-        "match"
+        "Eight Feet Below",
+        "the film",
+        "the match"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình có nhiều bài tập về nhà, nên tối nay không xem phim được.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tối nay mình có nhiều bài tập về nhà, nên mình không xem phim Eight Feet Below được.",
       "free_required": [
         [
-          "homework"
+          "a lot of homework"
+        ],
+        [
+          "tonight"
         ],
         [
           "so"
         ],
         [
-          "can't",
-          "cannot"
+          "cannot watch"
         ],
         [
-          "film",
-          "talent show",
-          "match"
-        ],
-        [
-          "tonight"
+          "eight feet below",
+          "the film",
+          "the match"
         ]
       ],
-      "free_example": "I have a lot of homework, so I can't watch the film tonight."
+      "free_example": "I have a lot of homework tonight, so I can't watch Eight Feet Below."
     },
     {
       "id": "u7-p-60",
       "review": "approved",
       "level": 1,
-      "text": "It is a famous TV series, but I don't like it.",
-      "meaning_vi": "Đó là một bộ phim truyền hình nổi tiếng, nhưng mình không thích.",
+      "text": "Along the Coast is a famous TV series, but I don't like it.",
+      "meaning_vi": "Along the Coast là một bộ phim truyền hình nổi tiếng, nhưng mình không thích.",
       "audio": null,
-      "frame": "It is a famous ___, but I don't like it.",
+      "frame": "Along the Coast is a famous ___, but I don't like it.",
       "slot_options": [
         "TV series",
-        "talent show",
-        "comedy"
+        "film"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Đó là một bộ phim truyền hình nổi tiếng, nhưng mình không thích.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Along the Coast là một bộ phim truyền hình nổi tiếng, nhưng mình không thích.",
       "free_required": [
         [
           "famous"
         ],
         [
           "tv series",
-          "talent show",
-          "comedy"
+          "film"
         ],
         [
           "but"
         ],
         [
-          "don't like it",
           "do not like it"
         ]
       ],
-      "free_example": "It is a famous TV series, but I don't like it."
+      "free_example": "Along the Coast is a famous TV series, but I don't like it."
     },
     {
       "id": "u7-p-61",
       "review": "approved",
       "level": 1,
-      "text": "This is a British channel, but that is a Vietnamese channel.",
-      "meaning_vi": "Đây là kênh của Anh, còn kia là kênh của Việt Nam.",
+      "text": "BBC One is a British channel, but VTV1 is a Vietnamese channel.",
+      "meaning_vi": "BBC One là kênh của Anh, còn VTV1 là kênh của Việt Nam.",
       "audio": null,
-      "frame": "This is a ___ channel, but that is a Vietnamese channel.",
+      "frame": "BBC One is a ___ channel, but VTV1 is a Vietnamese channel.",
       "slot_options": [
         "British",
-        "Japanese"
+        "popular"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Đây là kênh của Anh, còn kia là kênh của Việt Nam.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: BBC One là kênh của Anh, còn VTV1 là kênh của Việt Nam.",
       "free_required": [
         [
           "british",
-          "japanese"
+          "popular"
         ],
         [
           "channel"
@@ -3918,7 +3943,7 @@
           "vietnamese channel"
         ]
       ],
-      "free_example": "This is a British channel, but that is a Vietnamese channel."
+      "free_example": "BBC One is a British channel, but VTV1 is a Vietnamese channel."
     },
     {
       "id": "u7-p-62",
@@ -3948,18 +3973,21 @@
       "id": "u7-p-63",
       "review": "approved",
       "level": 1,
-      "text": "Where do you get information from?",
-      "meaning_vi": "Bạn lấy thông tin từ đâu?",
+      "text": "Where do you prefer to get information from?",
+      "meaning_vi": "Bạn thích lấy thông tin từ đâu hơn?",
       "audio": null,
-      "frame": "Where do you get ___ from?",
+      "frame": "Where do you prefer to get ___ from?",
       "slot_options": [
         "information",
         "instructions"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn lấy thông tin từ đâu?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn thích lấy thông tin từ đâu hơn?",
       "free_required": [
         [
-          "where do you get"
+          "where do you prefer"
+        ],
+        [
+          "get"
         ],
         [
           "information",
@@ -3969,51 +3997,56 @@
           "from"
         ]
       ],
-      "free_example": "Where do you get information from?"
+      "free_example": "Where do you prefer to get information from?"
     },
     {
       "id": "u7-p-64",
       "review": "approved",
       "level": 1,
-      "text": "I watch TV because I have nothing else to do.",
-      "meaning_vi": "Mình xem ti vi vì không có việc gì khác để làm.",
+      "text": "Because I have nothing else to do.",
+      "meaning_vi": "Vì mình không có việc gì khác để làm.",
       "audio": null,
-      "frame": "I ___ because I have nothing else to do.",
+      "frame": "Because I have nothing else to ___.",
       "slot_options": [
-        "watch TV",
-        "read books"
+        "do",
+        "watch",
+        "read"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình xem ti vi vì không có việc gì khác để làm.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì mình không có việc gì khác để làm.",
       "free_required": [
-        [
-          "watch tv",
-          "read books"
-        ],
         [
           "because"
         ],
         [
-          "nothing else to do"
+          "i have nothing else"
+        ],
+        [
+          "do",
+          "watch",
+          "read"
         ]
       ],
-      "free_example": "I watch TV because I have nothing else to do."
+      "free_example": "Because I have nothing else to do."
     },
     {
       "id": "u7-p-65",
       "review": "approved",
       "level": 1,
-      "text": "How long can you live without TV?",
-      "meaning_vi": "Bạn có thể sống thiếu ti vi trong bao lâu?",
+      "text": "How long do you think you can live without TV?",
+      "meaning_vi": "Bạn nghĩ mình có thể sống thiếu ti vi trong bao lâu?",
       "audio": null,
-      "frame": "How long can you live without ___?",
+      "frame": "How long do you think you can live without ___?",
       "slot_options": [
         "TV",
         "cartoons"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể sống thiếu ti vi trong bao lâu?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn nghĩ mình có thể sống thiếu ti vi trong bao lâu?",
       "free_required": [
         [
-          "how long can you"
+          "how long"
+        ],
+        [
+          "do you think"
         ],
         [
           "live without"
@@ -4023,7 +4056,7 @@
           "cartoons"
         ]
       ],
-      "free_example": "How long can you live without TV?"
+      "free_example": "How long do you think you can live without TV?"
     },
     {
       "id": "u7-p-66",
@@ -4057,40 +4090,39 @@
       "id": "u7-p-67",
       "review": "approved",
       "level": 2,
-      "text": "There are thirteen actors in the studio.",
-      "meaning_vi": "Có mười ba diễn viên trong trường quay.",
+      "text": "The theatre is at number thirteen.",
+      "meaning_vi": "Nhà hát ở số mười ba.",
       "audio": null,
-      "frame": "There are ___ actors in the studio.",
+      "frame": "The theatre is at number ___.",
       "slot_options": [
         "thirteen",
-        "thirty"
+        "thirty",
+        "three"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Có mười ba diễn viên trong trường quay.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà hát ở số mười ba.",
       "free_required": [
         [
-          "there are"
+          "theatre"
+        ],
+        [
+          "number"
         ],
         [
           "thirteen",
-          "thirty"
-        ],
-        [
-          "actors"
-        ],
-        [
-          "studio"
+          "thirty",
+          "three"
         ]
       ],
-      "free_example": "There are thirteen actors in the studio."
+      "free_example": "The theatre is at number thirteen."
     },
     {
       "id": "u7-p-68",
       "review": "approved",
       "level": 2,
-      "text": "What is the weather like on Thursday?",
+      "text": "What's the weather like on Thursday?",
       "meaning_vi": "Thời tiết thứ Năm thế nào?",
       "audio": null,
-      "frame": "What is the weather like ___?",
+      "frame": "What's the weather like ___?",
       "slot_options": [
         "on Thursday",
         "there",
@@ -4100,7 +4132,7 @@
       "free_required": [
         [
           "what is",
-          "what's"
+          "what"
         ],
         [
           "weather like"
@@ -4111,37 +4143,39 @@
           "in the north"
         ]
       ],
-      "free_example": "What is the weather like on Thursday?"
+      "free_example": "What's the weather like on Thursday?"
     },
     {
       "id": "u7-p-69",
       "review": "approved",
       "level": 2,
-      "text": "The story is about a thirsty ghost in an old theatre.",
-      "meaning_vi": "Câu chuyện kể về một con ma khát nước trong nhà hát cũ.",
+      "text": "The Haunted Theatre is about a thirsty ghost.",
+      "meaning_vi": "The Haunted Theatre kể về một con ma khát nước.",
       "audio": null,
-      "frame": "The story is about a thirsty ghost in an old ___.",
+      "frame": "___ is about a thirsty ghost.",
       "slot_options": [
-        "theatre",
-        "studio"
+        "The Haunted Theatre",
+        "The film",
+        "The story"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Câu chuyện kể về một con ma khát nước trong nhà hát cũ.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: The Haunted Theatre kể về một con ma khát nước.",
       "free_required": [
         [
+          "theatre",
+          "film",
           "story"
+        ],
+        [
+          "is about"
         ],
         [
           "thirsty"
         ],
         [
           "ghost"
-        ],
-        [
-          "theatre",
-          "studio"
         ]
       ],
-      "free_example": "The story is about a thirsty ghost in an old theatre."
+      "free_example": "The Haunted Theatre is about a thirsty ghost."
     },
     {
       "id": "u7-p-70",
@@ -4320,56 +4354,57 @@
       "id": "u7-p-76",
       "review": "approved",
       "level": 2,
-      "text": "A TV guide gives the time of each programme.",
-      "meaning_vi": "Bảng lịch phát sóng cho biết giờ của từng chương trình.",
+      "text": "A TV guide is a book giving the time of TV programmes.",
+      "meaning_vi": "Bảng lịch phát sóng là cuốn sách cho biết giờ của các chương trình ti vi.",
       "audio": null,
-      "frame": "A TV guide gives the ___ of each programme.",
+      "frame": "A TV guide is a book giving the ___ of TV programmes.",
       "slot_options": [
         "time",
-        "name",
-        "topic"
+        "names"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bảng lịch phát sóng cho biết giờ của từng chương trình.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bảng lịch phát sóng là cuốn sách cho biết giờ của các chương trình ti vi.",
       "free_required": [
         [
           "tv guide"
         ],
         [
-          "time",
-          "name",
-          "topic"
+          "book"
         ],
         [
-          "programme",
-          "program"
+          "time",
+          "names"
+        ],
+        [
+          "programmes",
+          "programs"
         ]
       ],
-      "free_example": "A TV guide gives the time of each programme."
+      "free_example": "A TV guide is a book giving the time of TV programmes."
     },
     {
       "id": "u7-p-77",
       "review": "approved",
       "level": 2,
-      "text": "A TV series is a long story in short parts.",
-      "meaning_vi": "Phim truyền hình nhiều tập là một câu chuyện dài chia thành các phần ngắn.",
+      "text": "A TV series is a long film in short parts.",
+      "meaning_vi": "Phim truyền hình nhiều tập là một bộ phim dài chia thành các phần ngắn.",
       "audio": null,
-      "frame": "A ___ is a long story in short parts.",
+      "frame": "A ___ is a long film in short parts.",
       "slot_options": [
         "TV series"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Phim truyền hình nhiều tập là một câu chuyện dài chia thành các phần ngắn.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phim truyền hình nhiều tập là một bộ phim dài chia thành các phần ngắn.",
       "free_required": [
         [
           "tv series"
         ],
         [
-          "long story"
+          "long film"
         ],
         [
           "short parts"
         ]
       ],
-      "free_example": "A TV series is a long story in short parts."
+      "free_example": "A TV series is a long film in short parts."
     },
     {
       "id": "u7-p-78",
@@ -4404,21 +4439,22 @@
       "id": "u7-p-79",
       "review": "approved",
       "level": 2,
-      "text": "When children watch TV, they can visit faraway lands.",
-      "meaning_vi": "Khi xem ti vi, trẻ em có thể “ghé thăm” những miền đất xa xôi.",
+      "text": "When children are watching the programmes, they can visit far-away lands.",
+      "meaning_vi": "Khi đang xem các chương trình, trẻ em có thể “ghé thăm” những miền đất xa xôi.",
       "audio": null,
-      "frame": "When children watch TV, they can ___.",
+      "frame": "When children are watching the programmes, they can ___.",
       "slot_options": [
-        "visit faraway lands",
+        "visit far-away lands",
         "meet interesting people"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Khi xem ti vi, trẻ em có thể “ghé thăm” những miền đất xa xôi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Khi đang xem các chương trình, trẻ em có thể “ghé thăm” những miền đất xa xôi.",
       "free_required": [
         [
           "when"
         ],
         [
-          "watch tv"
+          "watching the programmes",
+          "watching the programs"
         ],
         [
           "they can"
@@ -4429,34 +4465,40 @@
           "meet interesting people"
         ]
       ],
-      "free_example": "When children watch TV, they can visit faraway lands."
+      "free_example": "When children are watching the programmes, they can visit far-away lands."
     },
     {
       "id": "u7-p-80",
       "review": "approved",
       "level": 2,
-      "text": "You can become a guest at the studio.",
-      "meaning_vi": "Bạn có thể trở thành khách mời ở trường quay.",
+      "text": "They can also become guests at the studio of a programme.",
+      "meaning_vi": "Các em cũng có thể trở thành khách mời ở trường quay của một chương trình.",
       "audio": null,
-      "frame": "You can become a ___ at the studio.",
+      "frame": "They can also become guests at the studio of a ___.",
       "slot_options": [
-        "guest",
-        "star"
+        "programme",
+        "game show",
+        "talent show"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể trở thành khách mời ở trường quay.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các em cũng có thể trở thành khách mời ở trường quay của một chương trình.",
       "free_required": [
         [
-          "you can become"
+          "they can also"
         ],
         [
-          "guest",
-          "star"
+          "become guests"
         ],
         [
           "studio"
+        ],
+        [
+          "programme",
+          "program",
+          "game show",
+          "talent show"
         ]
       ],
-      "free_example": "You can become a guest at the studio."
+      "free_example": "They can also become guests at the studio of a programme."
     },
     {
       "id": "u7-p-81",
@@ -4491,10 +4533,10 @@
       "id": "u7-p-82",
       "review": "approved",
       "level": 2,
-      "text": "Where is Studio One? It is on the second floor.",
+      "text": "Where is Studio 1? On the second floor.",
       "meaning_vi": "Trường quay số 1 ở đâu? Ở trên tầng hai.",
       "audio": null,
-      "frame": "Where is Studio One? It is on the ___ floor.",
+      "frame": "Where is Studio 1? On the ___ floor.",
       "slot_options": [
         "second",
         "first",
@@ -4517,54 +4559,67 @@
           "floor"
         ]
       ],
-      "free_example": "Where is Studio One? It is on the second floor."
+      "free_example": "Where is Studio 1? On the second floor."
     },
     {
       "id": "u7-p-83",
       "review": "approved",
       "level": 2,
-      "text": "Young children make up a large TV audience.",
-      "meaning_vi": "Trẻ nhỏ là một lượng khán giả truyền hình đông đảo.",
+      "text": "Who makes up the largest TV audience in the USA? Pre-school children.",
+      "meaning_vi": "Ai là nhóm khán giả truyền hình đông nhất ở Mỹ? Trẻ em trước tuổi đi học.",
       "audio": null,
-      "frame": "___ make up a large TV audience.",
+      "frame": "Who makes up the largest TV audience in ___? Pre-school children.",
       "slot_options": [
-        "Young children",
-        "Students"
+        "the USA",
+        "Japan",
+        "Viet Nam"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Trẻ nhỏ là một lượng khán giả truyền hình đông đảo.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ai là nhóm khán giả truyền hình đông nhất ở Mỹ? Trẻ em trước tuổi đi học.",
       "free_required": [
         [
-          "young children",
-          "students"
+          "who makes up"
         ],
         [
-          "make up"
+          "largest"
         ],
         [
           "audience"
+        ],
+        [
+          "the usa",
+          "the us",
+          "japan",
+          "viet nam",
+          "vietnam"
+        ],
+        [
+          "children"
         ]
       ],
-      "free_example": "Young children make up a large TV audience."
+      "free_example": "Who makes up the largest TV audience in the USA? Pre-school children."
     },
     {
       "id": "u7-p-84",
       "review": "approved",
       "level": 2,
-      "text": "When did people see the first television?",
-      "meaning_vi": "Người ta nhìn thấy chiếc ti vi đầu tiên vào khi nào?",
+      "text": "When did the inventor create the first television?",
+      "meaning_vi": "Nhà phát minh đã tạo ra chiếc ti vi đầu tiên khi nào?",
       "audio": null,
-      "frame": "When did people see the first ___?",
+      "frame": "When did the inventor create the first ___?",
       "slot_options": [
         "television",
         "cartoon"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Người ta nhìn thấy chiếc ti vi đầu tiên vào khi nào?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà phát minh đã tạo ra chiếc ti vi đầu tiên khi nào?",
       "free_required": [
         [
           "when did"
         ],
         [
-          "see the first"
+          "inventor"
+        ],
+        [
+          "create the first"
         ],
         [
           "television",
@@ -4572,54 +4627,54 @@
           "cartoon"
         ]
       ],
-      "free_example": "When did people see the first television?"
+      "free_example": "When did the inventor create the first television?"
     },
     {
       "id": "u7-p-85",
       "review": "approved",
       "level": 2,
-      "text": "Which country makes great cartoons?",
-      "meaning_vi": "Nước nào làm phim hoạt hình hay?",
+      "text": "Which country is a great cartoon producer?",
+      "meaning_vi": "Nước nào là nơi làm phim hoạt hình lớn?",
       "audio": null,
-      "frame": "Which ___ makes great cartoons?",
+      "frame": "Which country is a great ___ producer?",
       "slot_options": [
-        "country",
-        "channel"
+        "cartoon",
+        "film"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Nước nào làm phim hoạt hình hay?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nước nào là nơi làm phim hoạt hình lớn?",
       "free_required": [
         [
-          "which"
+          "which country"
         ],
         [
-          "country",
-          "channel"
+          "great"
         ],
         [
-          "makes"
+          "cartoon",
+          "film"
         ],
         [
-          "cartoons"
+          "producer"
         ]
       ],
-      "free_example": "Which country makes great cartoons?"
+      "free_example": "Which country is a great cartoon producer?"
     },
     {
       "id": "u7-p-86",
       "review": "approved",
       "level": 2,
-      "text": "Children like cartoons because they are colourful and funny.",
-      "meaning_vi": "Trẻ em thích phim hoạt hình vì chúng nhiều màu sắc và buồn cười.",
+      "text": "Why do children like cartoons? Because they're colourful and funny.",
+      "meaning_vi": "Vì sao trẻ em thích phim hoạt hình? Vì chúng nhiều màu sắc và buồn cười.",
       "audio": null,
-      "frame": "Children like cartoons because they are ___.",
+      "frame": "Why do children like cartoons? Because they're ___.",
       "slot_options": [
         "colourful and funny",
         "short and funny"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Trẻ em thích phim hoạt hình vì chúng nhiều màu sắc và buồn cười.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì sao trẻ em thích phim hoạt hình? Vì chúng nhiều màu sắc và buồn cười.",
       "free_required": [
         [
-          "children like cartoons"
+          "why do children like cartoons"
         ],
         [
           "because"
@@ -4629,22 +4684,21 @@
           "short and funny"
         ]
       ],
-      "free_example": "Children like cartoons because they are colourful and funny."
+      "free_example": "Why do children like cartoons? Because they're colourful and funny."
     },
     {
       "id": "u7-p-87",
       "review": "approved",
       "level": 2,
-      "text": "My brother likes watching TV, but I like going out.",
-      "meaning_vi": "Anh mình thích xem ti vi, còn mình thích ra ngoài chơi.",
+      "text": "My brother likes watching TV, but I like going out with my friends.",
+      "meaning_vi": "Anh mình thích xem ti vi, còn mình thích đi chơi với bạn bè.",
       "audio": null,
-      "frame": "My brother likes watching TV, but I like ___.",
+      "frame": "My brother likes watching TV, but I like ___ with my friends.",
       "slot_options": [
         "going out",
-        "reading books",
         "playing sports"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Anh mình thích xem ti vi, còn mình thích ra ngoài chơi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Anh mình thích xem ti vi, còn mình thích đi chơi với bạn bè.",
       "free_required": [
         [
           "likes watching tv"
@@ -4654,23 +4708,25 @@
         ],
         [
           "going out",
-          "reading books",
           "playing sports"
+        ],
+        [
+          "with my friends"
         ]
       ],
-      "free_example": "My brother likes watching TV, but I like going out."
+      "free_example": "My brother likes watching TV, but I like going out with my friends."
     },
     {
       "id": "u7-p-88",
       "review": "approved",
       "level": 2,
-      "text": "I want to work in television, so I am studying hard.",
+      "text": "I want to work in the television industry, so I'm learning hard.",
       "meaning_vi": "Mình muốn làm việc trong ngành truyền hình, nên mình đang học chăm chỉ.",
       "audio": null,
-      "frame": "I want to work in ___, so I am studying hard.",
+      "frame": "I want to work in the ___ industry, so I'm learning hard.",
       "slot_options": [
         "television",
-        "the film industry"
+        "film"
       ],
       "free_prompt_vi": "Nói bằng tiếng Anh: Mình muốn làm việc trong ngành truyền hình, nên mình đang học chăm chỉ.",
       "free_required": [
@@ -4679,31 +4735,33 @@
         ],
         [
           "television",
-          "the film industry"
+          "film"
+        ],
+        [
+          "industry"
         ],
         [
           "so"
         ],
         [
-          "studying hard",
           "learning hard"
         ]
       ],
-      "free_example": "I want to work in television, so I am studying hard."
+      "free_example": "I want to work in the television industry, so I'm learning hard."
     },
     {
       "id": "u7-p-89",
       "review": "approved",
       "level": 2,
-      "text": "The weather was bad, so they didn't go on a picnic.",
-      "meaning_vi": "Thời tiết xấu, nên họ không đi dã ngoại.",
+      "text": "The weather was bad, so they didn't keep their picnic plan.",
+      "meaning_vi": "Thời tiết xấu, nên họ không giữ kế hoạch đi dã ngoại.",
       "audio": null,
-      "frame": "The weather was ___, so they didn't go on a picnic.",
+      "frame": "The weather was ___, so they didn't keep their picnic plan.",
       "slot_options": [
         "bad",
         "cold"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Thời tiết xấu, nên họ không đi dã ngoại.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Thời tiết xấu, nên họ không giữ kế hoạch đi dã ngoại.",
       "free_required": [
         [
           "weather"
@@ -4716,14 +4774,14 @@
           "so"
         ],
         [
-          "didn't go",
-          "did not go"
+          "didn't keep",
+          "did not keep"
         ],
         [
-          "picnic"
+          "picnic plan"
         ]
       ],
-      "free_example": "The weather was bad, so they didn't go on a picnic."
+      "free_example": "The weather was bad, so they didn't keep their picnic plan."
     },
     {
       "id": "u7-p-90",
@@ -4761,22 +4819,22 @@
       "id": "u7-p-91",
       "review": "approved",
       "level": 2,
-      "text": "You can watch this story on TV, and you can read it, too.",
-      "meaning_vi": "Bạn có thể xem câu chuyện này trên ti vi, và cũng có thể đọc nó.",
+      "text": "You can watch Harry Potter on TV, and you can read it, too.",
+      "meaning_vi": "Bạn có thể xem Harry Potter trên ti vi, và cũng có thể đọc truyện.",
       "audio": null,
-      "frame": "You can watch this ___ on TV, and you can read it, too.",
+      "frame": "You can watch ___ on TV, and you can read it, too.",
       "slot_options": [
-        "story",
-        "play"
+        "Harry Potter",
+        "this story"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể xem câu chuyện này trên ti vi, và cũng có thể đọc nó.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn có thể xem Harry Potter trên ti vi, và cũng có thể đọc truyện.",
       "free_required": [
         [
           "you can watch"
         ],
         [
-          "story",
-          "play"
+          "harry potter",
+          "this story"
         ],
         [
           "and"
@@ -4788,22 +4846,21 @@
           "too"
         ]
       ],
-      "free_example": "You can watch this story on TV, and you can read it, too."
+      "free_example": "You can watch Harry Potter on TV, and you can read it, too."
     },
     {
       "id": "u7-p-92",
       "review": "approved",
       "level": 2,
-      "text": "Turn to Channel Two. My favourite film is going to be on.",
-      "meaning_vi": "Chuyển sang Kênh 2 đi. Bộ phim mình thích sắp chiếu rồi.",
+      "text": "Turn to Channel Two. Harry Potter is going to be on.",
+      "meaning_vi": "Chuyển sang Kênh 2 đi. Phim Harry Potter sắp chiếu rồi.",
       "audio": null,
-      "frame": "Turn to Channel Two. My favourite ___ is going to be on.",
+      "frame": "Turn to Channel Two. ___ is going to be on.",
       "slot_options": [
-        "film",
-        "show",
-        "cartoon"
+        "Harry Potter",
+        "My favourite film"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chuyển sang Kênh 2 đi. Bộ phim mình thích sắp chiếu rồi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chuyển sang Kênh 2 đi. Phim Harry Potter sắp chiếu rồi.",
       "free_required": [
         [
           "turn to"
@@ -4813,40 +4870,37 @@
           "channel to"
         ],
         [
-          "favourite"
-        ],
-        [
-          "film",
-          "show",
-          "cartoon"
+          "harry potter",
+          "favourite film"
         ],
         [
           "going to be on"
         ]
       ],
-      "free_example": "Turn to Channel Two. My favourite film is going to be on."
+      "free_example": "Turn to Channel Two. Harry Potter is going to be on."
     },
     {
       "id": "u7-p-93",
       "review": "approved",
       "level": 2,
-      "text": "I can't miss this film. What time does your programme finish?",
-      "meaning_vi": "Mình không thể bỏ lỡ phim này. Mấy giờ chương trình của bạn kết thúc?",
+      "text": "I can't miss Harry Potter. What time does your programme finish?",
+      "meaning_vi": "Mình không thể bỏ lỡ Harry Potter. Mấy giờ chương trình của bạn kết thúc?",
       "audio": null,
-      "frame": "I can't miss this ___. What time does your programme finish?",
+      "frame": "I can't miss ___. What time does your programme finish?",
       "slot_options": [
-        "film",
-        "match"
+        "Harry Potter",
+        "this film",
+        "this match"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình không thể bỏ lỡ phim này. Mấy giờ chương trình của bạn kết thúc?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình không thể bỏ lỡ Harry Potter. Mấy giờ chương trình của bạn kết thúc?",
       "free_required": [
         [
-          "can't miss",
           "cannot miss"
         ],
         [
-          "film",
-          "match"
+          "harry potter",
+          "this film",
+          "this match"
         ],
         [
           "what time"
@@ -4855,7 +4909,7 @@
           "finish"
         ]
       ],
-      "free_example": "I can't miss this film. What time does your programme finish?"
+      "free_example": "I can't miss Harry Potter. What time does your programme finish?"
     },
     {
       "id": "u7-p-94",
@@ -4917,42 +4971,39 @@
       "id": "u7-p-96",
       "review": "approved",
       "level": 2,
-      "text": "The game show is only halfway through.",
-      "meaning_vi": "Trò chơi truyền hình mới chiếu được một nửa.",
+      "text": "It's only half way through.",
+      "meaning_vi": "Chương trình mới chiếu được một nửa.",
       "audio": null,
-      "frame": "The ___ is only halfway through.",
+      "frame": "___ only half way through.",
       "slot_options": [
-        "game show",
-        "film",
-        "match"
+        "It's",
+        "The film is"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Trò chơi truyền hình mới chiếu được một nửa.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình mới chiếu được một nửa.",
       "free_required": [
         [
-          "game show",
-          "film",
-          "match"
+          "only"
         ],
         [
-          "halfway through",
-          "half way through"
+          "half way through",
+          "halfway through"
         ]
       ],
-      "free_example": "The game show is only halfway through."
+      "free_example": "It's only half way through."
     },
     {
       "id": "u7-p-97",
       "review": "approved",
       "level": 2,
-      "text": "What channel is it on, and what is it about?",
-      "meaning_vi": "Chương trình chiếu kênh nào và nói về cái gì?",
+      "text": "What channel is it on? What is it about?",
+      "meaning_vi": "Chương trình chiếu kênh nào? Nó nói về cái gì?",
       "audio": null,
-      "frame": "What ___ is it on, and what is it about?",
+      "frame": "What ___ is it on? What is it about?",
       "slot_options": [
         "channel",
         "day"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình chiếu kênh nào và nói về cái gì?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình chiếu kênh nào? Nó nói về cái gì?",
       "free_required": [
         [
           "what channel",
@@ -4962,14 +5013,10 @@
           "is it on"
         ],
         [
-          "and"
-        ],
-        [
-          "what is it about",
-          "whats it about"
+          "what is it about"
         ]
       ],
-      "free_example": "What channel is it on, and what is it about?"
+      "free_example": "What channel is it on? What is it about?"
     },
     {
       "id": "u7-p-98",
@@ -4999,58 +5046,54 @@
       "id": "u7-p-99",
       "review": "approved",
       "level": 2,
-      "text": "I would like my programme to be about animals.",
-      "meaning_vi": "Mình muốn chương trình của mình nói về động vật.",
+      "text": "What would you like it to be about?",
+      "meaning_vi": "Bạn muốn chương trình nói về điều gì?",
       "audio": null,
-      "frame": "I would like my programme to be about ___.",
+      "frame": "What would you like it to be ___?",
       "slot_options": [
-        "animals",
-        "music",
-        "children"
+        "about",
+        "called"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình muốn chương trình của mình nói về động vật.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn muốn chương trình nói về điều gì?",
       "free_required": [
         [
-          "i would like",
-          "i'd like"
+          "what would you like"
         ],
         [
-          "programme",
-          "program"
+          "it to be"
         ],
         [
-          "to be about"
-        ],
-        [
-          "animals",
-          "music",
-          "children"
+          "about",
+          "called"
         ]
       ],
-      "free_example": "I would like my programme to be about animals."
+      "free_example": "What would you like it to be about?"
     },
     {
       "id": "u7-p-100",
       "review": "approved",
       "level": 2,
-      "text": "Would it be for children only, or for parents, too?",
-      "meaning_vi": "Chương trình chỉ dành cho trẻ em, hay cho cả bố mẹ nữa?",
+      "text": "Would it be for children of your age only or for parents too?",
+      "meaning_vi": "Chương trình chỉ dành cho trẻ em bằng tuổi bạn hay cho cả bố mẹ nữa?",
       "audio": null,
-      "frame": "Would it be for ___ only, or for parents, too?",
+      "frame": "Would it be for ___ only or for parents too?",
       "slot_options": [
-        "children",
-        "boys",
-        "girls"
+        "children of your age",
+        "girls",
+        "boys"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình chỉ dành cho trẻ em, hay cho cả bố mẹ nữa?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình chỉ dành cho trẻ em bằng tuổi bạn hay cho cả bố mẹ nữa?",
       "free_required": [
         [
           "would it be for"
         ],
         [
           "children",
-          "boys",
-          "girls"
+          "girls",
+          "boys"
+        ],
+        [
+          "only"
         ],
         [
           "or"
@@ -5059,26 +5102,23 @@
           "parents"
         ]
       ],
-      "free_example": "Would it be for children only, or for parents, too?"
+      "free_example": "Would it be for children of your age only or for parents too?"
     },
     {
       "id": "u7-p-101",
       "review": "approved",
       "level": 2,
-      "text": "Television opens up new worlds for children.",
-      "meaning_vi": "Truyền hình mở ra những thế giới mới cho trẻ em.",
+      "text": "It opens up new worlds for children.",
+      "meaning_vi": "Nó mở ra những thế giới mới cho trẻ em.",
       "audio": null,
       "frame": "___ opens up new worlds for children.",
       "slot_options": [
+        "It",
         "Television",
         "Reading"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Truyền hình mở ra những thế giới mới cho trẻ em.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nó mở ra những thế giới mới cho trẻ em.",
       "free_required": [
-        [
-          "television",
-          "reading"
-        ],
         [
           "opens up"
         ],
@@ -5089,22 +5129,22 @@
           "children"
         ]
       ],
-      "free_example": "Television opens up new worlds for children."
+      "free_example": "It opens up new worlds for children."
     },
     {
       "id": "u7-p-102",
       "review": "approved",
       "level": 2,
-      "text": "They learn how to make things by themselves.",
-      "meaning_vi": "Các em học cách tự làm đồ vật.",
+      "text": "They also learn how to make things by themselves.",
+      "meaning_vi": "Các em cũng học cách tự làm đồ vật.",
       "audio": null,
-      "frame": "They learn how to ___ by themselves.",
+      "frame": "They also learn how to ___ by themselves.",
       "slot_options": [
         "make things",
         "cook",
         "draw"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Các em học cách tự làm đồ vật.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Các em cũng học cách tự làm đồ vật.",
       "free_required": [
         [
           "learn how to"
@@ -5118,21 +5158,21 @@
           "by themselves"
         ]
       ],
-      "free_example": "They learn how to make things by themselves."
+      "free_example": "They also learn how to make things by themselves."
     },
     {
       "id": "u7-p-103",
       "review": "approved",
       "level": 2,
-      "text": "However, watching too much TV is bad for your eyes.",
-      "meaning_vi": "Tuy nhiên, xem ti vi quá nhiều thì có hại cho mắt.",
+      "text": "However, watching too much TV is bad. It's bad for their eyes, too.",
+      "meaning_vi": "Tuy nhiên, xem ti vi quá nhiều thì không tốt. Nó cũng có hại cho mắt của các em.",
       "audio": null,
-      "frame": "However, watching too much TV is bad for your ___.",
+      "frame": "However, watching too much TV is bad. It's bad for their ___, too.",
       "slot_options": [
         "eyes",
         "health"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Tuy nhiên, xem ti vi quá nhiều thì có hại cho mắt.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Tuy nhiên, xem ti vi quá nhiều thì không tốt. Nó cũng có hại cho mắt của các em.",
       "free_required": [
         [
           "however"
@@ -5141,14 +5181,17 @@
           "watching too much tv"
         ],
         [
-          "bad for"
+          "is bad"
+        ],
+        [
+          "bad for their"
         ],
         [
           "eyes",
           "health"
         ]
       ],
-      "free_example": "However, watching too much TV is bad for your eyes."
+      "free_example": "However, watching too much TV is bad. It's bad for their eyes, too."
     },
     {
       "id": "u7-p-104",
@@ -5180,50 +5223,52 @@
       "id": "u7-p-105",
       "review": "approved",
       "level": 2,
-      "text": "The inventor did not allow his children to watch TV.",
-      "meaning_vi": "Nhà phát minh không cho các con mình xem ti vi.",
+      "text": "The inventor of television did not allow his children to watch TV.",
+      "meaning_vi": "Nhà phát minh ra ti vi không cho các con mình xem ti vi.",
       "audio": null,
-      "frame": "The ___ did not allow his children to watch TV.",
+      "frame": "The inventor of television did not allow his children to ___.",
       "slot_options": [
-        "inventor",
-        "father"
+        "watch TV",
+        "play games"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà phát minh không cho các con mình xem ti vi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà phát minh ra ti vi không cho các con mình xem ti vi.",
       "free_required": [
         [
-          "inventor",
-          "father"
+          "inventor"
         ],
         [
-          "did not allow",
-          "didn't allow"
+          "did not allow"
         ],
         [
-          "to watch tv"
+          "his children to"
+        ],
+        [
+          "watch tv",
+          "play games"
         ]
       ],
-      "free_example": "The inventor did not allow his children to watch TV."
+      "free_example": "The inventor of television did not allow his children to watch TV."
     },
     {
       "id": "u7-p-106",
       "review": "approved",
       "level": 2,
-      "text": "He watched TV for sixty-nine hours without stopping.",
-      "meaning_vi": "Ông ấy xem ti vi suốt sáu mươi chín tiếng không nghỉ.",
+      "text": "A man from Sri Lanka watched TV for 69 hours without stopping.",
+      "meaning_vi": "Một người đàn ông ở Sri Lanka xem ti vi suốt 69 tiếng không nghỉ.",
       "audio": null,
-      "frame": "He watched TV for ___ hours without stopping.",
+      "frame": "A man from Sri Lanka watched TV for ___ hours without stopping.",
       "slot_options": [
-        "sixty-nine",
-        "three"
+        "69",
+        "24"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Ông ấy xem ti vi suốt sáu mươi chín tiếng không nghỉ.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một người đàn ông ở Sri Lanka xem ti vi suốt 69 tiếng không nghỉ.",
       "free_required": [
         [
           "watched tv for"
         ],
         [
-          "sixty nine",
-          "three"
+          "69",
+          "24"
         ],
         [
           "hours"
@@ -5232,28 +5277,25 @@
           "without stopping"
         ]
       ],
-      "free_example": "He watched TV for sixty-nine hours without stopping."
+      "free_example": "A man from Sri Lanka watched TV for 69 hours without stopping."
     },
     {
       "id": "u7-p-107",
       "review": "approved",
       "level": 2,
-      "text": "We wanted to watch a film, so we turned to the movie channel.",
-      "meaning_vi": "Chúng mình muốn xem phim, nên đã chuyển sang kênh phim.",
+      "text": "We wanted to watch Pinocchio, so we turned to the Movie channel.",
+      "meaning_vi": "Chúng mình muốn xem phim Pinocchio, nên đã chuyển sang kênh phim.",
       "audio": null,
-      "frame": "We wanted to watch a ___, so we turned to the movie channel.",
+      "frame": "We wanted to watch ___, so we turned to the Movie channel.",
       "slot_options": [
-        "film",
-        "comedy"
+        "Pinocchio",
+        "Harry Potter",
+        "a film"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình muốn xem phim, nên đã chuyển sang kênh phim.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình muốn xem phim Pinocchio, nên đã chuyển sang kênh phim.",
       "free_required": [
         [
           "wanted to watch"
-        ],
-        [
-          "film",
-          "comedy"
         ],
         [
           "so"
@@ -5265,7 +5307,7 @@
           "movie channel"
         ]
       ],
-      "free_example": "We wanted to watch a film, so we turned to the movie channel."
+      "free_example": "We wanted to watch Pinocchio, so we turned to the Movie channel."
     },
     {
       "id": "u7-p-108",
@@ -5306,24 +5348,24 @@
       "id": "u7-p-109",
       "review": "approved",
       "level": 2,
-      "text": "I am interested in history, so I like reading books about it.",
-      "meaning_vi": "Mình quan tâm đến lịch sử, nên mình thích đọc sách về nó.",
+      "text": "I'm interested in the history of television, so I like reading books about it.",
+      "meaning_vi": "Mình quan tâm đến lịch sử truyền hình, nên mình thích đọc sách về nó.",
       "audio": null,
-      "frame": "I am interested in ___, so I like reading books about it.",
+      "frame": "I'm interested in ___, so I like reading books about it.",
       "slot_options": [
-        "history",
-        "television",
-        "nature"
+        "the history of television",
+        "nature",
+        "music"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình quan tâm đến lịch sử, nên mình thích đọc sách về nó.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình quan tâm đến lịch sử truyền hình, nên mình thích đọc sách về nó.",
       "free_required": [
         [
           "interested in"
         ],
         [
-          "history",
-          "television",
-          "nature"
+          "history of television",
+          "nature",
+          "music"
         ],
         [
           "so"
@@ -5332,26 +5374,23 @@
           "reading books"
         ]
       ],
-      "free_example": "I am interested in history, so I like reading books about it."
+      "free_example": "I'm interested in the history of television, so I like reading books about it."
     },
     {
       "id": "u7-p-110",
       "review": "approved",
       "level": 2,
-      "text": "The film is frightening, but children love it.",
-      "meaning_vi": "Bộ phim rùng rợn, nhưng trẻ em rất thích.",
+      "text": "The Haunted Theatre is frightening, but children love it.",
+      "meaning_vi": "The Haunted Theatre rùng rợn, nhưng trẻ em rất thích.",
       "audio": null,
-      "frame": "The film is ___, but children love it.",
+      "frame": "The Haunted Theatre is ___, but children love it.",
       "slot_options": [
         "frightening",
         "long",
         "old"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bộ phim rùng rợn, nhưng trẻ em rất thích.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: The Haunted Theatre rùng rợn, nhưng trẻ em rất thích.",
       "free_required": [
-        [
-          "film"
-        ],
         [
           "frightening",
           "long",
@@ -5364,27 +5403,29 @@
           "children love it"
         ]
       ],
-      "free_example": "The film is frightening, but children love it."
+      "free_example": "The Haunted Theatre is frightening, but children love it."
     },
     {
       "id": "u7-p-111",
       "review": "approved",
       "level": 2,
-      "text": "Hollywood is the centre of the American film industry.",
-      "meaning_vi": "Hollywood là trung tâm của ngành điện ảnh Mỹ.",
+      "text": "Hollywood is now known as the centre of the American film industry.",
+      "meaning_vi": "Ngày nay Hollywood được biết đến là trung tâm của ngành điện ảnh Mỹ.",
       "audio": null,
-      "frame": "Hollywood is the centre of the ___ film industry.",
+      "frame": "Hollywood is now known as the centre of the ___ film industry.",
       "slot_options": [
         "American"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Hollywood là trung tâm của ngành điện ảnh Mỹ.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ngày nay Hollywood được biết đến là trung tâm của ngành điện ảnh Mỹ.",
       "free_required": [
         [
           "hollywood"
         ],
         [
-          "centre of",
-          "center of"
+          "known as"
+        ],
+        [
+          "centre of"
         ],
         [
           "american"
@@ -5393,16 +5434,16 @@
           "film industry"
         ]
       ],
-      "free_example": "Hollywood is the centre of the American film industry."
+      "free_example": "Hollywood is now known as the centre of the American film industry."
     },
     {
       "id": "u7-p-112",
       "review": "approved",
       "level": 2,
-      "text": "It is a place where they make films.",
+      "text": "It's a place where they make films.",
       "meaning_vi": "Đó là nơi người ta làm phim.",
       "audio": null,
-      "frame": "It is a place where they make ___.",
+      "frame": "It's a place where they make ___.",
       "slot_options": [
         "films",
         "TV shows",
@@ -5422,28 +5463,28 @@
           "cartoons"
         ]
       ],
-      "free_example": "It is a place where they make films."
+      "free_example": "It's a place where they make films."
     },
     {
       "id": "u7-p-113",
       "review": "approved",
       "level": 2,
-      "text": "We make new things from items we throw away.",
-      "meaning_vi": "Chúng mình làm đồ mới từ những món bị vứt đi.",
+      "text": "We learn to save and make things from items we throw away.",
+      "meaning_vi": "Chúng mình học cách tiết kiệm và làm đồ từ những món bị vứt đi.",
       "audio": null,
-      "frame": "We make new things from ___ we throw away.",
+      "frame": "We learn to save and make things from ___ we throw away.",
       "slot_options": [
         "items",
         "boxes",
         "bottles"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình làm đồ mới từ những món bị vứt đi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chúng mình học cách tiết kiệm và làm đồ từ những món bị vứt đi.",
       "free_required": [
         [
-          "make new things"
+          "we learn to"
         ],
         [
-          "from"
+          "make things from"
         ],
         [
           "items",
@@ -5454,39 +5495,39 @@
           "throw away"
         ]
       ],
-      "free_example": "We make new things from items we throw away."
+      "free_example": "We learn to save and make things from items we throw away."
     },
     {
       "id": "u7-p-114",
       "review": "approved",
       "level": 2,
-      "text": "I like this programme because it is original and exciting.",
-      "meaning_vi": "Mình thích chương trình này vì nó độc đáo và sôi nổi.",
+      "text": "I like it because it's funny, exciting and original.",
+      "meaning_vi": "Mình thích chương trình vì nó buồn cười, sôi nổi và độc đáo.",
       "audio": null,
-      "frame": "I like this programme because it is ___ and exciting.",
+      "frame": "I like it because it's ___, exciting and original.",
       "slot_options": [
-        "original",
         "funny",
-        "useful"
+        "useful",
+        "interesting"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích chương trình này vì nó độc đáo và sôi nổi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích chương trình vì nó buồn cười, sôi nổi và độc đáo.",
       "free_required": [
         [
-          "i like this"
+          "i like it because"
         ],
         [
-          "because"
-        ],
-        [
-          "original",
           "funny",
-          "useful"
+          "useful",
+          "interesting"
         ],
         [
-          "and exciting"
+          "exciting"
+        ],
+        [
+          "and original"
         ]
       ],
-      "free_example": "I like this programme because it is original and exciting."
+      "free_example": "I like it because it's funny, exciting and original."
     },
     {
       "id": "u7-p-115",
@@ -5522,10 +5563,10 @@
       "id": "u7-p-116",
       "review": "approved",
       "level": 3,
-      "text": "Which channel do you like, Channel One or Channel Two?",
+      "text": "Which channel do you like, Channel 1 or Channel 2?",
       "meaning_vi": "Bạn thích kênh nào, Kênh 1 hay Kênh 2?",
       "audio": null,
-      "frame": "Which ___ do you like, Channel One or Channel Two?",
+      "frame": "Which ___ do you like, Channel 1 or Channel 2?",
       "slot_options": [
         "channel"
       ],
@@ -5541,22 +5582,22 @@
           "or"
         ]
       ],
-      "free_example": "Which channel do you like, Channel One or Channel Two?"
+      "free_example": "Which channel do you like, Channel 1 or Channel 2?"
     },
     {
       "id": "u7-p-117",
       "review": "approved",
       "level": 3,
-      "text": "How old is this TV? It is two years old.",
-      "meaning_vi": "Chiếc ti vi này dùng được mấy năm rồi? Hai năm rồi.",
+      "text": "How old is this TV? It's 2 years old.",
+      "meaning_vi": "Chiếc ti vi này mấy năm rồi? Hai năm rồi.",
       "audio": null,
-      "frame": "How old is this ___? It is two years old.",
+      "frame": "How old is this ___? It's 2 years old.",
       "slot_options": [
         "TV",
         "theatre",
         "studio"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chiếc ti vi này dùng được mấy năm rồi? Hai năm rồi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chiếc ti vi này mấy năm rồi? Hai năm rồi.",
       "free_required": [
         [
           "how old"
@@ -5567,11 +5608,10 @@
           "studio"
         ],
         [
-          "two years old",
           "2 years old"
         ]
       ],
-      "free_example": "How old is this TV? It is two years old."
+      "free_example": "How old is this TV? It's 2 years old."
     },
     {
       "id": "u7-p-118",
@@ -5610,16 +5650,16 @@
       "id": "u7-p-119",
       "review": "approved",
       "level": 3,
-      "text": "How much sugar do you need for this cake?",
-      "meaning_vi": "Bạn cần bao nhiêu đường cho cái bánh này?",
+      "text": "How much sugar do you need?",
+      "meaning_vi": "Bạn cần bao nhiêu đường?",
       "audio": null,
-      "frame": "How much ___ do you need for this cake?",
+      "frame": "How much ___ do you need?",
       "slot_options": [
         "sugar",
         "milk",
         "butter"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn cần bao nhiêu đường cho cái bánh này?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn cần bao nhiêu đường?",
       "free_required": [
         [
           "how much"
@@ -5633,36 +5673,36 @@
           "do you need"
         ]
       ],
-      "free_example": "How much sugar do you need for this cake?"
+      "free_example": "How much sugar do you need?"
     },
     {
       "id": "u7-p-120",
       "review": "approved",
       "level": 3,
-      "text": "How far is the TV station from here?",
-      "meaning_vi": "Đài truyền hình cách đây bao xa?",
+      "text": "How far is the TV shop from here?",
+      "meaning_vi": "Cửa hàng ti vi cách đây bao xa?",
       "audio": null,
       "frame": "How far is the ___ from here?",
       "slot_options": [
+        "TV shop",
         "TV station",
-        "stadium",
-        "cinema"
+        "stadium"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Đài truyền hình cách đây bao xa?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cửa hàng ti vi cách đây bao xa?",
       "free_required": [
         [
           "how far"
         ],
         [
+          "tv shop",
           "tv station",
-          "stadium",
-          "cinema"
+          "stadium"
         ],
         [
           "from here"
         ]
       ],
-      "free_example": "How far is the TV station from here?"
+      "free_example": "How far is the TV shop from here?"
     },
     {
       "id": "u7-p-121",
@@ -5878,10 +5918,10 @@
       "id": "u7-p-128",
       "review": "approved",
       "level": 3,
-      "text": "Do you want to watch a film or a comedy show?",
+      "text": "Do you want to watch a movie or a comedy show?",
       "meaning_vi": "Bạn muốn xem phim hay chương trình hài?",
       "audio": null,
-      "frame": "Do you want to watch a film or a ___?",
+      "frame": "Do you want to watch a movie or a ___?",
       "slot_options": [
         "comedy show",
         "quiz show",
@@ -5893,7 +5933,7 @@
           "do you want to watch"
         ],
         [
-          "film"
+          "movie"
         ],
         [
           "or"
@@ -5904,7 +5944,7 @@
           "cooking show"
         ]
       ],
-      "free_example": "Do you want to watch a film or a comedy show?"
+      "free_example": "Do you want to watch a movie or a comedy show?"
     },
     {
       "id": "u7-p-129",
@@ -5978,33 +6018,34 @@
       "id": "u7-p-131",
       "review": "approved",
       "level": 3,
-      "text": "We bought a new TV because the old one was broken.",
-      "meaning_vi": "Nhà mình mua ti vi mới vì cái cũ bị hỏng.",
+      "text": "Because our old one is broken and the picture quality is terrible.",
+      "meaning_vi": "Vì cái cũ của nhà mình bị hỏng và chất lượng hình rất tệ.",
       "audio": null,
-      "frame": "We bought a new ___ because the old one was broken.",
+      "frame": "Because our old one is broken and the picture quality is ___.",
       "slot_options": [
-        "TV",
-        "camera",
-        "radio"
+        "terrible",
+        "bad"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Nhà mình mua ti vi mới vì cái cũ bị hỏng.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì cái cũ của nhà mình bị hỏng và chất lượng hình rất tệ.",
       "free_required": [
-        [
-          "bought a new"
-        ],
-        [
-          "tv",
-          "camera",
-          "radio"
-        ],
         [
           "because"
         ],
         [
+          "old one"
+        ],
+        [
           "broken"
+        ],
+        [
+          "picture quality"
+        ],
+        [
+          "terrible",
+          "bad"
         ]
       ],
-      "free_example": "We bought a new TV because the old one was broken."
+      "free_example": "Because our old one is broken and the picture quality is terrible."
     },
     {
       "id": "u7-p-132",
@@ -6107,24 +6148,30 @@
       "id": "u7-p-135",
       "review": "approved",
       "level": 3,
-      "text": "My rabbit is so cute that it attracts many children.",
-      "meaning_vi": "Con thỏ của mình dễ thương đến mức thu hút rất nhiều trẻ em.",
+      "text": "My pet rabbit is cute, so it attracts many children on TV shows.",
+      "meaning_vi": "Con thỏ cưng của mình dễ thương, nên nó thu hút nhiều trẻ em trên các chương trình ti vi.",
       "audio": null,
-      "frame": "My ___ is so cute that it attracts many children.",
+      "frame": "My pet ___ is cute, so it attracts many children on TV shows.",
       "slot_options": [
         "rabbit",
         "puppy",
         "cat"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Con thỏ của mình dễ thương đến mức thu hút rất nhiều trẻ em.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Con thỏ cưng của mình dễ thương, nên nó thu hút nhiều trẻ em trên các chương trình ti vi.",
       "free_required": [
+        [
+          "my pet"
+        ],
         [
           "rabbit",
           "puppy",
           "cat"
         ],
         [
-          "so cute that"
+          "cute"
+        ],
+        [
+          "so"
         ],
         [
           "attracts"
@@ -6133,24 +6180,27 @@
           "children"
         ]
       ],
-      "free_example": "My rabbit is so cute that it attracts many children."
+      "free_example": "My pet rabbit is cute, so it attracts many children on TV shows."
     },
     {
       "id": "u7-p-136",
       "review": "approved",
       "level": 3,
-      "text": "I prefer playing outdoors to watching TV.",
-      "meaning_vi": "Mình thích chơi ngoài trời hơn xem ti vi.",
+      "text": "Some kids prefer playing outdoors to watching TV.",
+      "meaning_vi": "Một số bạn nhỏ thích chơi ngoài trời hơn xem ti vi.",
       "audio": null,
-      "frame": "I prefer ___ to watching TV.",
+      "frame": "Some kids prefer ___ to watching TV.",
       "slot_options": [
         "playing outdoors",
         "reading books"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình thích chơi ngoài trời hơn xem ti vi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Một số bạn nhỏ thích chơi ngoài trời hơn xem ti vi.",
       "free_required": [
         [
-          "i prefer"
+          "some kids"
+        ],
+        [
+          "prefer"
         ],
         [
           "playing outdoors",
@@ -6160,7 +6210,7 @@
           "to watching tv"
         ]
       ],
-      "free_example": "I prefer playing outdoors to watching TV."
+      "free_example": "Some kids prefer playing outdoors to watching TV."
     },
     {
       "id": "u7-p-137",
@@ -6256,19 +6306,18 @@
       "id": "u7-p-140",
       "review": "approved",
       "level": 3,
-      "text": "Don't forget to turn off the television before you leave.",
-      "meaning_vi": "Đừng quên tắt ti vi trước khi ra khỏi nhà.",
+      "text": "Don't forget to turn off the television before leaving.",
+      "meaning_vi": "Đừng quên tắt ti vi trước khi rời đi.",
       "audio": null,
-      "frame": "Don't forget to turn off the ___ before you leave.",
+      "frame": "Don't forget to turn off the ___ before leaving.",
       "slot_options": [
         "television",
         "lights",
         "camera"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng quên tắt ti vi trước khi ra khỏi nhà.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Đừng quên tắt ti vi trước khi rời đi.",
       "free_required": [
         [
-          "don't forget to",
           "do not forget to"
         ],
         [
@@ -6281,19 +6330,19 @@
           "camera"
         ],
         [
-          "before you leave"
+          "before leaving"
         ]
       ],
-      "free_example": "Don't forget to turn off the television before you leave."
+      "free_example": "Don't forget to turn off the television before leaving."
     },
     {
       "id": "u7-p-141",
       "review": "approved",
       "level": 3,
-      "text": "Our family did not have cable TV last year.",
+      "text": "Our family didn't have cable TV last year.",
       "meaning_vi": "Năm ngoái nhà mình chưa có truyền hình cáp.",
       "audio": null,
-      "frame": "Our family did not have ___ last year.",
+      "frame": "Our family didn't have ___ last year.",
       "slot_options": [
         "cable TV",
         "a smart TV"
@@ -6301,8 +6350,8 @@
       "free_prompt_vi": "Nói bằng tiếng Anh: Năm ngoái nhà mình chưa có truyền hình cáp.",
       "free_required": [
         [
-          "did not have",
-          "didn't have"
+          "didn't have",
+          "did not have"
         ],
         [
           "cable tv",
@@ -6312,7 +6361,7 @@
           "last year"
         ]
       ],
-      "free_example": "Our family did not have cable TV last year."
+      "free_example": "Our family didn't have cable TV last year."
     },
     {
       "id": "u7-p-142",
@@ -6350,21 +6399,24 @@
       "id": "u7-p-143",
       "review": "approved",
       "level": 3,
-      "text": "The documentary was amazing! I couldn't agree more!",
-      "meaning_vi": "Phim tài liệu hay tuyệt! Mình hoàn toàn đồng ý!",
+      "text": "The documentary last night was amazing! I couldn't agree more!",
+      "meaning_vi": "Phim tài liệu tối qua hay tuyệt! Mình hoàn toàn đồng ý!",
       "audio": null,
-      "frame": "The ___ was amazing! I couldn't agree more!",
+      "frame": "The ___ last night was amazing! I couldn't agree more!",
       "slot_options": [
         "documentary",
         "film",
         "show"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Phim tài liệu hay tuyệt! Mình hoàn toàn đồng ý!",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Phim tài liệu tối qua hay tuyệt! Mình hoàn toàn đồng ý!",
       "free_required": [
         [
           "documentary",
           "film",
           "show"
+        ],
+        [
+          "last night"
         ],
         [
           "amazing"
@@ -6374,7 +6426,7 @@
           "could not agree more"
         ]
       ],
-      "free_example": "The documentary was amazing! I couldn't agree more!"
+      "free_example": "The documentary last night was amazing! I couldn't agree more!"
     },
     {
       "id": "u7-p-144",
@@ -6447,47 +6499,51 @@
       "id": "u7-p-146",
       "review": "approved",
       "level": 3,
-      "text": "Thanks for your help! Don't mention it.",
-      "meaning_vi": "Cảm ơn bạn đã giúp! Không có gì đâu.",
+      "text": "Thanks for recommending that comedy show! Don't mention it.",
+      "meaning_vi": "Cảm ơn bạn đã giới thiệu chương trình hài đó! Không có gì đâu.",
       "audio": null,
-      "frame": "Thanks for your ___! Don't mention it.",
+      "frame": "Thanks for recommending that ___! Don't mention it.",
       "slot_options": [
-        "help",
-        "ideas"
+        "comedy show",
+        "film",
+        "book"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Cảm ơn bạn đã giúp! Không có gì đâu.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cảm ơn bạn đã giới thiệu chương trình hài đó! Không có gì đâu.",
       "free_required": [
         [
           "thanks for",
           "thank you for"
         ],
         [
-          "help",
-          "ideas"
+          "recommending"
         ],
         [
-          "don't mention it",
+          "comedy show",
+          "film",
+          "book"
+        ],
+        [
           "do not mention it"
         ]
       ],
-      "free_example": "Thanks for your help! Don't mention it."
+      "free_example": "Thanks for recommending that comedy show! Don't mention it."
     },
     {
       "id": "u7-p-147",
       "review": "approved",
       "level": 3,
-      "text": "You can watch TV, but only after you finish your homework.",
-      "meaning_vi": "Con có thể xem ti vi, nhưng chỉ sau khi làm xong bài tập.",
+      "text": "Sure, but only after you finish your homework.",
+      "meaning_vi": "Được, nhưng chỉ sau khi con làm xong bài tập.",
       "audio": null,
-      "frame": "You can watch TV, but only after you ___.",
+      "frame": "Sure, but only after you ___.",
       "slot_options": [
         "finish your homework",
         "have dinner"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Con có thể xem ti vi, nhưng chỉ sau khi làm xong bài tập.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Được, nhưng chỉ sau khi con làm xong bài tập.",
       "free_required": [
         [
-          "you can watch tv"
+          "sure"
         ],
         [
           "but only after"
@@ -6497,22 +6553,22 @@
           "have dinner"
         ]
       ],
-      "free_example": "You can watch TV, but only after you finish your homework."
+      "free_example": "Sure, but only after you finish your homework."
     },
     {
       "id": "u7-p-148",
       "review": "approved",
       "level": 3,
-      "text": "Have you watched the new quiz show on Channel Three?",
-      "meaning_vi": "Bạn đã xem chương trình đố vui mới trên Kênh 3 chưa?",
+      "text": "Have you watched the new game show on Channel Three?",
+      "meaning_vi": "Bạn đã xem trò chơi truyền hình mới trên Kênh 3 chưa?",
       "audio": null,
       "frame": "Have you watched the new ___ on Channel Three?",
       "slot_options": [
-        "quiz show",
         "game show",
+        "quiz show",
         "drama"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn đã xem chương trình đố vui mới trên Kênh 3 chưa?",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Bạn đã xem trò chơi truyền hình mới trên Kênh 3 chưa?",
       "free_required": [
         [
           "have you watched"
@@ -6521,58 +6577,51 @@
           "new"
         ],
         [
-          "quiz show",
           "game show",
+          "quiz show",
           "drama"
         ],
         [
           "channel three"
         ]
       ],
-      "free_example": "Have you watched the new quiz show on Channel Three?"
+      "free_example": "Have you watched the new game show on Channel Three?"
     },
     {
       "id": "u7-p-149",
       "review": "approved",
       "level": 3,
-      "text": "The remote control is not working. Try changing the batteries.",
-      "meaning_vi": "Cái điều khiển không hoạt động. Thử thay pin xem sao.",
+      "text": "The TV remote isn't working!",
+      "meaning_vi": "Cái điều khiển ti vi không hoạt động!",
       "audio": null,
-      "frame": "The ___ is not working. Try changing the batteries.",
+      "frame": "The ___ isn't working!",
       "slot_options": [
-        "remote control",
+        "TV remote",
         "radio",
         "camera"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Cái điều khiển không hoạt động. Thử thay pin xem sao.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Cái điều khiển ti vi không hoạt động!",
       "free_required": [
         [
-          "remote control",
+          "tv remote",
           "remote",
           "radio",
           "camera"
         ],
         [
-          "not working",
-          "isn't working"
-        ],
-        [
-          "try changing"
-        ],
-        [
-          "batteries"
+          "is not working"
         ]
       ],
-      "free_example": "The remote control is not working. Try changing the batteries."
+      "free_example": "The TV remote isn't working!"
     },
     {
       "id": "u7-p-150",
       "review": "approved",
       "level": 3,
-      "text": "They are in the drawer next to the TV.",
+      "text": "They're in the drawer next to the TV.",
       "meaning_vi": "Chúng ở trong ngăn kéo cạnh ti vi.",
       "audio": null,
-      "frame": "They are in the drawer next to the ___.",
+      "frame": "They're in the drawer next to the ___.",
       "slot_options": [
         "TV",
         "sofa",
@@ -6581,7 +6630,9 @@
       "free_prompt_vi": "Nói bằng tiếng Anh: Chúng ở trong ngăn kéo cạnh ti vi.",
       "free_required": [
         [
-          "they are"
+          "they are",
+          "they",
+          "there"
         ],
         [
           "in the drawer"
@@ -6595,7 +6646,7 @@
           "radio"
         ]
       ],
-      "free_example": "They are in the drawer next to the TV."
+      "free_example": "They're in the drawer next to the TV."
     },
     {
       "id": "u7-p-151",
@@ -6692,31 +6743,25 @@
       "id": "u7-p-154",
       "review": "approved",
       "level": 3,
-      "text": "The sound is muted, but the subtitles are on.",
-      "meaning_vi": "Âm thanh đã tắt, nhưng có bật phụ đề.",
+      "text": "The sound is muted.",
+      "meaning_vi": "Âm thanh đã tắt.",
       "audio": null,
-      "frame": "The ___ is muted, but the subtitles are on.",
+      "frame": "The ___ is muted.",
       "slot_options": [
         "sound",
         "TV"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Âm thanh đã tắt, nhưng có bật phụ đề.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Âm thanh đã tắt.",
       "free_required": [
         [
           "sound",
           "tv"
         ],
         [
-          "muted"
-        ],
-        [
-          "but"
-        ],
-        [
-          "subtitles"
+          "is muted"
         ]
       ],
-      "free_example": "The sound is muted, but the subtitles are on."
+      "free_example": "The sound is muted."
     },
     {
       "id": "u7-p-155",
@@ -6750,40 +6795,40 @@
       "id": "u7-p-156",
       "review": "approved",
       "level": 3,
-      "text": "In Japan, many people watch TV on their phones on the train.",
-      "meaning_vi": "Ở Nhật, nhiều người xem ti vi trên điện thoại khi đi tàu.",
+      "text": "In Japan, people watch TV on their phones when they go to work.",
+      "meaning_vi": "Ở Nhật, mọi người xem ti vi trên điện thoại khi đi làm.",
       "audio": null,
-      "frame": "In Japan, many people watch TV on their ___ on the train.",
+      "frame": "In Japan, people watch TV on their ___ when they go to work.",
       "slot_options": [
         "phones",
         "computers"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Ở Nhật, nhiều người xem ti vi trên điện thoại khi đi tàu.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Ở Nhật, mọi người xem ti vi trên điện thoại khi đi làm.",
       "free_required": [
         [
           "japan"
         ],
         [
-          "many people watch tv"
+          "people watch tv"
         ],
         [
           "phones",
           "computers"
         ],
         [
-          "on the train"
+          "go to work"
         ]
       ],
-      "free_example": "In Japan, many people watch TV on their phones on the train."
+      "free_example": "In Japan, people watch TV on their phones when they go to work."
     },
     {
       "id": "u7-p-157",
       "review": "approved",
       "level": 3,
-      "text": "When there is a big game, everyone stops working to watch it.",
+      "text": "When there is a big game, everyone stops working to watch.",
       "meaning_vi": "Khi có trận lớn, mọi người ngừng làm việc để xem.",
       "audio": null,
-      "frame": "When there is a big ___, everyone stops working to watch it.",
+      "frame": "When there is a big ___, everyone stops working to watch.",
       "slot_options": [
         "game",
         "match",
@@ -6806,10 +6851,10 @@
           "everyone stops working"
         ],
         [
-          "to watch it"
+          "to watch"
         ]
       ],
-      "free_example": "When there is a big game, everyone stops working to watch it."
+      "free_example": "When there is a big game, everyone stops working to watch."
     },
     {
       "id": "u7-p-158",
@@ -6847,51 +6892,46 @@
       "id": "u7-p-159",
       "review": "approved",
       "level": 3,
-      "text": "The programme is on from three to nine every day.",
-      "meaning_vi": "Chương trình chiếu từ ba giờ đến chín giờ mỗi ngày.",
+      "text": "It has programmes from 3:00 PM to 9:00 PM every day.",
+      "meaning_vi": "Kênh có chương trình từ 3 giờ chiều đến 9 giờ tối mỗi ngày.",
       "audio": null,
-      "frame": "The ___ is on from three to nine every day.",
+      "frame": "It has ___ from 3:00 PM to 9:00 PM every day.",
       "slot_options": [
-        "programme",
-        "channel",
-        "show"
+        "programmes",
+        "cartoons"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình chiếu từ ba giờ đến chín giờ mỗi ngày.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Kênh có chương trình từ 3 giờ chiều đến 9 giờ tối mỗi ngày.",
       "free_required": [
         [
-          "programme",
-          "program",
-          "channel",
-          "show"
+          "programmes",
+          "programs",
+          "cartoons"
         ],
         [
-          "from"
+          "from three"
         ],
         [
-          "three"
-        ],
-        [
-          "nine"
+          "to nine"
         ],
         [
           "every day"
         ]
       ],
-      "free_example": "The programme is on from three to nine every day."
+      "free_example": "It has programmes from 3:00 PM to 9:00 PM every day."
     },
     {
       "id": "u7-p-160",
       "review": "approved",
       "level": 3,
-      "text": "It helps us relax and have fun after a busy day.",
-      "meaning_vi": "Nó giúp chúng ta thư giãn và vui vẻ sau một ngày bận rộn.",
+      "text": "It helps us relax and have fun after busy days.",
+      "meaning_vi": "Nó giúp chúng ta thư giãn và vui vẻ sau những ngày bận rộn.",
       "audio": null,
-      "frame": "It helps us ___ and have fun after a busy day.",
+      "frame": "It helps us ___ and have fun after busy days.",
       "slot_options": [
         "relax",
         "laugh"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Nó giúp chúng ta thư giãn và vui vẻ sau một ngày bận rộn.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Nó giúp chúng ta thư giãn và vui vẻ sau những ngày bận rộn.",
       "free_required": [
         [
           "helps us"
@@ -6904,54 +6944,52 @@
           "have fun"
         ],
         [
+          "busy days",
           "busy day"
         ]
       ],
-      "free_example": "It helps us relax and have fun after a busy day."
+      "free_example": "It helps us relax and have fun after busy days."
     },
     {
       "id": "u7-p-161",
       "review": "approved",
       "level": 3,
-      "text": "My favourite show begins at seven every Saturday evening.",
-      "meaning_vi": "Chương trình yêu thích của mình bắt đầu lúc bảy giờ tối thứ Bảy.",
+      "text": "Tom's favourite TV show begins at 7 PM.",
+      "meaning_vi": "Chương trình ti vi yêu thích của Tom bắt đầu lúc 7 giờ tối.",
       "audio": null,
-      "frame": "My favourite show ___ at seven every Saturday evening.",
+      "frame": "Tom's favourite TV show ___ at 7 PM.",
       "slot_options": [
         "begins",
         "starts"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình yêu thích của mình bắt đầu lúc bảy giờ tối thứ Bảy.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Chương trình ti vi yêu thích của Tom bắt đầu lúc 7 giờ tối.",
       "free_required": [
         [
-          "my favourite show"
+          "favourite tv show"
         ],
         [
           "begins",
           "starts"
         ],
         [
-          "seven"
-        ],
-        [
-          "saturday evening"
+          "at seven"
         ]
       ],
-      "free_example": "My favourite show begins at seven every Saturday evening."
+      "free_example": "Tom's favourite TV show begins at 7 PM."
     },
     {
       "id": "u7-p-162",
       "review": "approved",
       "level": 3,
-      "text": "Therefore, parents should limit TV time to one or two hours a day.",
-      "meaning_vi": "Vì vậy, bố mẹ nên giới hạn giờ xem ti vi còn một hoặc hai tiếng mỗi ngày.",
+      "text": "Therefore, parents should limit their children's TV time to one or two hours per day.",
+      "meaning_vi": "Vì vậy, bố mẹ nên giới hạn giờ xem ti vi của con còn một hoặc hai tiếng mỗi ngày.",
       "audio": null,
-      "frame": "Therefore, parents should limit ___ to one or two hours a day.",
+      "frame": "Therefore, parents should limit their children's ___ to one or two hours per day.",
       "slot_options": [
         "TV time",
         "screen time"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Vì vậy, bố mẹ nên giới hạn giờ xem ti vi còn một hoặc hai tiếng mỗi ngày.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Vì vậy, bố mẹ nên giới hạn giờ xem ti vi của con còn một hoặc hai tiếng mỗi ngày.",
       "free_required": [
         [
           "therefore"
@@ -6970,59 +7008,56 @@
           "one or two hours"
         ]
       ],
-      "free_example": "Therefore, parents should limit TV time to one or two hours a day."
+      "free_example": "Therefore, parents should limit their children's TV time to one or two hours per day."
     },
     {
       "id": "u7-p-163",
       "review": "approved",
       "level": 3,
-      "text": "The viewers vote, and one contestant leaves each week.",
-      "meaning_vi": "Khán giả bình chọn, và mỗi tuần một thí sinh phải rời cuộc thi.",
+      "text": "The singer has a special talent for singing on TV shows.",
+      "meaning_vi": "Người ca sĩ có tài năng đặc biệt về ca hát trên các chương trình ti vi.",
       "audio": null,
-      "frame": "The viewers vote, and one ___ leaves each week.",
+      "frame": "The ___ has a special talent for singing on TV shows.",
       "slot_options": [
-        "contestant",
         "singer",
-        "dancer"
+        "contestant",
+        "performer"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Khán giả bình chọn, và mỗi tuần một thí sinh phải rời cuộc thi.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Người ca sĩ có tài năng đặc biệt về ca hát trên các chương trình ti vi.",
       "free_required": [
         [
-          "viewers vote"
-        ],
-        [
-          "and"
-        ],
-        [
-          "contestant",
           "singer",
-          "dancer"
+          "contestant",
+          "performer"
         ],
         [
-          "leaves"
+          "special talent"
         ],
         [
-          "each week"
+          "for singing"
+        ],
+        [
+          "tv shows"
         ]
       ],
-      "free_example": "The viewers vote, and one contestant leaves each week."
+      "free_example": "The singer has a special talent for singing on TV shows."
     },
     {
       "id": "u7-p-164",
       "review": "approved",
       "level": 3,
-      "text": "She used to watch cartoons every day when she was younger.",
-      "meaning_vi": "Hồi nhỏ, ngày nào bạn ấy cũng xem phim hoạt hình.",
+      "text": "She watched cartoons every day after school when she was younger.",
+      "meaning_vi": "Hồi nhỏ, ngày nào đi học về bạn ấy cũng xem phim hoạt hình.",
       "audio": null,
-      "frame": "She used to watch ___ every day when she was younger.",
+      "frame": "She watched ___ every day after school when she was younger.",
       "slot_options": [
         "cartoons",
         "wildlife shows"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Hồi nhỏ, ngày nào bạn ấy cũng xem phim hoạt hình.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Hồi nhỏ, ngày nào đi học về bạn ấy cũng xem phim hoạt hình.",
       "free_required": [
         [
-          "used to"
+          "she watched"
         ],
         [
           "cartoons",
@@ -7035,38 +7070,34 @@
           "younger"
         ]
       ],
-      "free_example": "She used to watch cartoons every day when she was younger."
+      "free_example": "She watched cartoons every day after school when she was younger."
     },
     {
       "id": "u7-p-165",
       "review": "approved",
       "level": 3,
-      "text": "I learned that elephants are smart and live in big families.",
-      "meaning_vi": "Mình biết được rằng voi rất thông minh và sống theo đàn lớn.",
+      "text": "Elephants are very smart and live in big families.",
+      "meaning_vi": "Voi rất thông minh và sống theo gia đình lớn.",
       "audio": null,
-      "frame": "I learned that ___ are smart and live in big families.",
+      "frame": "___ are very smart and live in big families.",
       "slot_options": [
-        "elephants",
-        "dolphins"
+        "Elephants",
+        "Dolphins"
       ],
-      "free_prompt_vi": "Nói bằng tiếng Anh: Mình biết được rằng voi rất thông minh và sống theo đàn lớn.",
+      "free_prompt_vi": "Nói bằng tiếng Anh: Voi rất thông minh và sống theo gia đình lớn.",
       "free_required": [
-        [
-          "i learned that",
-          "i learnt that"
-        ],
         [
           "elephants",
           "dolphins"
         ],
         [
-          "smart"
+          "very smart"
         ],
         [
           "big families"
         ]
       ],
-      "free_example": "I learned that elephants are smart and live in big families."
+      "free_example": "Elephants are very smart and live in big families."
     }
   ],
   "dialogues": [
@@ -7089,20 +7120,20 @@
         },
         {
           "speaker": "Nam",
-          "text": "I'm watching a talent show. The children sing very well.",
-          "hint_vi": "Mình đang xem một chương trình tìm kiếm tài năng. Các bạn nhỏ hát rất hay.",
+          "text": "Children are Always Right, a game show for kids.",
+          "hint_vi": "Children are Always Right, một trò chơi truyền hình cho thiếu nhi.",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "It looks interesting. Do you often watch it?",
-          "hint_vi": "Trông thú vị đấy. Bạn có hay xem không?",
+          "text": "How often do you watch it?",
+          "hint_vi": "Bạn xem chương trình đó thường xuyên không?",
           "audio": null
         },
         {
           "speaker": "Nam",
-          "text": "Yes, I do. What programme do you like?",
-          "hint_vi": "Có chứ. Bạn thích chương trình nào?",
+          "text": "Two or three times a week.",
+          "hint_vi": "Hai hoặc ba lần một tuần.",
           "audio": null
         },
         {
@@ -7113,20 +7144,20 @@
         },
         {
           "speaker": "Nam",
-          "text": "Do you know any educational programmes?",
-          "hint_vi": "Bạn có biết chương trình dạy học nào không?",
+          "text": "Do you know any English programmes for children?",
+          "hint_vi": "Bạn có biết chương trình tiếng Anh nào cho trẻ em không?",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "Yes. I learn English from a programme on Channel Seven.",
-          "hint_vi": "Có. Mình học tiếng Anh từ một chương trình trên Kênh 7.",
+          "text": "Yes. Let's Learn is an educational TV programme. It makes learning fun.",
+          "hint_vi": "Có. Let's Learn là một chương trình ti vi dạy học. Nó làm cho việc học vui hơn.",
           "audio": null
         },
         {
           "speaker": "Nam",
-          "text": "Great! I'll watch it, too.",
-          "hint_vi": "Hay quá! Mình cũng sẽ xem.",
+          "text": "Great. I'll watch it, too.",
+          "hint_vi": "Hay quá. Mình cũng sẽ xem.",
           "audio": null
         }
       ]
@@ -7150,8 +7181,8 @@
         },
         {
           "speaker": "Mai",
-          "text": "It is a programme about animals.",
-          "hint_vi": "Đó là một chương trình về động vật.",
+          "text": "Hello Fatty. It's about a clever fox called Fatty and his friend.",
+          "hint_vi": "Hello Fatty. Phim kể về một con cáo lanh lợi tên là Fatty và bạn của nó.",
           "audio": null
         },
         {
@@ -7162,20 +7193,20 @@
         },
         {
           "speaker": "Mai",
-          "text": "Because I can see tigers and giraffes in nature.",
-          "hint_vi": "Vì mình có thể thấy hổ và hươu cao cổ ngoài thiên nhiên.",
+          "text": "Because it's funny and educational.",
+          "hint_vi": "Vì nó vừa buồn cười vừa mang tính giáo dục.",
           "audio": null
         },
         {
           "speaker": "Nam",
-          "text": "When is it on?",
-          "hint_vi": "Khi nào chương trình chiếu?",
+          "text": "What time is it on?",
+          "hint_vi": "Mấy giờ chương trình chiếu?",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "It is on at eight every Sunday morning.",
-          "hint_vi": "Tám giờ sáng Chủ nhật hằng tuần.",
+          "text": "At five o'clock. I like it very much, so I watch it every day.",
+          "hint_vi": "Lúc năm giờ. Mình rất thích, nên ngày nào mình cũng xem.",
           "audio": null
         }
       ]
@@ -7193,8 +7224,8 @@
       "turns": [
         {
           "speaker": "Nam",
-          "text": "Can you turn to Channel Two, Mai? My film is going to be on.",
-          "hint_vi": "Mai chuyển sang Kênh 2 được không? Phim của mình sắp chiếu.",
+          "text": "Turn to Channel Two, Mai. Harry Potter is going to be on.",
+          "hint_vi": "Chuyển sang Kênh 2 đi Mai. Phim Harry Potter sắp chiếu rồi.",
           "audio": null
         },
         {
@@ -7205,31 +7236,31 @@
         },
         {
           "speaker": "Nam",
-          "text": "What time does it finish?",
-          "hint_vi": "Mấy giờ thì hết?",
+          "text": "What time does your programme finish?",
+          "hint_vi": "Mấy giờ chương trình của bạn kết thúc?",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "At half past eight. It's only halfway through.",
-          "hint_vi": "Tám rưỡi. Mới được một nửa thôi.",
+          "text": "At half past eight. It's only half way through.",
+          "hint_vi": "Tám giờ rưỡi. Mới chiếu được một nửa thôi.",
           "audio": null
         },
         {
           "speaker": "Nam",
-          "text": "Oh, I'll miss the first part of my film.",
-          "hint_vi": "Ôi, mình sẽ lỡ phần đầu bộ phim mất.",
+          "text": "I'll miss the first part of the film.",
+          "hint_vi": "Mình sẽ lỡ phần đầu của phim mất.",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "Why don't you watch it with Dad?",
-          "hint_vi": "Sao bạn không xem cùng bố?",
+          "text": "Why don't you go and watch it with Dad?",
+          "hint_vi": "Sao bạn không sang xem cùng bố?",
           "audio": null
         },
         {
           "speaker": "Nam",
-          "text": "He's watching his favourite team. I'll wait, then.",
+          "text": "Dad is watching his favourite team. So I'll wait.",
           "hint_vi": "Bố đang xem đội bóng yêu thích. Vậy mình chờ vậy.",
           "audio": null
         }
@@ -7248,38 +7279,50 @@
       "turns": [
         {
           "speaker": "Mai",
-          "text": "Dad, the remote control is not working.",
-          "hint_vi": "Bố ơi, cái điều khiển không hoạt động ạ.",
+          "text": "Dad, can I watch TV now?",
+          "hint_vi": "Bố ơi, giờ con xem ti vi được không ạ?",
           "audio": null
         },
         {
           "speaker": "Dad",
-          "text": "The batteries are old. Try changing them.",
-          "hint_vi": "Pin cũ rồi. Con thử thay pin xem.",
+          "text": "Sure, but only after you finish your homework.",
+          "hint_vi": "Được, nhưng chỉ sau khi con làm xong bài tập.",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "Where are the new batteries?",
-          "hint_vi": "Pin mới ở đâu ạ?",
+          "text": "I've already done it! But the TV remote isn't working.",
+          "hint_vi": "Con làm xong rồi ạ! Nhưng cái điều khiển ti vi không hoạt động.",
           "audio": null
         },
         {
           "speaker": "Dad",
-          "text": "They are in the drawer next to the TV.",
+          "text": "The batteries might be dead. Try changing them.",
+          "hint_vi": "Chắc là hết pin rồi. Con thử thay pin xem.",
+          "audio": null
+        },
+        {
+          "speaker": "Mai",
+          "text": "Where do we keep the new batteries?",
+          "hint_vi": "Nhà mình để pin mới ở đâu ạ?",
+          "audio": null
+        },
+        {
+          "speaker": "Dad",
+          "text": "They're in the drawer next to the TV.",
           "hint_vi": "Ở trong ngăn kéo cạnh ti vi.",
           "audio": null
         },
         {
           "speaker": "Mai",
-          "text": "Found them! Now I can watch the quiz show.",
-          "hint_vi": "Con thấy rồi! Giờ con xem chương trình đố vui được rồi.",
+          "text": "Found them! It's working now. Thanks!",
+          "hint_vi": "Con thấy rồi! Giờ nó chạy rồi. Con cảm ơn bố!",
           "audio": null
         },
         {
           "speaker": "Dad",
-          "text": "OK, but don't forget to turn off the TV at eight.",
-          "hint_vi": "Được, nhưng đừng quên tắt ti vi lúc tám giờ nhé.",
+          "text": "OK then. Don't forget to turn it off at 8 PM.",
+          "hint_vi": "Vậy được rồi. Đừng quên tắt lúc 8 giờ tối nhé.",
           "audio": null
         }
       ]
@@ -7306,9 +7349,10 @@
             "talent show",
             "animal",
             "sports",
-            "film"
+            "film",
+            "science"
           ],
-          "hint": "My favourite programme is a cartoon about a clever fox."
+          "hint": "My favourite programme is the animal programme."
         },
         {
           "bot": "What channel is it on?",
@@ -7316,7 +7360,8 @@
             "channel",
             "three",
             "seven",
-            "one"
+            "one",
+            "two"
           ],
           "hint": "It is on Channel Three."
         },
@@ -7330,7 +7375,7 @@
             "saturday",
             "weekend"
           ],
-          "hint": "I watch it on Sunday morning."
+          "hint": "I watch it in the evening."
         },
         {
           "bot": "Why do you like it?",
@@ -7340,9 +7385,10 @@
             "cute",
             "interesting",
             "educational",
-            "songs"
+            "songs",
+            "fun"
           ],
-          "hint": "I like it because it is funny and educational."
+          "hint": "I like it because it has cute characters and fun songs."
         }
       ],
       "closing": "Thank you! I want to watch it, too."
@@ -7373,7 +7419,7 @@
             "usually",
             "always"
           ],
-          "hint": "I watch TV three times a week."
+          "hint": "I watch TV two or three times a week."
         },
         {
           "bot": "How many hours a day do you watch TV?",
@@ -7385,27 +7431,19 @@
             "half",
             "minutes"
           ],
-          "hint": "I watch TV for one hour a day."
+          "hint": "About half an hour a day. I watch more at the weekend."
         },
         {
-          "bot": "Who do you watch TV with?",
+          "bot": "Do you watch TV when you are eating?",
           "expect_any": [
-            "family",
-            "brother",
-            "sister",
-            "parents",
-            "mother",
-            "father",
-            "mum",
-            "dad",
-            "grandparents",
-            "grandmother",
-            "grandfather",
-            "friend",
-            "friends",
-            "alone"
+            "always",
+            "sometimes",
+            "never",
+            "often",
+            "usually",
+            "not"
           ],
-          "hint": "I watch TV with my family."
+          "hint": "I sometimes watch TV when I am eating."
         },
         {
           "bot": "What do you do in your free time?",
@@ -7415,9 +7453,10 @@
             "play",
             "sports",
             "football",
-            "watch"
+            "watch",
+            "films"
           ],
-          "hint": "I read books and play sports in my free time."
+          "hint": "Sometimes we read books, and sometimes we play sports."
         }
       ],
       "closing": "Great! Thanks for answering my questions."
@@ -7434,7 +7473,7 @@
       "mode": "scripted",
       "turns": [
         {
-          "bot": "What is your programme about?",
+          "bot": "What would you like it to be about?",
           "expect_any": [
             "animals",
             "music",
@@ -7442,12 +7481,13 @@
             "science",
             "children",
             "games",
-            "things"
+            "things",
+            "sports"
           ],
-          "hint": "It is about making things from old boxes."
+          "hint": "It is about making things from items we throw away."
         },
         {
-          "bot": "What time is it on?",
+          "bot": "What time would you like it to be on?",
           "expect_any": [
             "seven",
             "eight",
@@ -7456,12 +7496,14 @@
             "evening",
             "saturday",
             "sunday",
-            "half past"
+            "half past",
+            "six",
+            "nine"
           ],
-          "hint": "It is on at seven on Saturday evening."
+          "hint": "I would like it to be on at 8 o'clock on Saturday."
         },
         {
-          "bot": "Is it for children only or for parents, too?",
+          "bot": "Would it be for children of your age only or for parents too?",
           "expect_any": [
             "children",
             "parents",
@@ -7469,19 +7511,20 @@
             "everyone",
             "families"
           ],
-          "hint": "It is for both children and parents."
+          "hint": "It would be for both children and parents."
         },
         {
-          "bot": "Why will people like it?",
+          "bot": "Why do you like this programme?",
           "expect_any": [
             "because",
             "useful",
             "original",
             "funny",
             "exciting",
-            "creative"
+            "creative",
+            "interesting"
           ],
-          "hint": "They will like it because it is useful and original."
+          "hint": "I like it because it's funny, exciting and original."
         }
       ],
       "closing": "What a creative idea! I want to watch your programme."
@@ -7498,25 +7541,28 @@
       "mode": "scripted",
       "turns": [
         {
-          "bot": "Which programme does your family like best?",
+          "bot": "Who watches TV with you in the evening?",
           "expect_any": [
-            "news",
-            "documentary",
-            "drama",
-            "cooking show",
-            "quiz show",
-            "film",
-            "sports",
-            "cartoon",
-            "comedy",
-            "game show",
-            "talent show",
-            "animal"
+            "family",
+            "parents",
+            "brother",
+            "sister",
+            "mother",
+            "father",
+            "mum",
+            "dad",
+            "grandparents",
+            "grandmother",
+            "grandfather",
+            "friend",
+            "friends",
+            "alone",
+            "nobody"
           ],
-          "hint": "My family likes cooking shows best."
+          "hint": "My family always watches the news together after dinner."
         },
         {
-          "bot": "How many hours do you watch TV at the weekend?",
+          "bot": "How many hours do you watch TV every day?",
           "expect_any": [
             "hour",
             "hours",
@@ -7525,20 +7571,22 @@
             "half",
             "minutes"
           ],
-          "hint": "I watch TV for two hours at the weekend."
+          "hint": "I watch TV for two hours every evening."
         },
         {
-          "bot": "Why is it bad to watch too much TV?",
+          "bot": "Why do you like watching TV?",
           "expect_any": [
-            "bad",
-            "eyes",
-            "eyesight",
-            "health",
-            "inactive",
-            "tired",
-            "because"
+            "because",
+            "relax",
+            "relaxing",
+            "fun",
+            "learn",
+            "funny",
+            "interesting",
+            "educational",
+            "laugh"
           ],
-          "hint": "It is bad because it harms our eyesight."
+          "hint": "Because it helps us relax and have fun after busy days."
         },
         {
           "bot": "What should parents do about TV time?",
@@ -7550,7 +7598,7 @@
             "outdoors",
             "play"
           ],
-          "hint": "They should limit TV time to one or two hours a day."
+          "hint": "Parents should limit their children's TV time to one or two hours per day."
         }
       ],
       "closing": "Thank you! That is very good advice."
