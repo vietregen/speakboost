@@ -81,14 +81,27 @@ function Trim-Silence([string]$path) {
   [IO.File]::WriteAllBytes($path, $out)
 }
 
+# Giọng Windows đọc sai vài tên riêng, từ viết tắt (VD "Cuc Phuong" thành "C-U-C…"). Chỉ đổi chữ đưa cho máy ĐỌC,
+# chữ trên màn hình và trong bảng tra giữ nguyên. Tên tệp tính theo chữ đưa cho máy đọc, nên đổi cách đọc thì có tệp mới.
+$Say = [ordered]@{
+  "\bthree R's"    = 'three arz'
+  '\bsaolas\b'     = 'sowlahs'
+  '\bsaola\b'      = 'sowla'
+  '\bVu Quang\b'   = 'Voo Kwahng'
+  '\bCon Dao\b'    = 'Cone Dow'
+  '\bCuc Phuong\b' = 'Cook Foo-ung'
+}
+function Get-Spoken([string]$t) { foreach ($k in $Say.Keys) { $t = $t -replace $k, $Say[$k] }; $t }
+
 $items = [ordered]@{}
 $made = 0
 foreach ($t in $unique) {
-  $hash = -join ($sha.ComputeHash($utf8.GetBytes($t)) | Select-Object -First 6 | ForEach-Object { $_.ToString('x2') })
+  $spoken = Get-Spoken $t
+  $hash = -join ($sha.ComputeHash($utf8.GetBytes($spoken)) | Select-Object -First 6 | ForEach-Object { $_.ToString('x2') })
   $file = Join-Path $outDir "$hash.wav"
   if (-not (Test-Path $file)) {
     $synth.SetOutputToWaveFile($file, $fmt)
-    $synth.Speak($t)
+    $synth.Speak($spoken)
     $synth.SetOutputToNull()
     Trim-Silence $file
     $made++
